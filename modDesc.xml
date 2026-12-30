@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117">
+    <author>zolee</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Gradual Working Depth</en>
+        <de>Allmähliche Arbeitstiefe</de>
+        <ru>Постепенная Рабочая Глубина</ru>
+        <hu>Fokozatos Munkamélység</hu>
+
+    </title>
+    <description>
+        <en><![CDATA[
+This mod adds gradual lowering and smooth raising animations to compatible implements.
+When an implement is lowered, it gradually moves towards its configured working depth as the vehicle moves forward. When raised, it smoothly returns to its starting position.
+
+Features:
+- Gradual lowering based on the distance traveled.
+- Smooth raising when the implement is lifted.
+- Adjustable lowering distance.
+- Works with different implements using their existing animation nodes.
+- Standalone mod – no need to copy the script into individual implement mods.
+
+Configuration
+
+To enable Gradual Working Depth, add the following entry to the implement's XML:
+
+<gradualWorkingDepth heightNode="NODE_NAME" duration="8"/>
+
+How to find the correct heightNode:
+
+1. Open the implement's XML file.
+2. Find the <animation name="moveSupport"> entry inside the <animations> section.
+3. Look for a <part> entry containing a startTrans attribute with a non-zero Y value (the second number).
+4. Copy the value of the node attribute from that same <part> entry and use it as the heightNode value.
+
+Example:
+
+If the XML contains:
+
+<animation name="moveSupport">
+<part node="supportCol" startTime="0" endTime="0.5" startTrans="0 0.200 0" endTrans="0 0 0"/>
+</animation>
+
+The startTrans value is 0 0.200 0. Its second number (0.200) is the Y coordinate.
+
+Copy the corresponding node name (supportCol) into the configuration:
+
+<gradualWorkingDepth heightNode="supportCol" duration="8"/>
+
+Important:
+The node name (NODE_NAME) is not fixed and varies between implements. It may be called "supportCol", "supportArm", "support", "supportCol01" or something completely different. Always use the exact node name specified in the relevant <part> entry. Do not assume that every implement uses supportCol.
+
+Parameters:
+- duration: Controls how far the vehicle must travel before the implement reaches its full working depth. Lower values result in faster lowering, while higher values result in slower lowering.
+
+Only implements with the appropriate XML configuration will use this feature.
+]]></en>
+        <de><![CDATA[
+Dieser Mod fügt kompatiblen Anbaugeräten Animationen für ein allmähliches Absenken und ein sanftes Anheben hinzu.
+Beim Absenken bewegt sich das Anbaugerät während der Vorwärtsfahrt des Fahrzeugs schrittweise auf die eingestellte Arbeitstiefe zu. Beim Anheben kehrt es fließend in seine Ausgangsposition zurück.
+
+Funktionen:
+- Allmähliches Absenken basierend auf der zurückgelegten Strecke.
+- Sanftes Anheben beim Hochfahren des Anbaugeräts.
+- Einstellbare Absenkstrecke.
+- Funktioniert mit verschiedenen Anbaugeräten unter Nutzung deren bereits vorhandener Animationsknoten (Animation Nodes).
+- Eigenständiger Mod – das Skript muss nicht in die einzelnen Anbaugeräte-Mods kopiert werden.
+
+Konfiguration
+
+Um die Funktion „Gradual Working Depth“ (allmähliche Arbeitstiefe) zu aktivieren, füge den folgenden Eintrag in die XML-Datei des Anbaugeräts ein:
+
+<gradualWorkingDepth heightNode="NODE_NAME" duration="8"/>
+
+So findest du den korrekten „heightNode“:
+
+1. Öffne die XML-Datei des Anbaugeräts.
+2. Suche innerhalb des <animations>-Bereichs nach dem Eintrag <animation name="moveSupport">.
+3. Suche nach einem <part>-Eintrag, der ein „startTrans“-Attribut mit einem Y-Wert ungleich null (die zweite Zahl) enthält.
+4. Kopiere den Wert des „node“-Attributs aus diesem <part>-Eintrag und verwende ihn als Wert für „heightNode“.
+
+Beispiel:
+
+Wenn die XML-Datei Folgendes enthält:
+
+<animation name="moveSupport">
+<part node="supportCol" startTime="0" endTime="0.5" startTrans="0 0.200 0" endTrans="0 0 0"/>
+</animation>
+
+Der „startTrans“-Wert lautet 0 0.200 0. Die zweite Zahl (0.200) ist die Y-Koordinate.
+
+Kopiere den entsprechenden Knotennamen (in diesem Fall „supportCol“) in die Konfiguration:
+
+<gradualWorkingDepth heightNode="supportCol" duration="8"/>
+
+Wichtig:
+Der Name des Knotens (NODE_NAME) ist nicht festgelegt und variiert von Anbaugerät zu Anbaugerät. Er kann beispielsweise „supportCol“, „supportArm“, „support“, „supportCol01“ oder ganz anders lauten. Verwende immer den exakten Knotennamen, der im jeweiligen <part>-Eintrag angegeben ist. Gehe nicht davon aus, dass jedes Anbaugerät „supportCol“ verwendet.
+
+Parameter:
+- duration: Steuert, welche Strecke das Fahrzeug zurücklegen muss, bevor das Anbaugerät seine volle Arbeitstiefe erreicht. Niedrigere Werte führen zu einem schnelleren Absenken, während höhere Werte ein langsameres Absenken bewirken.
+
+Diese Funktion wird nur von Anbaugeräten genutzt, die über die entsprechende XML-Konfiguration verfügen.
+]]></de>
+        <ru><![CDATA[
+Этот мод добавляет анимацию постепенного опускания и плавного подъема для совместимых сельскохозяйственных орудий.
+При опускании орудие постепенно достигает заданной рабочей глубины по мере движения техники вперед. При подъеме оно плавно возвращается в исходное положение.
+
+Особенности:
+- Постепенное опускание, зависящее от пройденного расстояния.
+- Плавный подъем при переводе орудия в поднятое положение.
+- Возможность настройки дистанции опускания.
+- Совместимость с различными орудиями за счет использования их штатных узлов анимации.
+- Автономный мод — нет необходимости копировать скрипт в файлы каждого отдельного орудия.
+
+Настройка
+
+Чтобы активировать функцию постепенного достижения рабочей глубины (Gradual Working Depth), добавьте следующий блок в XML-файл орудия:
+
+<gradualWorkingDepth heightNode="NODE_NAME" duration="8"/>
+
+Как найти нужный параметр heightNode:
+
+1. Откройте XML-файл орудия.
+2. Найдите элемент <animation name="moveSupport"> внутри раздела <animations>.
+3. Найдите элемент <part>, содержащий атрибут startTrans, у которого второе число (координата Y) отлично от нуля.
+4. Скопируйте значение атрибута node из этого же элемента <part> и используйте его в качестве значения для heightNode.
+
+Пример:
+
+Если в XML-файле указано:
+
+<animation name="moveSupport">
+<part node="supportCol" startTime="0" endTime="0.5" startTrans="0 0.200 0" endTrans="0 0 0"/>
+</animation>
+
+Значение startTrans — «0 0.200 0». Второе число (0.200) — это координата Y.
+
+Скопируйте соответствующее имя узла (supportCol) в конфигурацию:
+
+<gradualWorkingDepth heightNode="supportCol" duration="8"/>
+
+Важно:
+Имя узла (NODE_NAME) не является фиксированным и может отличаться у разных орудий. Оно может называться supportCol, supportArm, support, supportCol01 или как-то иначе. Всегда используйте точное имя узла, указанное в соответствующем элементе <part>. Не стоит полагаться на то, что во всех орудиях используется именно supportCol.
+
+Параметры:
+- duration (длительность): определяет расстояние, которое должно пройти транспортное средство, прежде чем рабочее орудие достигнет полной рабочей глубины. Меньшие значения приводят к более быстрому опусканию, а большие — к более медленному.
+
+Эта функция работает только с теми орудиями, для которых предусмотрена соответствующая конфигурация в XML-файле.
+]]></ru>
+        <hu><![CDATA[
+Ez a mod fokozatos leengedési és egyenletes felemelési animációkat ad a kompatibilis munkagépekhez.
+Amikor egy munkagépet leengedünk, az a jármű előrehaladása közben fokozatosan éri el a beállított munkamélységet. Felemeléskor pedig zökkenőmentesen tér vissza kiindulási helyzetébe.
+
+Jellemzők:
+- Fokozatos leengedés a megtett távolság függvényében.
+- Egyenletes felemelés a munkagép megemelésekor.
+- Állítható leengedési távolság.
+- Különböző munkagépekkel működik, azok meglévő animációs csomópontjait (node-jait) felhasználva.
+- Önálló mod – nem szükséges a szkriptet bemásolni az egyes munkagépek fájljaiba.
+
+Konfiguráció
+
+A „fokozatos munkamélység” (Gradual Working Depth) funkció engedélyezéséhez illessze be a következő sort a munkagép XML-fájljába:
+
+<gradualWorkingDepth heightNode="NODE_NAME" duration="8"/>
+
+A megfelelő heightNode megtalálása:
+
+1. Nyissa meg a munkagép XML-fájlját.
+2. Keresse meg a <animation name="moveSupport"> bejegyzést az <animations> szakaszon belül.
+3. Keressen egy olyan <part> elemet, amely tartalmaz egy startTrans attribútumot, ahol az Y érték (a második szám) nem nulla.
+4. Másolja ki a node attribútum értékét ebből a <part> elemből, és használja ezt a heightNode értékeként.
+
+Példa:
+
+Ha az XML a következőket tartalmazza:
+
+<animation name="moveSupport">
+<part node="supportCol" startTime="0" endTime="0.5" startTrans="0 0.200 0" endTrans="0 0 0"/>
+</animation>
+
+A startTrans értéke: 0 0.200 0. Ennek második száma (0.200) az Y koordináta.
+
+Másolja be a megfelelő csomópontnevet (supportCol) a konfigurációba:
+
+<gradualWorkingDepth heightNode="supportCol" duration="8"/>
+
+Fontos:
+A csomópont neve (NODE_NAME) nem rögzített, munkagépenként eltérő lehet. A megnevezése lehet például supportCol, supportArm, support, supportCol01, vagy akár valami teljesen más is. Mindig az adott <part> elemben megadott pontos nevet használja. Ne feltételezze, hogy minden munkagép a supportCol nevet használja!
+
+Paraméterek:
+- duration: Meghatározza, mekkora távolságot kell megtennie a járműnek ahhoz, hogy a munkagép elérje a teljes munkamélységet. Az alacsonyabb értékek gyorsabb, a magasabb értékek pedig lassabb leeresztést eredményeznek.
+
+Ezt a funkciót csak a megfelelő XML-konfigurációval rendelkező munkagépek használják.
+]]></hu>
+    </description>
+    <iconFilename>icon_gradualWorkingDepth.png</iconFilename>
+    <multiplayer supported="true" />
+
+    <specializations>
+        <specialization name="GradualWorkingDepth" className="gradualWorkingDepth"
+            filename="scripts/gradualWorkingDepth.lua" />
+    </specializations>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/gradualWorkingDepthSpec.lua" />
+    </extraSourceFiles>
+</modDesc>
