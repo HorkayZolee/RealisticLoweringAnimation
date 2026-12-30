@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="90">
+    <author>zolee</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>My Mod Name</en>
+    </title>
+    <description>
+        <en>My Mod Description</en>
+    </description>
+    <iconFilename>icon.png</iconFilename>
+    <storeItems>
+        <storeItem xmlFilename="softer11.xml"/>
+    </storeItems>
+</modDesc>
