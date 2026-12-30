@@ -1,7 +1,7 @@
 -- RealisticLoweringAnimation type registration
 -- Author: zolee
 -- Game version: Farming Simulator 25
--- Version: 1.0 - 24.12.2026
+-- Version: 1.0 - 29.12.2026
 
 local function registerForVehicles()
     local types = g_vehicleTypeManager:getTypes()
