@@ -6,8 +6,17 @@
 local function registerForVehicles()
     local types = g_vehicleTypeManager:getTypes()
 
-    for typeName, _ in pairs(types) do
-        g_vehicleTypeManager:addSpecialization(typeName, "RealisticLoweringAnimation")
+    for typeName, typeEntry in pairs(types) do
+        local specializations = typeEntry.specializations
+
+        local isTargetType =
+            SpecializationUtil.hasSpecialization(Cultivator, specializations)
+            or SpecializationUtil.hasSpecialization(Plow, specializations)
+
+        if isTargetType
+            and not SpecializationUtil.hasSpecialization(RealisticLoweringAnimation, specializations) then
+            g_vehicleTypeManager:addSpecialization(typeName, "RealisticLoweringAnimation")
+        end
     end
 end
 
