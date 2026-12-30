@@ -1,0 +1,4 @@
+-- RealisticLoweringAnimation
+-- Author: zolee
+-- Game version: Farming Simulator 25
+-- Version: 1.0 - 30.12.2026
