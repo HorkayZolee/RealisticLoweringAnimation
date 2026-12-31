@@ -151,7 +151,7 @@ function RLA:onLoad(savegame)
     if collisionNode == nil or collisionNode == 0 then
         log("ERROR: supportCol not found in I3D")
 
-        delete(rootNode)
+        --delete(rootNode)
         g_i3DManager:releaseSharedI3DFile(requestId)
         return
     end
