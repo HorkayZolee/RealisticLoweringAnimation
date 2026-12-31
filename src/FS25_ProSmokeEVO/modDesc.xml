@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="116">
+    <author>RacheT13</author>
+    <version>1.0.0.0</version>
+
+    <title>
+        <en>ProSmoke EVO</en>
+        <de>ProSmoke EVO</de>
+        <fr>ProSmoke EVO</fr>
+        <es>ProSmoke EVO</es>
+        <it>ProSmoke EVO</it>
+        <pl>ProSmoke EVO</pl>
+        <cz>ProSmoke EVO</cz>
+        <ru>ProSmoke EVO</ru>
+        <br>ProSmoke EVO</br>
+        <pt>ProSmoke EVO</pt>
+        <nl>ProSmoke EVO</nl>
+        <sv>ProSmoke EVO</sv>
+        <fi>ProSmoke EVO</fi>
+        <jp>ProSmoke EVO</jp>
+        <kr>ProSmoke EVO</kr>
+        <cs>ProSmoke EVO</cs>
+        <ct>ProSmoke EVO</ct>
+    </title>
+
+    <description>
+        <en><![CDATA[Exhaust smoke for all tractors, harvesters, trucks and cars. The puffs come from a real fluid simulation and are lit by the sun, the headlights and the work lights.
+
+- The smoke follows the engine: turbo lag, revs, load, cold start and wear. A throttle blip blows out a black ball, heavy work a steady plume, a cold engine smokes white
+- Standing it piles up above the cab, driving it bends into a trail, the wind carries it away
+- Settings menu with live opacity meter, four presets, 24 settings, own settings for every single vehicle and a test button
+- Vehicles with AdBlue smoke less, electric ones not at all
+- Works with ProDrive EVO: its exhaust smoke pauses while ProSmoke EVO is on
+- Multiplayer: every player has his own settings
+
+Menu: left Ctrl + H (can be changed in the controls of the game)]]></en>
+        <de><![CDATA[Auspuffrauch für alle Traktoren, Erntemaschinen, Lkw und Autos. Die Rauchwolken stammen aus einer echten Strömungssimulation und werden von Sonne, Scheinwerfern und Arbeitslicht beleuchtet.
+
+- Der Rauch folgt dem Motor: Turboloch, Drehzahl, Last, Kaltstart und Verschleiß. Ein Gasstoß bläst eine schwarze Kugel aus, schwere Arbeit eine stete Fahne, ein kalter Motor raucht weiß
+- Im Stand türmt er sich über der Kabine auf, in Fahrt wird er zur Fahne, der Wind trägt ihn fort
+- Einstellungsmenü mit laufender Trübungsanzeige, vier Voreinstellungen, 24 Einstellungen, eigenen Einstellungen für jedes einzelne Fahrzeug und Testknopf
+- Fahrzeuge mit AdBlue rauchen weniger, elektrische gar nicht
+- Passt zu ProDrive EVO: dessen Auspuffrauch pausiert, solange ProSmoke EVO an ist
+- Mehrspieler: jeder Spieler hat eigene Einstellungen
+
+Menü: linke Strg + H (in der Steuerung des Spiels änderbar)]]></de>
+        <fr><![CDATA[Fumée d'échappement pour tous les tracteurs, moissonneuses, camions et voitures. Les volutes viennent d'une vraie simulation de fluides et sont éclairées par le soleil, les phares et les feux de travail.
+
+- La fumée suit le moteur : temps de réponse du turbo, régime, charge, démarrage à froid et usure. Un coup de gaz lâche une boule noire, un gros effort un panache continu, un moteur froid fume blanc
+- À l'arrêt elle s'accumule au-dessus de la cabine, en roulant elle forme une traînée, le vent l'emporte
+- Menu de réglages avec opacimètre en direct, quatre préréglages, 24 réglages, réglages propres à chaque véhicule et bouton d'essai
+- Les véhicules à AdBlue fument moins, les électriques pas du tout
+- Compatible avec ProDrive EVO : sa fumée d'échappement se met en pause tant que ProSmoke EVO est actif
+- Multijoueur : chaque joueur a ses propres réglages
+
+Menu : Ctrl gauche + H (modifiable dans les commandes du jeu)]]></fr>
+        <es><![CDATA[Humo de escape para todos los tractores, cosechadoras, camiones y coches. Las bocanadas salen de una simulación de fluidos real y las iluminan el sol, los faros y las luces de trabajo.
+
+- El humo sigue al motor: retraso del turbo, vueltas, carga, arranque en frío y desgaste. Un acelerón suelta una bola negra, el trabajo duro una columna continua y un motor frío echa humo blanco
+- Parado se amontona sobre la cabina, en marcha se dobla en una estela y el viento se lo lleva
+- Menú de ajustes con medidor de opacidad en directo, cuatro preajustes, 24 ajustes, ajustes propios para cada vehículo y botón de prueba
+- Los vehículos con AdBlue echan menos humo, los eléctricos ninguno
+- Compatible con ProDrive EVO: su humo de escape se pausa mientras ProSmoke EVO está activo
+- Multijugador: cada jugador tiene sus propios ajustes
+
+Menú: Ctrl izquierdo + H (se puede cambiar en los controles del juego)]]></es>
+        <it><![CDATA[Fumo di scarico per tutti i trattori, le mietitrebbie, i camion e le auto. Gli sbuffi nascono da una vera simulazione dei fluidi e sono illuminati da sole, fari e luci da lavoro.
+
+- Il fumo segue il motore: ritardo del turbo, giri, carico, avviamento a freddo e usura. Un colpo di gas spara una palla nera, il lavoro pesante un pennacchio continuo, un motore freddo fuma bianco
+- Da fermo si accumula sopra la cabina, in marcia si piega in una scia, il vento lo porta via
+- Menu delle impostazioni con opacimetro in tempo reale, quattro profili, 24 impostazioni, impostazioni proprie per ogni veicolo e pulsante di prova
+- I veicoli con AdBlue fumano meno, quelli elettrici per niente
+- Compatibile con ProDrive EVO: il suo fumo di scarico va in pausa finché ProSmoke EVO è attivo
+- Multigiocatore: ogni giocatore ha le proprie impostazioni
+
+Menu: Ctrl sinistro + H (modificabile nei comandi del gioco)]]></it>
+        <pl><![CDATA[Dym z wydechu dla wszystkich ciągników, kombajnów, ciężarówek i samochodów. Kłęby pochodzą z prawdziwej symulacji płynów i oświetlają je słońce, reflektory i światła robocze.
+
+- Dym podąża za silnikiem: opóźnienie turbo, obroty, obciążenie, zimny start i zużycie. Przegazówka wyrzuca czarną kulę, ciężka praca stały słup, a zimny silnik dymi na biało
+- Na postoju zbiera się nad kabiną, w czasie jazdy układa się w smugę, a wiatr go unosi
+- Menu ustawień z miernikiem zadymienia na żywo, czterema profilami, 24 ustawieniami, własnymi ustawieniami dla każdego pojazdu i przyciskiem testu
+- Pojazdy z AdBlue dymią mniej, elektryczne wcale
+- Współpracuje z ProDrive EVO: jego dym z wydechu jest wstrzymany, gdy działa ProSmoke EVO
+- Gra wieloosobowa: każdy gracz ma własne ustawienia
+
+Menu: lewy Ctrl + H (można zmienić w sterowaniu gry)]]></pl>
+        <cz><![CDATA[Kouř z výfuku pro všechny traktory, sklízeče, nákladní i osobní vozy. Obláčky pocházejí ze skutečné simulace proudění a osvětluje je slunce, světlomety i pracovní světla.
+
+- Kouř se řídí motorem: prodleva turba, otáčky, zátěž, studený start a opotřebení. Přidání plynu vyfoukne černou kouli, těžká práce stálý sloup, studený motor kouří bíle
+- Ve stoje se hromadí nad kabinou, za jízdy se ohne do vlečky a vítr ho odnáší
+- Nabídka nastavení s živým měřičem kouřivosti, čtyřmi předvolbami, 24 nastaveními, vlastním nastavením pro každé vozidlo a testovacím tlačítkem
+- Vozidla s AdBlue kouří méně, elektrická vůbec
+- Funguje s ProDrive EVO: jeho kouř z výfuku se pozastaví, dokud je ProSmoke EVO zapnutý
+- Hra více hráčů: každý hráč má vlastní nastavení
+
+Nabídka: levý Ctrl + H (lze změnit v ovládání hry)]]></cz>
+        <ru><![CDATA[Выхлопной дым для всех тракторов, комбайнов, грузовиков и легковых машин. Клубы взяты из настоящей симуляции газа, их освещают солнце, фары и рабочий свет.
+
+- Дым следует за двигателем: турбояма, обороты, нагрузка, холодный пуск и износ. Перегазовка выбрасывает чёрный шар, тяжёлая работа даёт ровный столб, холодный двигатель дымит белым
+- На месте он собирается над кабиной, на ходу изгибается в шлейф, а ветер его уносит
+- Меню настроек с живым дымомером, четырьмя наборами, 24 настройками, своими настройками для каждой машины и кнопкой проверки
+- Техника с AdBlue дымит меньше, электрическая не дымит совсем
+- Работает с ProDrive EVO: его выхлопной дым приостанавливается, пока включён ProSmoke EVO
+- Сетевая игра: у каждого игрока свои настройки
+
+Меню: левый Ctrl + H (можно изменить в управлении игры)]]></ru>
+        <br><![CDATA[Fumaça de escapamento para todos os tratores, colheitadeiras, caminhões e carros. As baforadas vêm de uma simulação de fluidos real e são iluminadas pelo sol, pelos faróis e pelas luzes de trabalho.
+
+- A fumaça segue o motor: atraso do turbo, rotação, carga, partida a frio e desgaste. Uma acelerada solta uma bola preta, o trabalho pesado uma coluna contínua e um motor frio solta fumaça branca
+- Parado ela se acumula sobre a cabine, andando ela se curva em um rastro e o vento a leva embora
+- Menu de configurações com medidor de opacidade ao vivo, quatro predefinições, 24 ajustes, configurações próprias para cada veículo e botão de teste
+- Veículos com AdBlue (Arla 32) soltam menos fumaça, os elétricos nenhuma
+- Funciona com o ProDrive EVO: a fumaça dele fica em pausa enquanto o ProSmoke EVO está ligado
+- Multijogador: cada jogador tem as próprias configurações
+
+Menu: Ctrl esquerdo + H (pode ser alterado nos controles do jogo)]]></br>
+        <pt><![CDATA[Fumo de escape para todos os tratores, ceifeiras, camiões e carros. As baforadas vêm de uma simulação de fluidos real e são iluminadas pelo sol, pelos faróis e pelas luzes de trabalho.
+
+- O fumo segue o motor: atraso do turbo, rotações, carga, arranque a frio e desgaste. Uma aceleradela solta uma bola preta, o trabalho pesado uma coluna contínua e um motor frio deita fumo branco
+- Parado acumula-se por cima da cabina, em andamento dobra-se num rasto e o vento leva-o
+- Menu de definições com medidor de opacidade em direto, quatro predefinições, 24 ajustes, definições próprias para cada veículo e botão de teste
+- Os veículos com AdBlue deitam menos fumo, os elétricos nenhum
+- Funciona com o ProDrive EVO: o fumo dele fica em pausa enquanto o ProSmoke EVO está ligado
+- Multijogador: cada jogador tem as suas próprias definições
+
+Menu: Ctrl esquerdo + H (pode ser alterado nos controlos do jogo)]]></pt>
+        <nl><![CDATA[Uitlaatrook voor alle tractoren, oogstmachines, vrachtwagens en auto's. De rookwolken komen uit een echte stromingssimulatie en worden verlicht door de zon, de koplampen en de werklampen.
+
+- De rook volgt de motor: turbogat, toerental, belasting, koude start en slijtage. Een dot gas blaast een zwarte bol uit, zwaar werk een vaste pluim, een koude motor rookt wit
+- Stilstaand hoopt hij zich op boven de cabine, rijdend buigt hij om tot een sliert en de wind voert hem weg
+- Instellingenmenu met live rookmeter, vier voorinstellingen, 24 instellingen, eigen instellingen voor elk voertuig en een testknop
+- Voertuigen met AdBlue roken minder, elektrische helemaal niet
+- Werkt met ProDrive EVO: de uitlaatrook daarvan pauzeert zolang ProSmoke EVO aan staat
+- Multiplayer: elke speler heeft eigen instellingen
+
+Menu: linker Ctrl + H (aan te passen bij de besturing van het spel)]]></nl>
+        <sv><![CDATA[Avgasrök för alla traktorer, skördemaskiner, lastbilar och bilar. Rökpuffarna kommer från en riktig strömningssimulering och lyses upp av solen, strålkastarna och arbetsbelysningen.
+
+- Röken följer motorn: turbofördröjning, varvtal, belastning, kallstart och slitage. En gasstöt blåser ut en svart boll, tungt arbete en jämn plym, en kall motor ryker vitt
+- Stillastående samlas den ovanför hytten, under körning böjs den till ett släp och vinden bär bort den
+- Inställningsmeny med rökmätare i realtid, fyra förval, 24 inställningar, egna inställningar för varje fordon och testknapp
+- Fordon med AdBlue ryker mindre, eldrivna inte alls
+- Fungerar med ProDrive EVO: dess avgasrök pausas så länge ProSmoke EVO är på
+- Flerspelarläge: varje spelare har egna inställningar
+
+Meny: vänster Ctrl + H (kan ändras i spelets kontroller)]]></sv>
+        <fi><![CDATA[Pakokaasusavu kaikille traktoreille, puimureille, kuorma-autoille ja autoille. Savupilvet ovat peräisin oikeasta virtaussimulaatiosta, ja niitä valaisevat aurinko, ajovalot ja työvalot.
+
+- Savu seuraa moottoria: turboviive, kierrokset, kuorma, kylmäkäynnistys ja kuluminen. Kaasutus puhaltaa mustan pallon, raskas työ tasaisen patsaan ja kylmä moottori savuttaa valkoista
+- Paikallaan savu kerääntyy ohjaamon yläpuolelle, ajossa se taipuu vanaksi ja tuuli vie sen pois
+- Asetusvalikko, jossa on reaaliaikainen savumittari, neljä esiasetusta, 24 asetusta, omat asetukset jokaiselle ajoneuvolle ja testipainike
+- AdBlue-ajoneuvot savuttavat vähemmän, sähköiset eivät lainkaan
+- Toimii ProDrive EVO:n kanssa: sen pakokaasusavu on tauolla, kun ProSmoke EVO on päällä
+- Moninpeli: jokaisella pelaajalla on omat asetukset
+
+Valikko: vasen Ctrl + H (voi vaihtaa pelin ohjaimista)]]></fi>
+        <jp><![CDATA[すべてのトラクター、収穫機、トラック、乗用車のための排気煙。煙の塊は本物の流体シミュレーションから作られ、太陽、ヘッドライト、作業灯に照らされます。
+
+- 煙はエンジンに従います：ターボラグ、回転数、負荷、冷間始動、摩耗。空ぶかしで黒い塊、重作業で絶え間ない煙柱、冷えたエンジンは白煙を出します
+- 停車中はキャブの上に積み重なり、走行中は尾を引き、風に流されます
+- リアルタイムの煙濃度計、4つのプリセット、24の設定、車両ごとの個別設定、テストボタンを備えた設定メニュー
+- AdBlue 車は煙が少なく、電動車は煙を出しません
+- ProDrive EVO に対応：ProSmoke EVO が有効な間、その排気煙は停止します
+- マルチプレイ：設定はプレイヤーごと
+
+メニュー：左 Ctrl + H（ゲームの操作設定で変更できます）]]></jp>
+        <kr><![CDATA[모든 트랙터, 수확기, 트럭, 승용차를 위한 배기 연기입니다. 연기 덩어리는 실제 유체 시뮬레이션으로 만들었으며 태양, 전조등, 작업등의 빛을 받습니다.
+
+- 연기는 엔진을 따릅니다: 터보 랙, 회전수, 부하, 냉간 시동, 마모. 가속 페달을 밟으면 검은 덩어리가, 힘든 작업에서는 끊임없는 연기 기둥이 나오고 차가운 엔진은 흰 연기를 냅니다
+- 정지 상태에서는 캐빈 위에 쌓이고 주행 중에는 꼬리처럼 휘며 바람에 실려 갑니다
+- 실시간 매연 농도계, 네 가지 프리셋, 24가지 설정, 차량별 개별 설정, 테스트 버튼이 있는 설정 메뉴
+- AdBlue 차량은 연기가 적고 전기 차량은 연기가 없습니다
+- ProDrive EVO와 호환: ProSmoke EVO가 켜져 있는 동안 그 배기 연기는 멈춥니다
+- 멀티플레이: 플레이어마다 자신의 설정을 가집니다
+
+메뉴: 왼쪽 Ctrl + H (게임 조작 설정에서 변경 가능)]]></kr>
+        <cs><![CDATA[适用于所有拖拉机、收割机、卡车和汽车的排气烟雾。烟团来自真实的流体模拟，并受到太阳、大灯和工作灯的照射。
+
+- 烟雾跟随发动机变化：涡轮迟滞、转速、负载、冷启动和磨损。轰一脚油门喷出一团黑烟，重载作业冒出持续的烟柱，冷机冒白烟
+- 停车时烟雾堆积在驾驶室上方，行驶时弯成一道尾迹，并被风吹走
+- 设置菜单带有实时烟度计、四种预设、24 项设置、每辆车的独立设置和测试按钮
+- 使用 AdBlue 的车辆烟更少，电动车辆不冒烟
+- 兼容 ProDrive EVO：ProSmoke EVO 开启时，其排气烟雾会暂停
+- 多人游戏：每位玩家拥有自己的设置
+
+菜单：左 Ctrl + H（可在游戏的控制设置中更改）]]></cs>
+        <ct><![CDATA[適用於所有曳引機、收割機、卡車和汽車的排氣煙霧。煙團來自真實的流體模擬，並受到太陽、頭燈和工作燈的照射。
+
+- 煙霧跟隨引擎變化：渦輪遲滯、轉速、負載、冷啟動和磨損。轟一腳油門噴出一團黑煙，重載作業冒出持續的煙柱，冷車冒白煙
+- 停車時煙霧堆積在駕駛室上方，行駛時彎成一道尾跡，並被風吹走
+- 設定選單帶有即時煙度計、四種預設、24 項設定、每輛車的獨立設定和測試按鈕
+- 使用 AdBlue 的車輛煙更少，電動車輛不冒煙
+- 相容 ProDrive EVO：ProSmoke EVO 開啟時，其排氣煙霧會暫停
+- 多人遊戲：每位玩家擁有自己的設定
+
+選單：左 Ctrl + H（可在遊戲的控制設定中更改）]]></ct>
+    </description>
+
+    <iconFilename>icon_proSmokeEVO.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/ProSmokeEVO.lua"/>
+    </extraSourceFiles>
+
+    <actions>
+        <action name="PROSMOKE_MENU" category="ONFOOT VEHICLE" axisType="HALF"/>
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="PROSMOKE_MENU">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_h"/>
+        </actionBinding>
+    </inputBinding>
+
+    <l10n filenamePrefix="l10n/l10n"/>
+</modDesc>

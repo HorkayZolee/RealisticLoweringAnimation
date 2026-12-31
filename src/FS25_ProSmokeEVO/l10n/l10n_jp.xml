@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO：排気煙の設定"/>
+        <text name="ps_noVehicle" text="近くに車両がありません"/>
+        <text name="ps_opacity" text="煙濃度"/>
+        <text name="ps_m_rpm" text="回転数"/>
+        <text name="ps_m_load" text="負荷"/>
+        <text name="ps_m_boost" text="ターボ"/>
+        <text name="ps_preset_modern" text="最新型"/>
+        <text name="ps_preset_working" text="作業用"/>
+        <text name="ps_preset_classic" text="クラシック"/>
+        <text name="ps_preset_pulling" text="プリング"/>
+        <text name="ps_help_preset_modern" text="排ガス処理付きのきれいなエンジン。薄いもやだけで黒煙はわずかです。"/>
+        <text name="ps_help_preset_working" text="手入れされた作業用ディーゼル。強く引くときだけ黒煙が出ます。"/>
+        <text name="ps_help_preset_classic" text="昔の機械式ディーゼル。空ぶかしのたびに黒い雲を吹き出します。"/>
+        <text name="ps_help_preset_pulling" text="トラクタープリング用に燃料を増やしたポンプ。濃い煙が出続けます。"/>
+        <text name="ps_tab_smoke" text="煙"/>
+        <text name="ps_tab_air" text="空気"/>
+        <text name="ps_tab_engine" text="エンジン"/>
+        <text name="ps_tab_vehicle" text="車両"/>
+        <text name="ps_tab_video" text="表示"/>
+        <text name="ps_black" text="黒煙"/>
+        <text name="ps_density" text="濃さ"/>
+        <text name="ps_size" text="雲の大きさ"/>
+        <text name="ps_duration" text="空中に残る時間"/>
+        <text name="ps_idle" text="アイドリングの煙"/>
+        <text name="ps_tone" text="茶色み"/>
+        <text name="ps_speed" text="噴き出す強さ"/>
+        <text name="ps_turbulence" text="乱れ"/>
+        <text name="ps_wind" text="風による流れ"/>
+        <text name="ps_rise" text="上昇"/>
+        <text name="ps_throttle" text="空ぶかし"/>
+        <text name="ps_load" text="負荷時の煙"/>
+        <text name="ps_cold" text="冷間始動"/>
+        <text name="ps_wear" text="エンジンの消耗"/>
+        <text name="ps_modern" text="AdBlue搭載エンジン"/>
+        <text name="ps_model" text="この車両の煙"/>
+        <text name="ps_modelAmount" text="この車両の量"/>
+        <text name="ps_tractors" text="トラクター"/>
+        <text name="ps_harvesters" text="収穫機"/>
+        <text name="ps_trucks" text="トラック"/>
+        <text name="ps_cars" text="乗用車・バイク・クアッド"/>
+        <text name="ps_quality" text="品質"/>
+        <text name="ps_distance" text="表示距離"/>
+        <text name="ps_cabin" text="キャビンの視界を確保"/>
+        <text name="ps_quality_1" text="低"/>
+        <text name="ps_quality_2" text="中"/>
+        <text name="ps_quality_3" text="高"/>
+        <text name="ps_quality_4" text="最高"/>
+        <text name="ps_help_black" text="エンジンが出すすすの量。0 %では灰色の排気だけになります。"/>
+        <text name="ps_help_density" text="煙が後ろの景色を隠す度合い。すべての煙に効きます。"/>
+        <text name="ps_help_size" text="排気口から消えるまでの煙の塊の大きさ。"/>
+        <text name="ps_help_duration" text="煙が消えるまで空中に漂う時間。"/>
+        <text name="ps_help_idle" text="アイドリング中や無負荷時の薄い灰色の排気。"/>
+        <text name="ps_help_tone" text="0 %は冷たい黒、100 %は夕日に透けたような茶色いすす。"/>
+        <text name="ps_help_speed" text="ガスが噴き出す勢い。圧力が高いほど雲が高く上がります。"/>
+        <text name="ps_help_turbulence" text="噴流が揺れて塊に割れる度合い。0 %は静かな柱になります。"/>
+        <text name="ps_help_wind" text="マップの風が煙を運ぶ度合い。"/>
+        <text name="ps_help_rise" text="暖かい煙が昇る速さ。0 %ではその場に漂います。"/>
+        <text name="ps_help_throttle" text="アクセルを開けた直後、ターボが追いつくまでの黒い雲。"/>
+        <text name="ps_help_load" text="エンジンが強く引いている間の持続的な黒煙。"/>
+        <text name="ps_help_cold" text="冷えたエンジンの白煙と始動時の黒煙。"/>
+        <text name="ps_help_wear" text="傷んだエンジンの煙の増え方。修理すると減ります。"/>
+        <text name="ps_help_modern" text="AdBlueタンク付きの車両はよりきれいです。その煙の割合。"/>
+        <text name="ps_help_model" text="オフ＝この車両は煙を出しません。"/>
+        <text name="ps_help_modelAmount" text="この車両の煙を他の車両より多く、または少なくします。"/>
+        <text name="ps_help_tractors" text="トラクターと、下にない機械すべての煙。"/>
+        <text name="ps_help_harvesters" text="コンバイン、ハーベスター、ビート収穫機の煙。"/>
+        <text name="ps_help_trucks" text="トラックの煙。"/>
+        <text name="ps_help_cars" text="乗用車、ピックアップ、バイク、クアッドの煙の割合。0 %＝煙なし。"/>
+        <text name="ps_help_quality" text="煙の塊の数。多くの機械が同時に煙を出すときは下げてください。"/>
+        <text name="ps_help_distance" text="これより遠い煙は描画しません。"/>
+        <text name="ps_help_cabin" text="キャビンから見るとき、目の前に煙を出しません。"/>
+        <text name="ps_help_power" text="MODのオン・オフ。オフ＝ゲームの排気効果。"/>
+        <text name="ps_help_test" text="アクセルを二度あおり、走らずに結果を確認できます。"/>
+        <text name="ps_help_defaults" text="すべての値とすべての車両を初期状態に戻します。"/>
+        <text name="ps_help_reset" text="元の値に戻します。"/>
+        <text name="ps_test" text="空ぶかしを試す"/>
+        <text name="ps_defaults" text="初期化"/>
+        <text name="ps_keys" text="ホイール：微調整・右クリック：元の値・Esc：閉じる"/>
+        <text name="ps_hint" text="値にマウスを合わせると説明が出ます。変更はすぐトラクターに反映されます。"/>
+        <text name="ps_testNeedsEngine" text="試すには車両のエンジンをかけてください。"/>
+        <text name="ps_scope_vehicle" text="この車両"/>
+        <text name="ps_scope_all" text="すべての車両"/>
+        <text name="ps_help_scope_vehicle" text="変更はこの車両だけに適用されます。以後は独自の値（赤い点）を持ち、他の車両には連動しません。"/>
+        <text name="ps_help_scope_all" text="変更は独自の値を持つ車両も含め、すべての車両に適用されます。"/>
+        <text name="ps_help_defaults_vehicle" text="この車両は再び全車両共通の値を使います。"/>
+        <text name="ps_confirmDefaults" text="各車両の独自の値も削除されます。もう一度クリックすると確定します。"/>
+        <text name="ps_noteVideo" text="これらの値はすべての車両に適用されます。"/>
+    </texts>
+</l10n>

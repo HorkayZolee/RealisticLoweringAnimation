@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: настройки дыма"/>
+        <text name="ps_noVehicle" text="Рядом нет техники"/>
+        <text name="ps_opacity" text="Дымность"/>
+        <text name="ps_m_rpm" text="Обороты"/>
+        <text name="ps_m_load" text="Нагрузка"/>
+        <text name="ps_m_boost" text="Турбо"/>
+        <text name="ps_preset_modern" text="Новый"/>
+        <text name="ps_preset_working" text="Рабочий"/>
+        <text name="ps_preset_classic" text="Классика"/>
+        <text name="ps_preset_pulling" text="Пуллинг"/>
+        <text name="ps_help_preset_modern" text="Чистый двигатель с очисткой выхлопа: лёгкая дымка и мало чёрного дыма."/>
+        <text name="ps_help_preset_working" text="Ухоженный рабочий дизель: чёрный дым только при тяжёлой тяге."/>
+        <text name="ps_help_preset_classic" text="Старый механический дизель: каждая перегазовка выбрасывает чёрное облако."/>
+        <text name="ps_help_preset_pulling" text="Форсированный насос для трактор-пуллинга: топлива с избытком, густой дым без перерыва."/>
+        <text name="ps_tab_smoke" text="Дым"/>
+        <text name="ps_tab_air" text="Воздух"/>
+        <text name="ps_tab_engine" text="Двигатель"/>
+        <text name="ps_tab_vehicle" text="Техника"/>
+        <text name="ps_tab_video" text="Экран"/>
+        <text name="ps_black" text="Чёрный дым"/>
+        <text name="ps_density" text="Плотность"/>
+        <text name="ps_size" text="Размер облака"/>
+        <text name="ps_duration" text="Время в воздухе"/>
+        <text name="ps_idle" text="Дым на холостых"/>
+        <text name="ps_tone" text="Коричневый оттенок"/>
+        <text name="ps_speed" text="Сила выхлопа"/>
+        <text name="ps_turbulence" text="Турбулентность"/>
+        <text name="ps_wind" text="Снос ветром"/>
+        <text name="ps_rise" text="Подъём"/>
+        <text name="ps_throttle" text="Перегазовки"/>
+        <text name="ps_load" text="Дым под нагрузкой"/>
+        <text name="ps_cold" text="Холодный пуск"/>
+        <text name="ps_wear" text="Износ двигателя"/>
+        <text name="ps_modern" text="Двигатели с AdBlue"/>
+        <text name="ps_model" text="Дым этой машины"/>
+        <text name="ps_modelAmount" text="Количество для этой машины"/>
+        <text name="ps_tractors" text="Тракторы"/>
+        <text name="ps_harvesters" text="Комбайны"/>
+        <text name="ps_trucks" text="Грузовики"/>
+        <text name="ps_cars" text="Легковые, мото и квадро"/>
+        <text name="ps_quality" text="Качество"/>
+        <text name="ps_distance" text="Виден до"/>
+        <text name="ps_cabin" text="Чистый вид из кабины"/>
+        <text name="ps_quality_1" text="Низкое"/>
+        <text name="ps_quality_2" text="Среднее"/>
+        <text name="ps_quality_3" text="Высокое"/>
+        <text name="ps_quality_4" text="Ультра"/>
+        <text name="ps_help_black" text="Сколько сажи даёт двигатель. При 0 % остаётся только серый выхлоп."/>
+        <text name="ps_help_density" text="Насколько дым закрывает то, что за ним. Относится ко всему дыму."/>
+        <text name="ps_help_size" text="Размер клубов от трубы до полного рассеивания."/>
+        <text name="ps_help_duration" text="Как долго дым висит в воздухе, прежде чем исчезнет."/>
+        <text name="ps_help_idle" text="Тонкий серый выхлоп на холостых или без нагрузки."/>
+        <text name="ps_help_tone" text="0 % = холодный чёрный, 100 % = коричневая сажа, как против вечернего солнца."/>
+        <text name="ps_help_speed" text="С какой силой газ вырывается из трубы: больше давление, выше облака."/>
+        <text name="ps_help_turbulence" text="Насколько струя качается и рвётся на клубы. 0 % = спокойный столб."/>
+        <text name="ps_help_wind" text="Насколько далеко ветер карты уносит дым."/>
+        <text name="ps_help_rise" text="Как быстро поднимается тёплый дым. 0 % = остаётся на месте."/>
+        <text name="ps_help_throttle" text="Чёрное облако сразу после нажатия газа, пока турбина не догонит."/>
+        <text name="ps_help_load" text="Постоянный чёрный дым, когда двигатель тянет с трудом."/>
+        <text name="ps_help_cold" text="Белый дым холодного двигателя и чёрное облако при пуске."/>
+        <text name="ps_help_wear" text="Насколько сильнее дымит повреждённый двигатель. Ремонт помогает."/>
+        <text name="ps_help_modern" text="Машины с баком AdBlue чище: их доля дыма."/>
+        <text name="ps_help_model" text="Выкл = эта машина не дымит."/>
+        <text name="ps_help_modelAmount" text="Эта машина дымит сильнее или слабее остальных."/>
+        <text name="ps_help_tractors" text="Дым тракторов и машин, не указанных ниже."/>
+        <text name="ps_help_harvesters" text="Дым зерновых, кормоуборочных и свеклоуборочных комбайнов."/>
+        <text name="ps_help_trucks" text="Дым грузовиков."/>
+        <text name="ps_help_cars" text="Доля дыма для легковых, пикапов, мотоциклов и квадроциклов. 0 % = без дыма."/>
+        <text name="ps_help_quality" text="Число клубов. Уменьшите, если дымит сразу много машин."/>
+        <text name="ps_help_distance" text="Дальше дым не рисуется."/>
+        <text name="ps_help_cabin" text="Никакого дыма прямо перед глазами при виде из кабины."/>
+        <text name="ps_help_power" text="Включает или выключает мод. Выкл = эффект выхлопа игры."/>
+        <text name="ps_help_test" text="Дважды даёт газ, чтобы увидеть результат без езды."/>
+        <text name="ps_help_defaults" text="Все значения и все машины в исходное состояние."/>
+        <text name="ps_help_reset" text="Вернуть исходное значение."/>
+        <text name="ps_test" text="Проверить газ"/>
+        <text name="ps_defaults" text="Сбросить"/>
+        <text name="ps_keys" text="Колесо: точно · Правая кнопка: исходное значение · Esc: закрыть"/>
+        <text name="ps_hint" text="Наведите мышь на значение, чтобы узнать, что оно делает. Результат сразу виден на тракторе."/>
+        <text name="ps_testNeedsEngine" text="Для проверки заведите двигатель машины."/>
+        <text name="ps_scope_vehicle" text="Эта машина"/>
+        <text name="ps_scope_all" text="Все машины"/>
+        <text name="ps_help_scope_vehicle" text="Изменения касаются только этой машины. С этого момента у неё свои значения (красная точка), за остальными она не следует."/>
+        <text name="ps_help_scope_all" text="Изменения касаются всех машин, в том числе со своими значениями."/>
+        <text name="ps_help_defaults_vehicle" text="Эта машина снова использует общие значения."/>
+        <text name="ps_confirmDefaults" text="Это удалит и свои значения отдельных машин. Нажмите ещё раз для подтверждения."/>
+        <text name="ps_noteVideo" text="Эти значения общие для всех машин."/>
+    </texts>
+</l10n>

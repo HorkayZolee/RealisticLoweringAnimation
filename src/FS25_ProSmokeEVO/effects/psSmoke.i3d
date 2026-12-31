@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="psSmoke" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="psSmoke_diffuse.dds"/>
+    <File fileId="2" filename="psSmoke_lightmap.dds"/>
+    <File fileId="3" filename="$data/shared/default_normal.png"/>
+    <File fileId="4" filename="$data/shared/default_specular.png"/>
+    <File fileId="5" filename="psSmokeShader.xml"/>
+  </Files>
+
+  <Materials>
+    <Material name="psEmitter_mat" materialId="1" diffuseColor="0.5 0.5 0.5 1">
+    </Material>
+    <Material name="psSootThin_mat" materialId="2" alphaBlending="true" customShaderId="5" customShaderVariation="puff" shadingRate="2x2">
+      <Texture fileId="1"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+      <Custommap name="lightMap" fileId="2"/>
+      <CustomParameter name="colorAlpha" value="0.0145 0.0145 0.015 0.4"/>
+      <CustomParameter name="thinColor" value="0.066 0.057 0.052 0.85"/>
+      <CustomParameter name="puffLife" value="0 15 0.75 2.6"/>
+      <CustomParameter name="puffShape" value="0.62 0.2 0.002 0.4"/>
+      <CustomParameter name="viewClip" value="0 0.6 0.1 1"/>
+    </Material>
+    <Material name="psSootMid_mat" materialId="3" alphaBlending="true" customShaderId="5" customShaderVariation="puff" shadingRate="2x2">
+      <Texture fileId="1"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+      <Custommap name="lightMap" fileId="2"/>
+      <CustomParameter name="colorAlpha" value="0.0145 0.0145 0.015 1.5"/>
+      <CustomParameter name="thinColor" value="0.066 0.057 0.052 0.85"/>
+      <CustomParameter name="puffLife" value="0 15 0.75 2.6"/>
+      <CustomParameter name="puffShape" value="0.62 0.2 0.002 0.4"/>
+      <CustomParameter name="viewClip" value="0 0.6 0.1 1"/>
+    </Material>
+    <Material name="psSootDense_mat" materialId="4" alphaBlending="true" customShaderId="5" customShaderVariation="puff" shadingRate="2x2">
+      <Texture fileId="1"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+      <Custommap name="lightMap" fileId="2"/>
+      <CustomParameter name="colorAlpha" value="0.0145 0.0145 0.015 4.2"/>
+      <CustomParameter name="thinColor" value="0.066 0.057 0.052 0.85"/>
+      <CustomParameter name="puffLife" value="0 15 0.75 2.6"/>
+      <CustomParameter name="puffShape" value="0.62 0.2 0.002 0.4"/>
+      <CustomParameter name="viewClip" value="0 0.6 0.1 1"/>
+    </Material>
+    <Material name="psVeil_mat" materialId="5" alphaBlending="true" customShaderId="5" customShaderVariation="puff" shadingRate="2x2">
+      <Texture fileId="1"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+      <Custommap name="lightMap" fileId="2"/>
+      <CustomParameter name="colorAlpha" value="0.0165 0.016 0.0165 1.1"/>
+      <CustomParameter name="thinColor" value="0.066 0.057 0.052 0.85"/>
+      <CustomParameter name="puffLife" value="3 15 0.9 2.2"/>
+      <CustomParameter name="puffShape" value="0.45 0.22 0.05 0.3"/>
+      <CustomParameter name="viewClip" value="0 0.6 0.1 1"/>
+    </Material>
+    <Material name="psHaze_mat" materialId="6" alphaBlending="true" customShaderId="5" customShaderVariation="puff" shadingRate="2x2">
+      <Texture fileId="1"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+      <Custommap name="lightMap" fileId="2"/>
+      <CustomParameter name="colorAlpha" value="0.13 0.12 0.11 0.22"/>
+      <CustomParameter name="thinColor" value="0.22 0.2 0.18 0.85"/>
+      <CustomParameter name="puffLife" value="5 15 1 2"/>
+      <CustomParameter name="puffShape" value="0.6 0.2 0.08 0.35"/>
+      <CustomParameter name="viewClip" value="0 0.6 0.1 1"/>
+    </Material>
+  </Materials>
+
+  <Shapes externalShapesFile="psSmoke.i3d.shapes">
+  </Shapes>
+
+  <Dynamics>
+    <ParticleSystem name="psHaze" dynamicId="1" type="sprite" rate="0.08" lifespan="3400" maxCount="1500" speed="0.0035" speedRandom="0.0012" tangentSpeed="0.12" normalSpeed="1" damping="0.85" spriteScaleX="0.26" spriteScaleY="0.26" spriteScaleXGain="0.00036" spriteScaleYGain="0.00036" blendFactor="1" blendInFactor="0" blendOutFactor="1" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.0004" deltaRotateMax="0.0004" textureAtlasSizeX="8" textureAtlasSizeY="8">
+      <Gravity force="0 0.22 0"/>
+    </ParticleSystem>
+    <ParticleSystem name="psVeil" dynamicId="2" type="sprite" rate="0.09" lifespan="4600" maxCount="1500" speed="0.004" speedRandom="0.002" tangentSpeed="0.2" normalSpeed="1" damping="0.88" spriteScaleX="0.55" spriteScaleY="0.55" spriteScaleXGain="0.00052" spriteScaleYGain="0.00052" blendFactor="1" blendInFactor="0" blendOutFactor="1" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.00035" deltaRotateMax="0.00035" textureAtlasSizeX="8" textureAtlasSizeY="8">
+      <Gravity force="0 0.2 0"/>
+    </ParticleSystem>
+    <ParticleSystem name="psSootThin" dynamicId="3" type="sprite" rate="0.3" lifespan="4200" maxCount="1500" speed="0.005" speedRandom="0.0025" tangentSpeed="0.14" normalSpeed="1" damping="0.88" spriteScaleX="0.4" spriteScaleY="0.4" spriteScaleXGain="0.0004" spriteScaleYGain="0.0004" blendFactor="1" blendInFactor="0" blendOutFactor="1" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.0005" deltaRotateMax="0.0005" textureAtlasSizeX="8" textureAtlasSizeY="8">
+      <Gravity force="0 0.2 0"/>
+    </ParticleSystem>
+    <ParticleSystem name="psSootMid" dynamicId="4" type="sprite" rate="0.3" lifespan="4200" maxCount="1500" speed="0.005" speedRandom="0.0025" tangentSpeed="0.14" normalSpeed="1" damping="0.88" spriteScaleX="0.4" spriteScaleY="0.4" spriteScaleXGain="0.0004" spriteScaleYGain="0.0004" blendFactor="1" blendInFactor="0" blendOutFactor="1" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.0005" deltaRotateMax="0.0005" textureAtlasSizeX="8" textureAtlasSizeY="8">
+      <Gravity force="0 0.2 0"/>
+    </ParticleSystem>
+    <ParticleSystem name="psSootDense" dynamicId="5" type="sprite" rate="0.3" lifespan="4200" maxCount="1500" speed="0.005" speedRandom="0.0025" tangentSpeed="0.14" normalSpeed="1" damping="0.88" spriteScaleX="0.4" spriteScaleY="0.4" spriteScaleXGain="0.0004" spriteScaleYGain="0.0004" blendFactor="1" blendInFactor="0" blendOutFactor="1" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.0005" deltaRotateMax="0.0005" textureAtlasSizeX="8" textureAtlasSizeY="8">
+      <Gravity force="0 0.2 0"/>
+    </ParticleSystem>
+  </Dynamics>
+
+  <Scene>
+    <Dynamic name="psHaze" dynamicId="1" emitterShapeNodeId="11" clipDistance="300" nodeId="10" castsShadows="false" receiveShadows="true" distanceBlending="false" materialIds="6">
+      <Shape name="psHazeEmitter" scale="0.1 0.1 0.1" shapeId="2" nodeId="11" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Dynamic>
+    <Dynamic name="psVeil" dynamicId="2" emitterShapeNodeId="13" clipDistance="300" nodeId="12" castsShadows="false" receiveShadows="true" distanceBlending="false" materialIds="5">
+      <Shape name="psVeilEmitter" scale="0.1 0.1 0.1" shapeId="2" nodeId="13" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Dynamic>
+    <Dynamic name="psSootThin" dynamicId="3" emitterShapeNodeId="15" clipDistance="300" nodeId="14" castsShadows="false" receiveShadows="true" distanceBlending="false" materialIds="2">
+      <Shape name="psSootThinEmitter" scale="0.1 0.1 0.1" shapeId="2" nodeId="15" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Dynamic>
+    <Dynamic name="psSootMid" dynamicId="4" emitterShapeNodeId="17" clipDistance="300" nodeId="16" castsShadows="false" receiveShadows="true" distanceBlending="false" materialIds="3">
+      <Shape name="psSootMidEmitter" scale="0.1 0.1 0.1" shapeId="2" nodeId="17" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Dynamic>
+    <Dynamic name="psSootDense" dynamicId="5" emitterShapeNodeId="19" clipDistance="300" nodeId="18" castsShadows="false" receiveShadows="true" distanceBlending="false" materialIds="4">
+      <Shape name="psSootDenseEmitter" scale="0.1 0.1 0.1" shapeId="2" nodeId="19" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Dynamic>
+  </Scene>
+
+</i3D>

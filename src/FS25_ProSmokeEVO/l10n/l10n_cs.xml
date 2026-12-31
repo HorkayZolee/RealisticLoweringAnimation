@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO：排气烟雾设置"/>
+        <text name="ps_noVehicle" text="附近没有车辆"/>
+        <text name="ps_opacity" text="烟度"/>
+        <text name="ps_m_rpm" text="转速"/>
+        <text name="ps_m_load" text="负载"/>
+        <text name="ps_m_boost" text="涡轮"/>
+        <text name="ps_preset_modern" text="现代"/>
+        <text name="ps_preset_working" text="作业"/>
+        <text name="ps_preset_classic" text="经典"/>
+        <text name="ps_preset_pulling" text="拉力赛"/>
+        <text name="ps_help_preset_modern" text="带尾气处理的清洁发动机：只有薄雾，几乎没有黑烟。"/>
+        <text name="ps_help_preset_working" text="保养良好的作业柴油机：只有重载牵引时才冒黑烟。"/>
+        <text name="ps_help_preset_classic" text="老式机械柴油机：每次轰油门都喷出黑云。"/>
+        <text name="ps_help_preset_pulling" text="为拖拉机拉力赛调大的油泵：燃油过量，浓烟不断。"/>
+        <text name="ps_tab_smoke" text="烟雾"/>
+        <text name="ps_tab_air" text="空气"/>
+        <text name="ps_tab_engine" text="发动机"/>
+        <text name="ps_tab_vehicle" text="车辆"/>
+        <text name="ps_tab_video" text="显示"/>
+        <text name="ps_black" text="黑烟"/>
+        <text name="ps_density" text="浓度"/>
+        <text name="ps_size" text="烟云大小"/>
+        <text name="ps_duration" text="空中停留时间"/>
+        <text name="ps_idle" text="怠速烟雾"/>
+        <text name="ps_tone" text="棕色色调"/>
+        <text name="ps_speed" text="喷出力度"/>
+        <text name="ps_turbulence" text="湍流"/>
+        <text name="ps_wind" text="随风飘散"/>
+        <text name="ps_rise" text="上升"/>
+        <text name="ps_throttle" text="轰油门"/>
+        <text name="ps_load" text="负载时的烟"/>
+        <text name="ps_cold" text="冷启动"/>
+        <text name="ps_wear" text="发动机磨损"/>
+        <text name="ps_modern" text="带AdBlue的发动机"/>
+        <text name="ps_model" text="此车辆的烟雾"/>
+        <text name="ps_modelAmount" text="此车辆的烟量"/>
+        <text name="ps_tractors" text="拖拉机"/>
+        <text name="ps_harvesters" text="收割机"/>
+        <text name="ps_trucks" text="卡车"/>
+        <text name="ps_cars" text="汽车、摩托车和四轮车"/>
+        <text name="ps_quality" text="质量"/>
+        <text name="ps_distance" text="可见距离"/>
+        <text name="ps_cabin" text="保持驾驶室视野"/>
+        <text name="ps_quality_1" text="低"/>
+        <text name="ps_quality_2" text="中"/>
+        <text name="ps_quality_3" text="高"/>
+        <text name="ps_quality_4" text="极高"/>
+        <text name="ps_help_black" text="发动机产生的烟灰量。0 %时只剩灰色尾气。"/>
+        <text name="ps_help_density" text="烟雾遮挡后方景物的程度，对所有烟雾有效。"/>
+        <text name="ps_help_size" text="烟团从排气口到消散的大小。"/>
+        <text name="ps_help_duration" text="烟雾消失前在空中停留的时间。"/>
+        <text name="ps_help_idle" text="怠速或无负载时的淡灰色尾气。"/>
+        <text name="ps_help_tone" text="0 %为冷黑色，100 %为夕阳下的棕色烟灰。"/>
+        <text name="ps_help_speed" text="气体喷出的力度：压力越大，烟云越高。"/>
+        <text name="ps_help_turbulence" text="烟柱摆动并碎成团块的程度。0 %为平静的烟柱。"/>
+        <text name="ps_help_wind" text="地图的风把烟雾带走的程度。"/>
+        <text name="ps_help_rise" text="热烟上升的速度。0 %时停在原处。"/>
+        <text name="ps_help_throttle" text="踩下油门后、涡轮跟上之前的黑云。"/>
+        <text name="ps_help_load" text="发动机吃力牵引时持续的黑烟。"/>
+        <text name="ps_help_cold" text="冷发动机的白烟和启动时的黑烟。"/>
+        <text name="ps_help_wear" text="受损发动机多冒多少烟，修理后会减少。"/>
+        <text name="ps_help_modern" text="带AdBlue罐的车辆更清洁：它们的烟量比例。"/>
+        <text name="ps_help_model" text="关闭＝此车辆不冒烟。"/>
+        <text name="ps_help_modelAmount" text="让此车辆比其他车辆冒更多或更少的烟。"/>
+        <text name="ps_help_tractors" text="拖拉机以及下方未列出的所有机械的烟雾。"/>
+        <text name="ps_help_harvesters" text="联合收割机、青贮收割机和甜菜收获机的烟雾。"/>
+        <text name="ps_help_trucks" text="卡车的烟雾。"/>
+        <text name="ps_help_cars" text="轿车、皮卡、摩托车和四轮车的烟量比例。0 %＝无烟。"/>
+        <text name="ps_help_quality" text="烟团数量。很多机械同时冒烟时请调低。"/>
+        <text name="ps_help_distance" text="更远处不绘制烟雾。"/>
+        <text name="ps_help_cabin" text="从驾驶室向外看时，眼前不会有烟。"/>
+        <text name="ps_help_power" text="开启或关闭模组。关闭＝游戏的排气效果。"/>
+        <text name="ps_help_test" text="轰两次油门，无需驾驶即可看到效果。"/>
+        <text name="ps_help_defaults" text="所有数值和所有车辆恢复到初始状态。"/>
+        <text name="ps_help_reset" text="恢复原始值。"/>
+        <text name="ps_test" text="测试轰油门"/>
+        <text name="ps_defaults" text="恢复默认"/>
+        <text name="ps_keys" text="滚轮：微调 · 右键：原始值 · Esc：关闭"/>
+        <text name="ps_hint" text="将鼠标移到数值上查看其作用，改动会立即显示在拖拉机上。"/>
+        <text name="ps_testNeedsEngine" text="请先启动一辆车的发动机再测试。"/>
+        <text name="ps_scope_vehicle" text="此车辆"/>
+        <text name="ps_scope_all" text="所有车辆"/>
+        <text name="ps_help_scope_vehicle" text="更改只对此车辆生效。此后它有自己的数值（红点），不再跟随其他车辆。"/>
+        <text name="ps_help_scope_all" text="更改对所有车辆生效，包括有自己数值的车辆。"/>
+        <text name="ps_help_defaults_vehicle" text="此车辆重新使用所有车辆的通用数值。"/>
+        <text name="ps_confirmDefaults" text="这也会删除各车辆自己的数值。再次点击以确认。"/>
+        <text name="ps_noteVideo" text="这些数值适用于所有车辆。"/>
+    </texts>
+</l10n>

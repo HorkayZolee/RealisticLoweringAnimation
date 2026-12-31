@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: inställningar för avgasrök"/>
+        <text name="ps_noVehicle" text="Inget fordon i närheten"/>
+        <text name="ps_opacity" text="Röktäthet"/>
+        <text name="ps_m_rpm" text="Varvtal"/>
+        <text name="ps_m_load" text="Belastning"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Modern"/>
+        <text name="ps_preset_working" text="Arbete"/>
+        <text name="ps_preset_classic" text="Klassisk"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Ren motor med avgasrening: ett lätt dis och lite svart rök."/>
+        <text name="ps_help_preset_working" text="Välskött arbetsdiesel: svart rök bara när den måste dra tungt."/>
+        <text name="ps_help_preset_classic" text="Gammal mekanisk diesel: varje gaspådrag blåser ut ett svart moln."/>
+        <text name="ps_help_preset_pulling" text="Uppskruvad pump för tractor pulling: alldeles för mycket diesel, tät rök utan paus."/>
+        <text name="ps_tab_smoke" text="Rök"/>
+        <text name="ps_tab_air" text="Luft"/>
+        <text name="ps_tab_engine" text="Motor"/>
+        <text name="ps_tab_vehicle" text="Fordon"/>
+        <text name="ps_tab_video" text="Bild"/>
+        <text name="ps_black" text="Svart rök"/>
+        <text name="ps_density" text="Täthet"/>
+        <text name="ps_size" text="Molnets storlek"/>
+        <text name="ps_duration" text="Tid i luften"/>
+        <text name="ps_idle" text="Rök på tomgång"/>
+        <text name="ps_tone" text="Brun ton"/>
+        <text name="ps_speed" text="Utblåskraft"/>
+        <text name="ps_turbulence" text="Turbulens"/>
+        <text name="ps_wind" text="Förs med av vinden"/>
+        <text name="ps_rise" text="Stigning"/>
+        <text name="ps_throttle" text="Gaspådrag"/>
+        <text name="ps_load" text="Rök under belastning"/>
+        <text name="ps_cold" text="Kallstart"/>
+        <text name="ps_wear" text="Motorns slitage"/>
+        <text name="ps_modern" text="Motorer med AdBlue"/>
+        <text name="ps_model" text="Rök för det här fordonet"/>
+        <text name="ps_modelAmount" text="Mängd för det här fordonet"/>
+        <text name="ps_tractors" text="Traktorer"/>
+        <text name="ps_harvesters" text="Skördemaskiner"/>
+        <text name="ps_trucks" text="Lastbilar"/>
+        <text name="ps_cars" text="Bilar, motorcyklar, fyrhjulingar"/>
+        <text name="ps_quality" text="Kvalitet"/>
+        <text name="ps_distance" text="Synlig till"/>
+        <text name="ps_cabin" text="Håll hytten fri"/>
+        <text name="ps_quality_1" text="Låg"/>
+        <text name="ps_quality_2" text="Medel"/>
+        <text name="ps_quality_3" text="Hög"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Hur mycket sot motorn ger. Vid 0 % finns bara de grå avgaserna kvar."/>
+        <text name="ps_help_density" text="Hur väl röken döljer det som är bakom. Gäller all rök."/>
+        <text name="ps_help_size" text="Puffarnas storlek, från röret tills de löses upp."/>
+        <text name="ps_help_duration" text="Hur länge röken hänger i luften innan den försvinner."/>
+        <text name="ps_help_idle" text="Tunna grå avgaser på tomgång eller utan belastning."/>
+        <text name="ps_help_tone" text="0 % = kallsvart, 100 % = brunt sot, som mot kvällssolen."/>
+        <text name="ps_help_speed" text="Hur hårt gasen skjuts ut: mer tryck ger högre moln."/>
+        <text name="ps_help_turbulence" text="Hur mycket strålen svajar och bryts upp i bollar. 0 % = lugn pelare."/>
+        <text name="ps_help_wind" text="Hur långt kartans vind för med sig röken."/>
+        <text name="ps_help_rise" text="Hur snabbt den varma röken stiger. 0 % = den blir hängande."/>
+        <text name="ps_help_throttle" text="Svart moln direkt när du gasar, tills turbon hinner ikapp."/>
+        <text name="ps_help_load" text="Jämn svart rök när motorn drar tungt."/>
+        <text name="ps_help_cold" text="Vit rök från en kall motor och det svarta molnet vid start."/>
+        <text name="ps_help_wear" text="Hur mycket mer en skadad motor ryker. Reparation hjälper."/>
+        <text name="ps_help_modern" text="Fordon med AdBlue-tank är renare: deras del av röken."/>
+        <text name="ps_help_model" text="Av = ingen rök från detta fordon."/>
+        <text name="ps_help_modelAmount" text="Får detta fordon att ryka mer eller mindre än de andra."/>
+        <text name="ps_help_tractors" text="Rök för traktorer och alla maskiner som inte står nedan."/>
+        <text name="ps_help_harvesters" text="Rök för tröskor, hackar och betupptagare."/>
+        <text name="ps_help_trucks" text="Rök för lastbilar."/>
+        <text name="ps_help_cars" text="Del av röken för bilar, pickuper, motorcyklar och fyrhjulingar. 0 % = ingen rök."/>
+        <text name="ps_help_quality" text="Antal puffar. Sänk om många maskiner ryker samtidigt."/>
+        <text name="ps_help_distance" text="Längre bort ritas ingen rök."/>
+        <text name="ps_help_cabin" text="Ingen rök precis framför ögonen när du tittar ut från hytten."/>
+        <text name="ps_help_power" text="Slår på eller av modden. Av = spelets avgaseffekt."/>
+        <text name="ps_help_test" text="Gasar två gånger så att du ser resultatet utan att köra."/>
+        <text name="ps_help_defaults" text="Alla värden och alla fordon tillbaka till ursprungsläget."/>
+        <text name="ps_help_reset" text="Tillbaka till ursprungsvärdet."/>
+        <text name="ps_test" text="Testa gaspådrag"/>
+        <text name="ps_defaults" text="Återställ"/>
+        <text name="ps_keys" text="Hjul: fina steg · Högerklick: ursprungsvärde · Esc: stäng"/>
+        <text name="ps_hint" text="För musen över ett värde för att se vad det gör. Ändringen syns direkt på traktorn."/>
+        <text name="ps_testNeedsEngine" text="Starta motorn på ett fordon för testet."/>
+        <text name="ps_scope_vehicle" text="Detta fordon"/>
+        <text name="ps_scope_all" text="Alla fordon"/>
+        <text name="ps_help_scope_vehicle" text="Ändringar gäller bara detta fordon. Från och med då har det egna värden (röd prick) och följer inte längre de andra."/>
+        <text name="ps_help_scope_all" text="Ändringar gäller alla fordon, även dem med egna värden."/>
+        <text name="ps_help_defaults_vehicle" text="Detta fordon använder åter värdena för alla fordon."/>
+        <text name="ps_confirmDefaults" text="Detta raderar även enskilda fordons egna värden. Klicka igen för att bekräfta."/>
+        <text name="ps_noteVideo" text="Dessa värden gäller alla fordon."/>
+    </texts>
+</l10n>

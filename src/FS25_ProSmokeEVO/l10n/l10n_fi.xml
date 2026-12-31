@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: pakokaasun savun asetukset"/>
+        <text name="ps_noVehicle" text="Ei ajoneuvoa lähellä"/>
+        <text name="ps_opacity" text="Savun tiheys"/>
+        <text name="ps_m_rpm" text="Kierrokset"/>
+        <text name="ps_m_load" text="Kuorma"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Moderni"/>
+        <text name="ps_preset_working" text="Työ"/>
+        <text name="ps_preset_classic" text="Klassinen"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Puhdas moottori pakokaasujen puhdistuksella: kevyt utu ja vähän mustaa savua."/>
+        <text name="ps_help_preset_working" text="Hyvin huollettu työdiesel: mustaa savua vain raskaassa vedossa."/>
+        <text name="ps_help_preset_classic" text="Vanha mekaaninen diesel: jokainen kaasutus puhaltaa mustan pilven."/>
+        <text name="ps_help_preset_pulling" text="Viritetty pumppu tractor pullingiin: aivan liikaa dieseliä, sakeaa savua tauotta."/>
+        <text name="ps_tab_smoke" text="Savu"/>
+        <text name="ps_tab_air" text="Ilma"/>
+        <text name="ps_tab_engine" text="Moottori"/>
+        <text name="ps_tab_vehicle" text="Ajoneuvot"/>
+        <text name="ps_tab_video" text="Kuva"/>
+        <text name="ps_black" text="Musta savu"/>
+        <text name="ps_density" text="Tiheys"/>
+        <text name="ps_size" text="Pilven koko"/>
+        <text name="ps_duration" text="Aika ilmassa"/>
+        <text name="ps_idle" text="Savu tyhjäkäynnillä"/>
+        <text name="ps_tone" text="Ruskea sävy"/>
+        <text name="ps_speed" text="Puhallusvoima"/>
+        <text name="ps_turbulence" text="Pyörteisyys"/>
+        <text name="ps_wind" text="Tuulen mukana"/>
+        <text name="ps_rise" text="Nousu"/>
+        <text name="ps_throttle" text="Kaasutukset"/>
+        <text name="ps_load" text="Savu kuormalla"/>
+        <text name="ps_cold" text="Kylmäkäynnistys"/>
+        <text name="ps_wear" text="Moottorin kuluma"/>
+        <text name="ps_modern" text="AdBlue-moottorit"/>
+        <text name="ps_model" text="Tämän ajoneuvon savu"/>
+        <text name="ps_modelAmount" text="Tämän ajoneuvon määrä"/>
+        <text name="ps_tractors" text="Traktorit"/>
+        <text name="ps_harvesters" text="Korjuukoneet"/>
+        <text name="ps_trucks" text="Kuorma-autot"/>
+        <text name="ps_cars" text="Autot, moottoripyörät, mönkijät"/>
+        <text name="ps_quality" text="Laatu"/>
+        <text name="ps_distance" text="Näkyy asti"/>
+        <text name="ps_cabin" text="Pidä ohjaamo selkeänä"/>
+        <text name="ps_quality_1" text="Matala"/>
+        <text name="ps_quality_2" text="Keskitaso"/>
+        <text name="ps_quality_3" text="Korkea"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Kuinka paljon nokea moottori tuottaa. 0 %:ssa jää vain harmaa pakokaasu."/>
+        <text name="ps_help_density" text="Kuinka hyvin savu peittää takana olevan. Koskee kaikkea savua."/>
+        <text name="ps_help_size" text="Savutupsujen koko putkesta hajoamiseen asti."/>
+        <text name="ps_help_duration" text="Kuinka kauan savu leijuu ennen katoamista."/>
+        <text name="ps_help_idle" text="Ohut harmaa pakokaasu tyhjäkäynnillä tai ilman kuormaa."/>
+        <text name="ps_help_tone" text="0 % = kylmä musta, 100 % = ruskea noki kuin ilta-aurinkoa vasten."/>
+        <text name="ps_help_speed" text="Kuinka kovaa kaasu syöksyy putkesta: enemmän painetta, korkeammat pilvet."/>
+        <text name="ps_help_turbulence" text="Kuinka paljon suihku heiluu ja hajoaa palloiksi. 0 % = rauhallinen pylväs."/>
+        <text name="ps_help_wind" text="Kuinka kauas kartan tuuli vie savun."/>
+        <text name="ps_help_rise" text="Kuinka nopeasti lämmin savu nousee. 0 % = se jää paikalleen."/>
+        <text name="ps_help_throttle" text="Musta pilvi heti kaasutettaessa, kunnes turbo ehtii mukaan."/>
+        <text name="ps_help_load" text="Jatkuva musta savu, kun moottori vetää raskaasti."/>
+        <text name="ps_help_cold" text="Kylmän moottorin valkoinen savu ja käynnistyksen musta pilvi."/>
+        <text name="ps_help_wear" text="Kuinka paljon enemmän vaurioitunut moottori savuttaa. Korjaus auttaa."/>
+        <text name="ps_help_modern" text="AdBlue-säiliölliset ajoneuvot ovat puhtaampia: niiden osuus savusta."/>
+        <text name="ps_help_model" text="Pois = tämä ajoneuvo ei savuta."/>
+        <text name="ps_help_modelAmount" text="Saa tämän ajoneuvon savuttamaan enemmän tai vähemmän kuin muut."/>
+        <text name="ps_help_tractors" text="Traktorien ja muiden alla mainitsemattomien koneiden savu."/>
+        <text name="ps_help_harvesters" text="Puimurien, ajosilppurien ja juurikkaannostokoneiden savu."/>
+        <text name="ps_help_trucks" text="Kuorma-autojen savu."/>
+        <text name="ps_help_cars" text="Autojen, lava-autojen, moottoripyörien ja mönkijöiden osuus savusta. 0 % = ei savua."/>
+        <text name="ps_help_quality" text="Savutupsujen määrä. Laske, jos moni kone savuttaa yhtä aikaa."/>
+        <text name="ps_help_distance" text="Kauempana savua ei piirretä."/>
+        <text name="ps_help_cabin" text="Ei savua aivan silmien edessä, kun katsot ohjaamosta."/>
+        <text name="ps_help_power" text="Kytkee modin päälle tai pois. Pois = pelin pakokaasutehoste."/>
+        <text name="ps_help_test" text="Kaasuttaa kahdesti, jotta näet tuloksen ajamatta."/>
+        <text name="ps_help_defaults" text="Kaikki arvot ja kaikki ajoneuvot takaisin alkutilaan."/>
+        <text name="ps_help_reset" text="Takaisin alkuperäiseen arvoon."/>
+        <text name="ps_test" text="Kokeile kaasutusta"/>
+        <text name="ps_defaults" text="Palauta"/>
+        <text name="ps_keys" text="Rulla: hienosäätö · Oikea painike: alkuperäinen arvo · Esc: sulje"/>
+        <text name="ps_hint" text="Vie hiiri arvon päälle, niin näet mitä se tekee. Muutos näkyy heti traktorissa."/>
+        <text name="ps_testNeedsEngine" text="Käynnistä ajoneuvon moottori testiä varten."/>
+        <text name="ps_scope_vehicle" text="Tämä ajoneuvo"/>
+        <text name="ps_scope_all" text="Kaikki ajoneuvot"/>
+        <text name="ps_help_scope_vehicle" text="Muutokset koskevat vain tätä ajoneuvoa. Sen jälkeen sillä on omat arvot (punainen piste) eikä se enää seuraa muita."/>
+        <text name="ps_help_scope_all" text="Muutokset koskevat kaikkia ajoneuvoja, myös niitä, joilla on omat arvot."/>
+        <text name="ps_help_defaults_vehicle" text="Tämä ajoneuvo käyttää taas kaikkien ajoneuvojen arvoja."/>
+        <text name="ps_confirmDefaults" text="Tämä poistaa myös yksittäisten ajoneuvojen omat arvot. Vahvista napsauttamalla uudelleen."/>
+        <text name="ps_noteVideo" text="Nämä arvot koskevat kaikkia ajoneuvoja."/>
+    </texts>
+</l10n>

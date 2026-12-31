@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO：排氣煙霧設定"/>
+        <text name="ps_noVehicle" text="附近沒有車輛"/>
+        <text name="ps_opacity" text="煙度"/>
+        <text name="ps_m_rpm" text="轉速"/>
+        <text name="ps_m_load" text="負載"/>
+        <text name="ps_m_boost" text="渦輪"/>
+        <text name="ps_preset_modern" text="現代"/>
+        <text name="ps_preset_working" text="作業"/>
+        <text name="ps_preset_classic" text="經典"/>
+        <text name="ps_preset_pulling" text="拉力賽"/>
+        <text name="ps_help_preset_modern" text="帶廢氣處理的乾淨引擎：只有薄霧，幾乎沒有黑煙。"/>
+        <text name="ps_help_preset_working" text="保養良好的作業柴油引擎：只有重載牽引時才冒黑煙。"/>
+        <text name="ps_help_preset_classic" text="老式機械柴油引擎：每次轟油門都噴出黑雲。"/>
+        <text name="ps_help_preset_pulling" text="為曳引機拉力賽調大的油泵：燃油過量，濃煙不斷。"/>
+        <text name="ps_tab_smoke" text="煙霧"/>
+        <text name="ps_tab_air" text="空氣"/>
+        <text name="ps_tab_engine" text="引擎"/>
+        <text name="ps_tab_vehicle" text="車輛"/>
+        <text name="ps_tab_video" text="顯示"/>
+        <text name="ps_black" text="黑煙"/>
+        <text name="ps_density" text="濃度"/>
+        <text name="ps_size" text="煙雲大小"/>
+        <text name="ps_duration" text="空中停留時間"/>
+        <text name="ps_idle" text="怠速煙霧"/>
+        <text name="ps_tone" text="棕色色調"/>
+        <text name="ps_speed" text="噴出力道"/>
+        <text name="ps_turbulence" text="亂流"/>
+        <text name="ps_wind" text="隨風飄散"/>
+        <text name="ps_rise" text="上升"/>
+        <text name="ps_throttle" text="轟油門"/>
+        <text name="ps_load" text="負載時的煙"/>
+        <text name="ps_cold" text="冷啟動"/>
+        <text name="ps_wear" text="引擎磨損"/>
+        <text name="ps_modern" text="帶AdBlue的引擎"/>
+        <text name="ps_model" text="此車輛的煙霧"/>
+        <text name="ps_modelAmount" text="此車輛的煙量"/>
+        <text name="ps_tractors" text="曳引機"/>
+        <text name="ps_harvesters" text="收割機"/>
+        <text name="ps_trucks" text="卡車"/>
+        <text name="ps_cars" text="汽車、機車和四輪車"/>
+        <text name="ps_quality" text="品質"/>
+        <text name="ps_distance" text="可見距離"/>
+        <text name="ps_cabin" text="保持駕駛室視野"/>
+        <text name="ps_quality_1" text="低"/>
+        <text name="ps_quality_2" text="中"/>
+        <text name="ps_quality_3" text="高"/>
+        <text name="ps_quality_4" text="極高"/>
+        <text name="ps_help_black" text="引擎產生的煙灰量。0 %時只剩灰色廢氣。"/>
+        <text name="ps_help_density" text="煙霧遮擋後方景物的程度，對所有煙霧有效。"/>
+        <text name="ps_help_size" text="煙團從排氣口到消散的大小。"/>
+        <text name="ps_help_duration" text="煙霧消失前在空中停留的時間。"/>
+        <text name="ps_help_idle" text="怠速或無負載時的淡灰色廢氣。"/>
+        <text name="ps_help_tone" text="0 %為冷黑色，100 %為夕陽下的棕色煙灰。"/>
+        <text name="ps_help_speed" text="氣體噴出的力道：壓力越大，煙雲越高。"/>
+        <text name="ps_help_turbulence" text="煙柱擺動並碎成團塊的程度。0 %為平靜的煙柱。"/>
+        <text name="ps_help_wind" text="地圖的風把煙霧帶走的程度。"/>
+        <text name="ps_help_rise" text="熱煙上升的速度。0 %時停在原處。"/>
+        <text name="ps_help_throttle" text="踩下油門後、渦輪跟上之前的黑雲。"/>
+        <text name="ps_help_load" text="引擎吃力牽引時持續的黑煙。"/>
+        <text name="ps_help_cold" text="冷引擎的白煙和啟動時的黑煙。"/>
+        <text name="ps_help_wear" text="受損引擎多冒多少煙，修理後會減少。"/>
+        <text name="ps_help_modern" text="帶AdBlue桶的車輛更乾淨：它們的煙量比例。"/>
+        <text name="ps_help_model" text="關閉＝此車輛不冒煙。"/>
+        <text name="ps_help_modelAmount" text="讓此車輛比其他車輛冒更多或更少的煙。"/>
+        <text name="ps_help_tractors" text="曳引機以及下方未列出的所有機械的煙霧。"/>
+        <text name="ps_help_harvesters" text="聯合收割機、青貯收割機和甜菜收穫機的煙霧。"/>
+        <text name="ps_help_trucks" text="卡車的煙霧。"/>
+        <text name="ps_help_cars" text="轎車、皮卡、機車和四輪車的煙量比例。0 %＝無煙。"/>
+        <text name="ps_help_quality" text="煙團數量。很多機械同時冒煙時請調低。"/>
+        <text name="ps_help_distance" text="更遠處不繪製煙霧。"/>
+        <text name="ps_help_cabin" text="從駕駛室向外看時，眼前不會有煙。"/>
+        <text name="ps_help_power" text="開啟或關閉模組。關閉＝遊戲的排氣效果。"/>
+        <text name="ps_help_test" text="轟兩次油門，無需駕駛即可看到效果。"/>
+        <text name="ps_help_defaults" text="所有數值和所有車輛恢復到初始狀態。"/>
+        <text name="ps_help_reset" text="恢復原始值。"/>
+        <text name="ps_test" text="測試轟油門"/>
+        <text name="ps_defaults" text="恢復預設"/>
+        <text name="ps_keys" text="滾輪：微調 · 右鍵：原始值 · Esc：關閉"/>
+        <text name="ps_hint" text="將滑鼠移到數值上查看其作用，改動會立即顯示在曳引機上。"/>
+        <text name="ps_testNeedsEngine" text="請先啟動一輛車的引擎再測試。"/>
+        <text name="ps_scope_vehicle" text="此車輛"/>
+        <text name="ps_scope_all" text="所有車輛"/>
+        <text name="ps_help_scope_vehicle" text="更改只對此車輛生效。此後它有自己的數值（紅點），不再跟隨其他車輛。"/>
+        <text name="ps_help_scope_all" text="更改對所有車輛生效，包括有自己數值的車輛。"/>
+        <text name="ps_help_defaults_vehicle" text="此車輛重新使用所有車輛的通用數值。"/>
+        <text name="ps_confirmDefaults" text="這也會刪除各車輛自己的數值。再次點擊以確認。"/>
+        <text name="ps_noteVideo" text="這些數值適用於所有車輛。"/>
+    </texts>
+</l10n>

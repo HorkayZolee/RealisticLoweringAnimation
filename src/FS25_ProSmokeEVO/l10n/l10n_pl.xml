@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: ustawienia dymu"/>
+        <text name="ps_noVehicle" text="Brak pojazdu w pobliżu"/>
+        <text name="ps_opacity" text="Zadymienie"/>
+        <text name="ps_m_rpm" text="Obroty"/>
+        <text name="ps_m_load" text="Obciążenie"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Nowoczesny"/>
+        <text name="ps_preset_working" text="Roboczy"/>
+        <text name="ps_preset_classic" text="Klasyczny"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Czysty silnik z oczyszczaniem spalin: lekka mgiełka i mało czarnego dymu."/>
+        <text name="ps_help_preset_working" text="Zadbany diesel roboczy: czarny dym tylko przy ciężkim uciągu."/>
+        <text name="ps_help_preset_classic" text="Stary mechaniczny diesel: każde dodanie gazu wyrzuca czarną chmurę."/>
+        <text name="ps_help_preset_pulling" text="Podkręcona pompa do tractor pullingu: za dużo paliwa, gęsty dym bez przerwy."/>
+        <text name="ps_tab_smoke" text="Dym"/>
+        <text name="ps_tab_air" text="Powietrze"/>
+        <text name="ps_tab_engine" text="Silnik"/>
+        <text name="ps_tab_vehicle" text="Pojazdy"/>
+        <text name="ps_tab_video" text="Obraz"/>
+        <text name="ps_black" text="Czarny dym"/>
+        <text name="ps_density" text="Gęstość"/>
+        <text name="ps_size" text="Wielkość chmury"/>
+        <text name="ps_duration" text="Czas w powietrzu"/>
+        <text name="ps_idle" text="Dym na jałowym biegu"/>
+        <text name="ps_tone" text="Brązowy odcień"/>
+        <text name="ps_speed" text="Siła wydmuchu"/>
+        <text name="ps_turbulence" text="Turbulencje"/>
+        <text name="ps_wind" text="Znoszenie przez wiatr"/>
+        <text name="ps_rise" text="Unoszenie"/>
+        <text name="ps_throttle" text="Dodawanie gazu"/>
+        <text name="ps_load" text="Dym pod obciążeniem"/>
+        <text name="ps_cold" text="Zimny rozruch"/>
+        <text name="ps_wear" text="Zużycie silnika"/>
+        <text name="ps_modern" text="Silniki z AdBlue"/>
+        <text name="ps_model" text="Dym tego pojazdu"/>
+        <text name="ps_modelAmount" text="Ilość dymu tego pojazdu"/>
+        <text name="ps_tractors" text="Ciągniki"/>
+        <text name="ps_harvesters" text="Kombajny"/>
+        <text name="ps_trucks" text="Ciężarówki"/>
+        <text name="ps_cars" text="Auta, motocykle, quady"/>
+        <text name="ps_quality" text="Jakość"/>
+        <text name="ps_distance" text="Widoczny do"/>
+        <text name="ps_cabin" text="Czysty widok z kabiny"/>
+        <text name="ps_quality_1" text="Niska"/>
+        <text name="ps_quality_2" text="Średnia"/>
+        <text name="ps_quality_3" text="Wysoka"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Ile sadzy wytwarza silnik. Przy 0 % zostają tylko szare spaliny."/>
+        <text name="ps_help_density" text="Jak mocno dym zasłania to, co za nim. Dotyczy całego dymu."/>
+        <text name="ps_help_size" text="Wielkość kłębów od rury aż do rozproszenia."/>
+        <text name="ps_help_duration" text="Jak długo dym wisi w powietrzu, zanim zniknie."/>
+        <text name="ps_help_idle" text="Cienkie szare spaliny na jałowym biegu lub bez obciążenia."/>
+        <text name="ps_help_tone" text="0 % = zimna czerń, 100 % = brązowa sadza jak pod wieczorne słońce."/>
+        <text name="ps_help_speed" text="Jak mocno gaz wylatuje z rury: większe ciśnienie, wyższe chmury."/>
+        <text name="ps_help_turbulence" text="Jak bardzo strumień faluje i rozpada się na kłęby. 0 % = spokojna kolumna."/>
+        <text name="ps_help_wind" text="Jak daleko wiatr z mapy niesie dym."/>
+        <text name="ps_help_rise" text="Jak szybko unosi się ciepły dym. 0 % = wisi w miejscu."/>
+        <text name="ps_help_throttle" text="Czarna chmura tuż po dodaniu gazu, zanim turbo nadąży."/>
+        <text name="ps_help_load" text="Stały czarny dym, gdy silnik ciężko ciągnie."/>
+        <text name="ps_help_cold" text="Biały dym zimnego silnika i czarna chmura przy rozruchu."/>
+        <text name="ps_help_wear" text="O ile bardziej dymi uszkodzony silnik. Naprawa pomaga."/>
+        <text name="ps_help_modern" text="Pojazdy ze zbiornikiem AdBlue są czystsze: ich część dymu."/>
+        <text name="ps_help_model" text="Wyłączone = ten pojazd nie dymi."/>
+        <text name="ps_help_modelAmount" text="Sprawia, że ten pojazd dymi mocniej lub słabiej niż inne."/>
+        <text name="ps_help_tractors" text="Dym ciągników i maszyn niewymienionych poniżej."/>
+        <text name="ps_help_harvesters" text="Dym kombajnów, sieczkarni i kombajnów buraczanych."/>
+        <text name="ps_help_trucks" text="Dym ciężarówek."/>
+        <text name="ps_help_cars" text="Część dymu dla aut, pickupów, motocykli i quadów. 0 % = bez dymu."/>
+        <text name="ps_help_quality" text="Liczba kłębów. Zmniejsz, gdy dymi wiele maszyn naraz."/>
+        <text name="ps_help_distance" text="Dalej dym nie jest rysowany."/>
+        <text name="ps_help_cabin" text="Bez dymu tuż przed oczami, gdy patrzysz z kabiny."/>
+        <text name="ps_help_power" text="Włącza lub wyłącza moda. Wyłączone = efekt spalin z gry."/>
+        <text name="ps_help_test" text="Dwa razy dodaje gazu, żebyś zobaczył efekt bez jazdy."/>
+        <text name="ps_help_defaults" text="Wszystkie wartości i wszystkie pojazdy jak na początku."/>
+        <text name="ps_help_reset" text="Powrót do pierwotnej wartości."/>
+        <text name="ps_test" text="Próbne dodanie gazu"/>
+        <text name="ps_defaults" text="Przywróć"/>
+        <text name="ps_keys" text="Kółko: małe kroki · Prawy klik: domyślnie · Esc: zamknij"/>
+        <text name="ps_hint" text="Najedź myszą na wartość, aby zobaczyć, co robi. Zmianę od razu widać na ciągniku."/>
+        <text name="ps_testNeedsEngine" text="Do testu uruchom silnik pojazdu."/>
+        <text name="ps_scope_vehicle" text="Ten pojazd"/>
+        <text name="ps_scope_all" text="Wszystkie pojazdy"/>
+        <text name="ps_help_scope_vehicle" text="Zmiany dotyczą tylko tego pojazdu. Od tej chwili ma własne wartości (czerwona kropka) i nie podąża za innymi."/>
+        <text name="ps_help_scope_all" text="Zmiany dotyczą wszystkich pojazdów, także tych z własnymi wartościami."/>
+        <text name="ps_help_defaults_vehicle" text="Ten pojazd znów używa wartości wszystkich pojazdów."/>
+        <text name="ps_confirmDefaults" text="To usunie też własne wartości poszczególnych pojazdów. Kliknij ponownie, aby potwierdzić."/>
+        <text name="ps_noteVideo" text="Te wartości dotyczą wszystkich pojazdów."/>
+    </texts>
+</l10n>

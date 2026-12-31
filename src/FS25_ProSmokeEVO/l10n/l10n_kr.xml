@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: 배기 연기 설정"/>
+        <text name="ps_noVehicle" text="근처에 차량이 없습니다"/>
+        <text name="ps_opacity" text="매연 농도"/>
+        <text name="ps_m_rpm" text="회전수"/>
+        <text name="ps_m_load" text="부하"/>
+        <text name="ps_m_boost" text="터보"/>
+        <text name="ps_preset_modern" text="최신형"/>
+        <text name="ps_preset_working" text="작업용"/>
+        <text name="ps_preset_classic" text="클래식"/>
+        <text name="ps_preset_pulling" text="풀링"/>
+        <text name="ps_help_preset_modern" text="배기 정화 장치가 있는 깨끗한 엔진: 옅은 안개뿐이고 검은 연기는 거의 없습니다."/>
+        <text name="ps_help_preset_working" text="잘 관리된 작업용 디젤: 힘껏 끌 때만 검은 연기가 납니다."/>
+        <text name="ps_help_preset_classic" text="옛 기계식 디젤: 가속할 때마다 검은 구름을 뿜습니다."/>
+        <text name="ps_help_preset_pulling" text="트랙터 풀링용으로 키운 펌프: 연료가 넘쳐 짙은 연기가 계속 납니다."/>
+        <text name="ps_tab_smoke" text="연기"/>
+        <text name="ps_tab_air" text="공기"/>
+        <text name="ps_tab_engine" text="엔진"/>
+        <text name="ps_tab_vehicle" text="차량"/>
+        <text name="ps_tab_video" text="화면"/>
+        <text name="ps_black" text="검은 연기"/>
+        <text name="ps_density" text="짙기"/>
+        <text name="ps_size" text="구름 크기"/>
+        <text name="ps_duration" text="공중에 머무는 시간"/>
+        <text name="ps_idle" text="공회전 연기"/>
+        <text name="ps_tone" text="갈색 색조"/>
+        <text name="ps_speed" text="배출 세기"/>
+        <text name="ps_turbulence" text="난류"/>
+        <text name="ps_wind" text="바람에 실림"/>
+        <text name="ps_rise" text="상승"/>
+        <text name="ps_throttle" text="가속 페달 밟기"/>
+        <text name="ps_load" text="부하 시 연기"/>
+        <text name="ps_cold" text="냉간 시동"/>
+        <text name="ps_wear" text="엔진 마모"/>
+        <text name="ps_modern" text="AdBlue 엔진"/>
+        <text name="ps_model" text="이 차량의 연기"/>
+        <text name="ps_modelAmount" text="이 차량의 양"/>
+        <text name="ps_tractors" text="트랙터"/>
+        <text name="ps_harvesters" text="수확기"/>
+        <text name="ps_trucks" text="트럭"/>
+        <text name="ps_cars" text="승용차, 오토바이, 쿼드"/>
+        <text name="ps_quality" text="품질"/>
+        <text name="ps_distance" text="표시 거리"/>
+        <text name="ps_cabin" text="운전실 시야 확보"/>
+        <text name="ps_quality_1" text="낮음"/>
+        <text name="ps_quality_2" text="보통"/>
+        <text name="ps_quality_3" text="높음"/>
+        <text name="ps_quality_4" text="최고"/>
+        <text name="ps_help_black" text="엔진이 내는 그을음의 양. 0 %면 회색 배기만 남습니다."/>
+        <text name="ps_help_density" text="연기가 뒤쪽을 가리는 정도. 모든 연기에 적용됩니다."/>
+        <text name="ps_help_size" text="배기구에서 흩어질 때까지 연기 덩어리의 크기."/>
+        <text name="ps_help_duration" text="연기가 사라지기 전까지 떠 있는 시간."/>
+        <text name="ps_help_idle" text="공회전이나 무부하일 때의 옅은 회색 배기."/>
+        <text name="ps_help_tone" text="0 %는 차가운 검정, 100 %는 저녁 햇빛에 비친 듯한 갈색 그을음."/>
+        <text name="ps_help_speed" text="가스가 뿜어져 나오는 힘: 압력이 높을수록 구름이 높이 오릅니다."/>
+        <text name="ps_help_turbulence" text="줄기가 흔들리고 덩어리로 부서지는 정도. 0 %는 잔잔한 기둥."/>
+        <text name="ps_help_wind" text="맵의 바람이 연기를 실어 가는 정도."/>
+        <text name="ps_help_rise" text="따뜻한 연기가 오르는 속도. 0 %면 그 자리에 머뭅니다."/>
+        <text name="ps_help_throttle" text="가속 직후 터보가 따라올 때까지의 검은 구름."/>
+        <text name="ps_help_load" text="엔진이 힘껏 끄는 동안 이어지는 검은 연기."/>
+        <text name="ps_help_cold" text="차가운 엔진의 흰 연기와 시동 때의 검은 연기."/>
+        <text name="ps_help_wear" text="손상된 엔진이 더 내는 연기. 수리하면 줄어듭니다."/>
+        <text name="ps_help_modern" text="AdBlue 탱크가 있는 차량은 더 깨끗합니다: 그 연기의 비율."/>
+        <text name="ps_help_model" text="끄면 이 차량은 연기를 내지 않습니다."/>
+        <text name="ps_help_modelAmount" text="이 차량이 다른 차량보다 연기를 더 많이 또는 더 적게 냅니다."/>
+        <text name="ps_help_tractors" text="트랙터와 아래에 없는 모든 기계의 연기."/>
+        <text name="ps_help_harvesters" text="콤바인, 사료 수확기, 비트 수확기의 연기."/>
+        <text name="ps_help_trucks" text="트럭의 연기."/>
+        <text name="ps_help_cars" text="승용차, 픽업, 오토바이, 쿼드의 연기 비율. 0 % = 연기 없음."/>
+        <text name="ps_help_quality" text="연기 덩어리의 수. 여러 기계가 동시에 연기를 내면 낮추세요."/>
+        <text name="ps_help_distance" text="이보다 멀면 연기를 그리지 않습니다."/>
+        <text name="ps_help_cabin" text="운전실에서 볼 때 눈앞에 연기가 나오지 않습니다."/>
+        <text name="ps_help_power" text="모드를 켜거나 끕니다. 끄면 게임의 배기 효과."/>
+        <text name="ps_help_test" text="가속을 두 번 넣어 운전하지 않고도 결과를 봅니다."/>
+        <text name="ps_help_defaults" text="모든 값과 모든 차량을 처음 상태로 되돌립니다."/>
+        <text name="ps_help_reset" text="원래 값으로 되돌립니다."/>
+        <text name="ps_test" text="가속 시험"/>
+        <text name="ps_defaults" text="초기화"/>
+        <text name="ps_keys" text="휠: 미세 조정 · 오른쪽 클릭: 원래 값 · Esc: 닫기"/>
+        <text name="ps_hint" text="값에 마우스를 올리면 설명이 나옵니다. 변경은 트랙터에 바로 나타납니다."/>
+        <text name="ps_testNeedsEngine" text="시험하려면 차량의 시동을 거세요."/>
+        <text name="ps_scope_vehicle" text="이 차량"/>
+        <text name="ps_scope_all" text="모든 차량"/>
+        <text name="ps_help_scope_vehicle" text="변경은 이 차량에만 적용됩니다. 그때부터 자신만의 값(빨간 점)을 가지며 다른 차량을 따르지 않습니다."/>
+        <text name="ps_help_scope_all" text="변경은 자신만의 값을 가진 차량을 포함해 모든 차량에 적용됩니다."/>
+        <text name="ps_help_defaults_vehicle" text="이 차량은 다시 모든 차량의 공통 값을 사용합니다."/>
+        <text name="ps_confirmDefaults" text="각 차량의 개별 값도 삭제됩니다. 확인하려면 다시 클릭하세요."/>
+        <text name="ps_noteVideo" text="이 값들은 모든 차량에 적용됩니다."/>
+    </texts>
+</l10n>

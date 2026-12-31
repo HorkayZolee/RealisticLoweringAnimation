@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: ajustes da fumaça"/>
+        <text name="ps_noVehicle" text="Nenhum veículo por perto"/>
+        <text name="ps_opacity" text="Opacidade"/>
+        <text name="ps_m_rpm" text="Rotação"/>
+        <text name="ps_m_load" text="Carga"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Moderno"/>
+        <text name="ps_preset_working" text="Trabalho"/>
+        <text name="ps_preset_classic" text="Clássico"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Motor limpo com tratamento de gases: um véu leve e pouca fumaça preta."/>
+        <text name="ps_help_preset_working" text="Diesel de trabalho bem cuidado: fumaça preta só quando precisa puxar pesado."/>
+        <text name="ps_help_preset_classic" text="Diesel mecânico antigo: cada acelerada solta uma nuvem preta."/>
+        <text name="ps_help_preset_pulling" text="Bomba aberta para tractor pulling: diesel de sobra e fumaça densa sem parar."/>
+        <text name="ps_tab_smoke" text="Fumaça"/>
+        <text name="ps_tab_air" text="Ar"/>
+        <text name="ps_tab_engine" text="Motor"/>
+        <text name="ps_tab_vehicle" text="Veículos"/>
+        <text name="ps_tab_video" text="Tela"/>
+        <text name="ps_black" text="Fumaça preta"/>
+        <text name="ps_density" text="Densidade"/>
+        <text name="ps_size" text="Tamanho da nuvem"/>
+        <text name="ps_duration" text="Tempo no ar"/>
+        <text name="ps_idle" text="Fumaça em marcha lenta"/>
+        <text name="ps_tone" text="Tom marrom"/>
+        <text name="ps_speed" text="Força de saída"/>
+        <text name="ps_turbulence" text="Turbulência"/>
+        <text name="ps_wind" text="Arrasto do vento"/>
+        <text name="ps_rise" text="Subida"/>
+        <text name="ps_throttle" text="Aceleradas"/>
+        <text name="ps_load" text="Fumaça sob carga"/>
+        <text name="ps_cold" text="Partida a frio"/>
+        <text name="ps_wear" text="Desgaste do motor"/>
+        <text name="ps_modern" text="Motores com Arla/AdBlue"/>
+        <text name="ps_model" text="Fumaça deste veículo"/>
+        <text name="ps_modelAmount" text="Quantidade deste veículo"/>
+        <text name="ps_tractors" text="Tratores"/>
+        <text name="ps_harvesters" text="Colheitadeiras"/>
+        <text name="ps_trucks" text="Caminhões"/>
+        <text name="ps_cars" text="Carros, motos e quadriciclos"/>
+        <text name="ps_quality" text="Qualidade"/>
+        <text name="ps_distance" text="Visível até"/>
+        <text name="ps_cabin" text="Cabine sem fumaça"/>
+        <text name="ps_quality_1" text="Baixa"/>
+        <text name="ps_quality_2" text="Média"/>
+        <text name="ps_quality_3" text="Alta"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Quanta fuligem o motor solta. Em 0 % fica só o escape cinza."/>
+        <text name="ps_help_density" text="Quanto a fumaça cobre o que está atrás. Vale para toda a fumaça."/>
+        <text name="ps_help_size" text="Tamanho das baforadas, do escape até se desfazerem."/>
+        <text name="ps_help_duration" text="Quanto tempo a fumaça fica no ar antes de sumir."/>
+        <text name="ps_help_idle" text="Escape cinza e fino em marcha lenta ou sem carga."/>
+        <text name="ps_help_tone" text="0 % = preto frio, 100 % = fuligem marrom, como contra o sol da tarde."/>
+        <text name="ps_help_speed" text="Com que força o gás sai: mais pressão, nuvens mais altas."/>
+        <text name="ps_help_turbulence" text="Quanto o jato balança e se quebra em bolas. 0 % = coluna calma."/>
+        <text name="ps_help_wind" text="Quanto o vento do mapa leva a fumaça."/>
+        <text name="ps_help_rise" text="A rapidez com que a fumaça quente sobe. 0 % = fica onde para."/>
+        <text name="ps_help_throttle" text="Nuvem preta logo ao acelerar, até o turbo pegar pressão."/>
+        <text name="ps_help_load" text="Fumaça preta contínua enquanto o motor puxa forte."/>
+        <text name="ps_help_cold" text="Fumaça branca do motor frio e a nuvem preta da partida."/>
+        <text name="ps_help_wear" text="Quanto mais fuma um motor danificado. Consertar ajuda."/>
+        <text name="ps_help_modern" text="Veículos com tanque de Arla/AdBlue são mais limpos: a parte deles da fumaça."/>
+        <text name="ps_help_model" text="Desligado = este veículo não solta fumaça."/>
+        <text name="ps_help_modelAmount" text="Faz este veículo soltar mais ou menos fumaça que os outros."/>
+        <text name="ps_help_tractors" text="Fumaça dos tratores e das máquinas não listadas abaixo."/>
+        <text name="ps_help_harvesters" text="Fumaça de colheitadeiras, forrageiras e colhedoras de beterraba."/>
+        <text name="ps_help_trucks" text="Fumaça dos caminhões."/>
+        <text name="ps_help_cars" text="Parte da fumaça de carros, picapes, motos e quadriciclos. 0 % = sem fumaça."/>
+        <text name="ps_help_quality" text="Número de baforadas. Reduza se muitas máquinas soltarem fumaça ao mesmo tempo."/>
+        <text name="ps_help_distance" text="Mais longe a fumaça não é desenhada."/>
+        <text name="ps_help_cabin" text="Sem fumaça na frente dos olhos ao olhar da cabine."/>
+        <text name="ps_help_power" text="Liga ou desliga o mod. Desligado = efeito de escape do jogo."/>
+        <text name="ps_help_test" text="Dá duas aceleradas para ver o resultado sem dirigir."/>
+        <text name="ps_help_defaults" text="Todos os valores e todos os veículos como no início."/>
+        <text name="ps_help_reset" text="Voltar ao valor original."/>
+        <text name="ps_test" text="Testar acelerada"/>
+        <text name="ps_defaults" text="Restaurar"/>
+        <text name="ps_keys" text="Roda: ajuste fino · Botão direito: valor original · Esc: fechar"/>
+        <text name="ps_hint" text="Passe o mouse sobre um valor para ver o que ele faz. A mudança aparece na hora no trator."/>
+        <text name="ps_testNeedsEngine" text="Ligue o motor de um veículo para o teste."/>
+        <text name="ps_scope_vehicle" text="Este veículo"/>
+        <text name="ps_scope_all" text="Todos os veículos"/>
+        <text name="ps_help_scope_vehicle" text="As mudanças valem só para este veículo. A partir daí ele tem valores próprios (ponto vermelho) e não segue mais os outros."/>
+        <text name="ps_help_scope_all" text="As mudanças valem para todos os veículos, também para os que têm valores próprios."/>
+        <text name="ps_help_defaults_vehicle" text="Este veículo volta a usar os valores de todos os veículos."/>
+        <text name="ps_confirmDefaults" text="Isso também apaga os valores próprios de cada veículo. Clique de novo para confirmar."/>
+        <text name="ps_noteVideo" text="Estes valores valem para todos os veículos."/>
+    </texts>
+</l10n>

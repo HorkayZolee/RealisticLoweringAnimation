@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO : réglages de la fumée"/>
+        <text name="ps_noVehicle" text="Aucun véhicule à proximité"/>
+        <text name="ps_opacity" text="Opacité"/>
+        <text name="ps_m_rpm" text="Régime"/>
+        <text name="ps_m_load" text="Charge"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Moderne"/>
+        <text name="ps_preset_working" text="Travail"/>
+        <text name="ps_preset_classic" text="Classique"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Moteur propre avec dépollution : léger voile et peu de fumée noire."/>
+        <text name="ps_help_preset_working" text="Diesel de travail bien entretenu : fumée noire seulement en gros effort."/>
+        <text name="ps_help_preset_classic" text="Vieux diesel mécanique : chaque coup de gaz lâche un nuage noir."/>
+        <text name="ps_help_preset_pulling" text="Pompe poussée pour le tractor pulling : beaucoup trop de gazole, fumée dense en continu."/>
+        <text name="ps_tab_smoke" text="Fumée"/>
+        <text name="ps_tab_air" text="Air"/>
+        <text name="ps_tab_engine" text="Moteur"/>
+        <text name="ps_tab_vehicle" text="Véhicules"/>
+        <text name="ps_tab_video" text="Affichage"/>
+        <text name="ps_black" text="Fumée noire"/>
+        <text name="ps_density" text="Densité"/>
+        <text name="ps_size" text="Taille du nuage"/>
+        <text name="ps_duration" text="Durée dans l'air"/>
+        <text name="ps_idle" text="Fumée au ralenti"/>
+        <text name="ps_tone" text="Teinte brune"/>
+        <text name="ps_speed" text="Force de sortie"/>
+        <text name="ps_turbulence" text="Turbulence"/>
+        <text name="ps_wind" text="Entraînement par le vent"/>
+        <text name="ps_rise" text="Montée"/>
+        <text name="ps_throttle" text="Coups de gaz"/>
+        <text name="ps_load" text="Fumée en charge"/>
+        <text name="ps_cold" text="Démarrage à froid"/>
+        <text name="ps_wear" text="Usure du moteur"/>
+        <text name="ps_modern" text="Moteurs avec AdBlue"/>
+        <text name="ps_model" text="Fumée de ce véhicule"/>
+        <text name="ps_modelAmount" text="Quantité de ce véhicule"/>
+        <text name="ps_tractors" text="Tracteurs"/>
+        <text name="ps_harvesters" text="Moissonneuses"/>
+        <text name="ps_trucks" text="Camions"/>
+        <text name="ps_cars" text="Voitures, motos, quads"/>
+        <text name="ps_quality" text="Qualité"/>
+        <text name="ps_distance" text="Visible jusqu'à"/>
+        <text name="ps_cabin" text="Garder la cabine dégagée"/>
+        <text name="ps_quality_1" text="Basse"/>
+        <text name="ps_quality_2" text="Moyenne"/>
+        <text name="ps_quality_3" text="Haute"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Quantité de suie produite par le moteur. À 0 %, il ne reste que l'échappement gris."/>
+        <text name="ps_help_density" text="À quel point la fumée cache ce qui est derrière. Vaut pour toute la fumée."/>
+        <text name="ps_help_size" text="Taille des volutes, du pot jusqu'à leur disparition."/>
+        <text name="ps_help_duration" text="Temps pendant lequel la fumée reste en l'air."/>
+        <text name="ps_help_idle" text="Échappement gris et fin au ralenti ou sans charge."/>
+        <text name="ps_help_tone" text="0 % = noir froid, 100 % = suie brune comme face au soleil du soir."/>
+        <text name="ps_help_speed" text="Force avec laquelle le gaz sort du pot : plus de pression, nuages plus hauts."/>
+        <text name="ps_help_turbulence" text="À quel point le jet ondule et éclate en volutes. 0 % = colonne calme."/>
+        <text name="ps_help_wind" text="Distance à laquelle le vent de la carte emporte la fumée."/>
+        <text name="ps_help_rise" text="Vitesse à laquelle la fumée chaude monte. 0 % = elle reste sur place."/>
+        <text name="ps_help_throttle" text="Nuage noir juste après l'accélération, jusqu'à ce que le turbo suive."/>
+        <text name="ps_help_load" text="Fumée noire continue quand le moteur tire fort."/>
+        <text name="ps_help_cold" text="Fumée blanche d'un moteur froid et nuage noir du démarrage."/>
+        <text name="ps_help_wear" text="Combien un moteur abîmé fume en plus. Le réparer aide."/>
+        <text name="ps_help_modern" text="Les véhicules avec réservoir AdBlue sont plus propres : leur part de fumée."/>
+        <text name="ps_help_model" text="Arrêt = pas de fumée pour ce véhicule."/>
+        <text name="ps_help_modelAmount" text="Fait fumer ce véhicule plus ou moins que les autres."/>
+        <text name="ps_help_tractors" text="Fumée des tracteurs et des machines non citées ci-dessous."/>
+        <text name="ps_help_harvesters" text="Fumée des moissonneuses, ensileuses et arracheuses de betteraves."/>
+        <text name="ps_help_trucks" text="Fumée des camions."/>
+        <text name="ps_help_cars" text="Part de fumée des voitures, pick-up, motos et quads. 0 % = aucune fumée."/>
+        <text name="ps_help_quality" text="Nombre de volutes. À baisser si beaucoup de machines fument à la fois."/>
+        <text name="ps_help_distance" text="Au-delà, aucune fumée n'est dessinée."/>
+        <text name="ps_help_cabin" text="Pas de fumée juste devant les yeux quand vous regardez depuis la cabine."/>
+        <text name="ps_help_power" text="Active ou désactive le mod. Arrêt = effet d'échappement du jeu."/>
+        <text name="ps_help_test" text="Donne deux coups de gaz pour voir le résultat sans rouler."/>
+        <text name="ps_help_defaults" text="Toutes les valeurs et tous les véhicules comme au départ."/>
+        <text name="ps_help_reset" text="Retour à la valeur d'origine."/>
+        <text name="ps_test" text="Tester un coup de gaz"/>
+        <text name="ps_defaults" text="Réinitialiser"/>
+        <text name="ps_keys" text="Molette : réglage fin · Clic droit : valeur d'origine · Échap : fermer"/>
+        <text name="ps_hint" text="Passez la souris sur une valeur pour savoir à quoi elle sert. Le résultat se voit aussitôt sur le tracteur."/>
+        <text name="ps_testNeedsEngine" text="Démarrez le moteur d'un véhicule pour le test."/>
+        <text name="ps_scope_vehicle" text="Ce véhicule"/>
+        <text name="ps_scope_all" text="Tous les véhicules"/>
+        <text name="ps_help_scope_vehicle" text="Les changements ne concernent que ce véhicule. Il a alors ses propres valeurs (point rouge) et ne suit plus les autres."/>
+        <text name="ps_help_scope_all" text="Les changements concernent tous les véhicules, même ceux qui ont leurs propres valeurs."/>
+        <text name="ps_help_defaults_vehicle" text="Ce véhicule reprend les valeurs de tous les véhicules."/>
+        <text name="ps_confirmDefaults" text="Cela efface aussi les valeurs propres à chaque véhicule. Cliquez encore pour confirmer."/>
+        <text name="ps_noteVideo" text="Ces valeurs concernent tous les véhicules."/>
+    </texts>
+</l10n>

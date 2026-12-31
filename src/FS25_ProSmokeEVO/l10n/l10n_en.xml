@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: exhaust smoke settings"/>
+        <text name="ps_noVehicle" text="No vehicle nearby"/>
+        <text name="ps_opacity" text="Opacity"/>
+        <text name="ps_m_rpm" text="Revs"/>
+        <text name="ps_m_load" text="Load"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Modern"/>
+        <text name="ps_preset_working" text="Working"/>
+        <text name="ps_preset_classic" text="Classic"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Clean engine with exhaust treatment: a light haze and little black smoke."/>
+        <text name="ps_help_preset_working" text="Well kept working diesel: black smoke only when it has to pull hard."/>
+        <text name="ps_help_preset_classic" text="Old mechanical diesel: every throttle blip blows out a black cloud."/>
+        <text name="ps_help_preset_pulling" text="Tuned pump for tractor pulling: far too much fuel, dense smoke without pause."/>
+        <text name="ps_tab_smoke" text="Smoke"/>
+        <text name="ps_tab_air" text="Air"/>
+        <text name="ps_tab_engine" text="Engine"/>
+        <text name="ps_tab_vehicle" text="Vehicles"/>
+        <text name="ps_tab_video" text="Display"/>
+        <text name="ps_black" text="Black smoke"/>
+        <text name="ps_density" text="Density"/>
+        <text name="ps_size" text="Size of the cloud"/>
+        <text name="ps_duration" text="Time in the air"/>
+        <text name="ps_idle" text="Smoke at idle"/>
+        <text name="ps_tone" text="Brown tint"/>
+        <text name="ps_speed" text="Exhaust speed"/>
+        <text name="ps_turbulence" text="Turbulence"/>
+        <text name="ps_wind" text="Carried by the wind"/>
+        <text name="ps_rise" text="Rise"/>
+        <text name="ps_throttle" text="Throttle blips"/>
+        <text name="ps_load" text="Smoke under load"/>
+        <text name="ps_cold" text="Cold start"/>
+        <text name="ps_wear" text="Wear of the engine"/>
+        <text name="ps_modern" text="Engines with AdBlue"/>
+        <text name="ps_model" text="Smoke of this vehicle"/>
+        <text name="ps_modelAmount" text="Amount of this vehicle"/>
+        <text name="ps_tractors" text="Tractors"/>
+        <text name="ps_harvesters" text="Harvesters"/>
+        <text name="ps_trucks" text="Trucks"/>
+        <text name="ps_cars" text="Cars, motorbikes, quads"/>
+        <text name="ps_quality" text="Quality"/>
+        <text name="ps_distance" text="Visible up to"/>
+        <text name="ps_cabin" text="Keep the cab clear"/>
+        <text name="ps_quality_1" text="Low"/>
+        <text name="ps_quality_2" text="Medium"/>
+        <text name="ps_quality_3" text="High"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="How much soot the engine produces. At 0 % only the grey exhaust remains."/>
+        <text name="ps_help_density" text="How well the smoke covers what is behind it. Applies to all smoke."/>
+        <text name="ps_help_size" text="Size of the puffs, from the pipe until they dissolve."/>
+        <text name="ps_help_duration" text="How long the smoke hangs in the air before it is gone."/>
+        <text name="ps_help_idle" text="Thin grey exhaust while the engine idles or runs without load."/>
+        <text name="ps_help_tone" text="0 % = cold black, 100 % = brownish soot like against the evening sun."/>
+        <text name="ps_help_speed" text="How hard the gas shoots out of the pipe: higher clouds with more pressure."/>
+        <text name="ps_help_turbulence" text="How much the jet swings and bursts into lumps. 0 % = calm column."/>
+        <text name="ps_help_wind" text="How far the wind of the map carries the smoke away."/>
+        <text name="ps_help_rise" text="How fast the warm smoke rises. 0 % = it hangs where it stops."/>
+        <text name="ps_help_throttle" text="Black cloud right after the throttle opens, until the turbo catches up."/>
+        <text name="ps_help_load" text="Steady black smoke while the engine pulls hard."/>
+        <text name="ps_help_cold" text="White smoke of a cold engine and the black cloud of the start."/>
+        <text name="ps_help_wear" text="How much more a damaged engine smokes. Repairing helps."/>
+        <text name="ps_help_modern" text="Vehicles with an AdBlue tank are cleaner: their part of the smoke."/>
+        <text name="ps_help_model" text="Off = no smoke from this vehicle."/>
+        <text name="ps_help_modelAmount" text="Makes this vehicle smoke more or less than the others."/>
+        <text name="ps_help_tractors" text="Smoke for tractors and all other machines not listed below."/>
+        <text name="ps_help_harvesters" text="Smoke for combines, forage harvesters and beet harvesters."/>
+        <text name="ps_help_trucks" text="Smoke for trucks."/>
+        <text name="ps_help_cars" text="Part of the smoke of cars, pickups, motorbikes and quads. 0 % = no smoke."/>
+        <text name="ps_help_quality" text="Number of puffs. Lower it if many machines smoke at once."/>
+        <text name="ps_help_distance" text="Farther away no smoke is drawn."/>
+        <text name="ps_help_cabin" text="No smoke right in front of your eyes while you look out of the cab."/>
+        <text name="ps_help_power" text="Switches the mod on or off. Off = exhaust effect of the game."/>
+        <text name="ps_help_test" text="Blips the throttle twice so you see the result without driving."/>
+        <text name="ps_help_defaults" text="All values and all vehicles back to the original state."/>
+        <text name="ps_help_reset" text="Back to the original value."/>
+        <text name="ps_test" text="Test throttle blip"/>
+        <text name="ps_defaults" text="Restore defaults"/>
+        <text name="ps_keys" text="Wheel: fine steps · Right click: original value · Esc: close"/>
+        <text name="ps_hint" text="Move the mouse over a value to see what it does. Changes show at once on the tractor."/>
+        <text name="ps_testNeedsEngine" text="Start the engine of a vehicle for the test."/>
+        <text name="ps_scope_vehicle" text="This vehicle"/>
+        <text name="ps_scope_all" text="All vehicles"/>
+        <text name="ps_help_scope_vehicle" text="Changes only go to this vehicle. From then on it has its own values (red dot) and no longer follows the others."/>
+        <text name="ps_help_scope_all" text="Changes go to all vehicles, also to those with their own values."/>
+        <text name="ps_help_defaults_vehicle" text="This vehicle uses the values for all vehicles again."/>
+        <text name="ps_confirmDefaults" text="This also deletes the own values of single vehicles. Click again to confirm."/>
+        <text name="ps_noteVideo" text="These values apply to all vehicles."/>
+    </texts>
+</l10n>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: instellingen uitlaatrook"/>
+        <text name="ps_noVehicle" text="Geen voertuig in de buurt"/>
+        <text name="ps_opacity" text="Rookdichtheid"/>
+        <text name="ps_m_rpm" text="Toeren"/>
+        <text name="ps_m_load" text="Belasting"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Modern"/>
+        <text name="ps_preset_working" text="Werk"/>
+        <text name="ps_preset_classic" text="Klassiek"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Schone motor met uitlaatgasreiniging: een lichte waas en weinig zwarte rook."/>
+        <text name="ps_help_preset_working" text="Goed onderhouden werkdiesel: alleen zwarte rook bij zwaar trekken."/>
+        <text name="ps_help_preset_classic" text="Oude mechanische diesel: elke dot gas blaast een zwarte wolk uit."/>
+        <text name="ps_help_preset_pulling" text="Opgevoerde pomp voor tractorpulling: veel te veel diesel, dichte rook zonder pauze."/>
+        <text name="ps_tab_smoke" text="Rook"/>
+        <text name="ps_tab_air" text="Lucht"/>
+        <text name="ps_tab_engine" text="Motor"/>
+        <text name="ps_tab_vehicle" text="Voertuigen"/>
+        <text name="ps_tab_video" text="Beeld"/>
+        <text name="ps_black" text="Zwarte rook"/>
+        <text name="ps_density" text="Dichtheid"/>
+        <text name="ps_size" text="Grootte van de wolk"/>
+        <text name="ps_duration" text="Tijd in de lucht"/>
+        <text name="ps_idle" text="Rook bij stationair"/>
+        <text name="ps_tone" text="Bruine tint"/>
+        <text name="ps_speed" text="Uitlaatkracht"/>
+        <text name="ps_turbulence" text="Turbulentie"/>
+        <text name="ps_wind" text="Meegevoerd door wind"/>
+        <text name="ps_rise" text="Stijging"/>
+        <text name="ps_throttle" text="Dotten gas"/>
+        <text name="ps_load" text="Rook onder belasting"/>
+        <text name="ps_cold" text="Koude start"/>
+        <text name="ps_wear" text="Slijtage van de motor"/>
+        <text name="ps_modern" text="Motoren met AdBlue"/>
+        <text name="ps_model" text="Rook van dit voertuig"/>
+        <text name="ps_modelAmount" text="Hoeveelheid van dit voertuig"/>
+        <text name="ps_tractors" text="Tractoren"/>
+        <text name="ps_harvesters" text="Oogstmachines"/>
+        <text name="ps_trucks" text="Vrachtwagens"/>
+        <text name="ps_cars" text="Auto's, motoren en quads"/>
+        <text name="ps_quality" text="Kwaliteit"/>
+        <text name="ps_distance" text="Zichtbaar tot"/>
+        <text name="ps_cabin" text="Cabine vrijhouden"/>
+        <text name="ps_quality_1" text="Laag"/>
+        <text name="ps_quality_2" text="Middel"/>
+        <text name="ps_quality_3" text="Hoog"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Hoeveel roet de motor maakt. Bij 0 % blijft alleen de grijze uitlaat over."/>
+        <text name="ps_help_density" text="Hoe goed de rook bedekt wat erachter ligt. Geldt voor alle rook."/>
+        <text name="ps_help_size" text="Grootte van de wolkjes, van de pijp tot ze oplossen."/>
+        <text name="ps_help_duration" text="Hoe lang de rook in de lucht hangt voor hij weg is."/>
+        <text name="ps_help_idle" text="Dunne grijze uitlaat bij stationair draaien of zonder belasting."/>
+        <text name="ps_help_tone" text="0 % = koud zwart, 100 % = bruin roet, zoals tegen de avondzon."/>
+        <text name="ps_help_speed" text="Hoe hard het gas uit de pijp schiet: meer druk, hogere wolken."/>
+        <text name="ps_help_turbulence" text="Hoe sterk de straal zwaait en in bollen breekt. 0 % = rustige zuil."/>
+        <text name="ps_help_wind" text="Hoe ver de wind van de kaart de rook meeneemt."/>
+        <text name="ps_help_rise" text="Hoe snel de warme rook stijgt. 0 % = hij blijft hangen."/>
+        <text name="ps_help_throttle" text="Zwarte wolk direct na het gasgeven, tot de turbo volgt."/>
+        <text name="ps_help_load" text="Voortdurend zwarte rook als de motor zwaar trekt."/>
+        <text name="ps_help_cold" text="Witte rook van een koude motor en de zwarte wolk bij de start."/>
+        <text name="ps_help_wear" text="Hoeveel meer een beschadigde motor rookt. Repareren helpt."/>
+        <text name="ps_help_modern" text="Voertuigen met een AdBlue-tank zijn schoner: hun deel van de rook."/>
+        <text name="ps_help_model" text="Uit = geen rook bij dit voertuig."/>
+        <text name="ps_help_modelAmount" text="Laat dit voertuig meer of minder roken dan de andere."/>
+        <text name="ps_help_tractors" text="Rook voor tractoren en alle machines die hieronder niet staan."/>
+        <text name="ps_help_harvesters" text="Rook voor maaidorsers, hakselaars en bietenrooiers."/>
+        <text name="ps_help_trucks" text="Rook voor vrachtwagens."/>
+        <text name="ps_help_cars" text="Deel van de rook voor auto's, pick-ups, motoren en quads. 0 % = geen rook."/>
+        <text name="ps_help_quality" text="Aantal wolkjes. Verlaag dit als veel machines tegelijk roken."/>
+        <text name="ps_help_distance" text="Verder weg wordt geen rook getekend."/>
+        <text name="ps_help_cabin" text="Geen rook vlak voor je ogen als je uit de cabine kijkt."/>
+        <text name="ps_help_power" text="Zet de mod aan of uit. Uit = uitlaateffect van het spel."/>
+        <text name="ps_help_test" text="Geeft twee keer gas, zodat je het resultaat ziet zonder te rijden."/>
+        <text name="ps_help_defaults" text="Alle waarden en alle voertuigen terug naar het begin."/>
+        <text name="ps_help_reset" text="Terug naar de oorspronkelijke waarde."/>
+        <text name="ps_test" text="Dot gas testen"/>
+        <text name="ps_defaults" text="Herstellen"/>
+        <text name="ps_keys" text="Wiel: fijn · Rechtsklik: oorspronkelijke waarde · Esc: sluiten"/>
+        <text name="ps_hint" text="Ga met de muis over een waarde om te zien wat die doet. De verandering zie je meteen op de tractor."/>
+        <text name="ps_testNeedsEngine" text="Start voor de test de motor van een voertuig."/>
+        <text name="ps_scope_vehicle" text="Dit voertuig"/>
+        <text name="ps_scope_all" text="Alle voertuigen"/>
+        <text name="ps_help_scope_vehicle" text="Wijzigingen gelden alleen voor dit voertuig. Vanaf dan heeft het eigen waarden (rode stip) en volgt het de andere niet meer."/>
+        <text name="ps_help_scope_all" text="Wijzigingen gelden voor alle voertuigen, ook voor die met eigen waarden."/>
+        <text name="ps_help_defaults_vehicle" text="Dit voertuig gebruikt weer de waarden van alle voertuigen."/>
+        <text name="ps_confirmDefaults" text="Dit wist ook de eigen waarden van losse voertuigen. Klik nog eens om te bevestigen."/>
+        <text name="ps_noteVideo" text="Deze waarden gelden voor alle voertuigen."/>
+    </texts>
+</l10n>

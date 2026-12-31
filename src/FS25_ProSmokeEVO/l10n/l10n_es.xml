@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: ajustes del humo"/>
+        <text name="ps_noVehicle" text="No hay ningún vehículo cerca"/>
+        <text name="ps_opacity" text="Opacidad"/>
+        <text name="ps_m_rpm" text="RPM"/>
+        <text name="ps_m_load" text="Carga"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Moderno"/>
+        <text name="ps_preset_working" text="Trabajo"/>
+        <text name="ps_preset_classic" text="Clásico"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Motor limpio con tratamiento de gases: un velo ligero y poco humo negro."/>
+        <text name="ps_help_preset_working" text="Diésel de trabajo bien cuidado: humo negro solo cuando tiene que tirar fuerte."/>
+        <text name="ps_help_preset_classic" text="Diésel mecánico antiguo: cada acelerón suelta una nube negra."/>
+        <text name="ps_help_preset_pulling" text="Bomba apretada para tractor pulling: gasoil de sobra y humo denso sin parar."/>
+        <text name="ps_tab_smoke" text="Humo"/>
+        <text name="ps_tab_air" text="Aire"/>
+        <text name="ps_tab_engine" text="Motor"/>
+        <text name="ps_tab_vehicle" text="Vehículos"/>
+        <text name="ps_tab_video" text="Pantalla"/>
+        <text name="ps_black" text="Humo negro"/>
+        <text name="ps_density" text="Densidad"/>
+        <text name="ps_size" text="Tamaño de la nube"/>
+        <text name="ps_duration" text="Tiempo en el aire"/>
+        <text name="ps_idle" text="Humo al ralentí"/>
+        <text name="ps_tone" text="Tono marrón"/>
+        <text name="ps_speed" text="Fuerza de salida"/>
+        <text name="ps_turbulence" text="Turbulencia"/>
+        <text name="ps_wind" text="Arrastre del viento"/>
+        <text name="ps_rise" text="Subida"/>
+        <text name="ps_throttle" text="Acelerones"/>
+        <text name="ps_load" text="Humo bajo carga"/>
+        <text name="ps_cold" text="Arranque en frío"/>
+        <text name="ps_wear" text="Desgaste del motor"/>
+        <text name="ps_modern" text="Motores con AdBlue"/>
+        <text name="ps_model" text="Humo de este vehículo"/>
+        <text name="ps_modelAmount" text="Cantidad de este vehículo"/>
+        <text name="ps_tractors" text="Tractores"/>
+        <text name="ps_harvesters" text="Cosechadoras"/>
+        <text name="ps_trucks" text="Camiones"/>
+        <text name="ps_cars" text="Coches, motos y quads"/>
+        <text name="ps_quality" text="Calidad"/>
+        <text name="ps_distance" text="Visible hasta"/>
+        <text name="ps_cabin" text="Despejar la cabina"/>
+        <text name="ps_quality_1" text="Baja"/>
+        <text name="ps_quality_2" text="Media"/>
+        <text name="ps_quality_3" text="Alta"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Cuánto hollín suelta el motor. Al 0 % solo queda el humo gris."/>
+        <text name="ps_help_density" text="Cuánto tapa el humo lo que hay detrás. Vale para todo el humo."/>
+        <text name="ps_help_size" text="Tamaño de las bocanadas, desde el escape hasta que se deshacen."/>
+        <text name="ps_help_duration" text="Cuánto tiempo queda el humo flotando antes de desaparecer."/>
+        <text name="ps_help_idle" text="Humo gris y fino con el motor al ralentí o sin carga."/>
+        <text name="ps_help_tone" text="0 % = negro frío, 100 % = hollín marrón, como a contraluz al atardecer."/>
+        <text name="ps_help_speed" text="Con cuánta fuerza sale el gas: a más presión, nubes más altas."/>
+        <text name="ps_help_turbulence" text="Cuánto se mueve el chorro y se rompe en bolas. 0 % = columna tranquila."/>
+        <text name="ps_help_wind" text="Cuánto se lleva el humo el viento del mapa."/>
+        <text name="ps_help_rise" text="Lo rápido que sube el humo caliente. 0 % = se queda donde para."/>
+        <text name="ps_help_throttle" text="Nube negra justo al acelerar, hasta que el turbo coge presión."/>
+        <text name="ps_help_load" text="Humo negro continuo mientras el motor tira fuerte."/>
+        <text name="ps_help_cold" text="Humo blanco del motor frío y la nube negra del arranque."/>
+        <text name="ps_help_wear" text="Cuánto más humea un motor dañado. Repararlo ayuda."/>
+        <text name="ps_help_modern" text="Los vehículos con depósito de AdBlue son más limpios: su parte del humo."/>
+        <text name="ps_help_model" text="Apagado = este vehículo no echa humo."/>
+        <text name="ps_help_modelAmount" text="Hace que este vehículo eche más o menos humo que los demás."/>
+        <text name="ps_help_tractors" text="Humo de los tractores y de las máquinas que no salen aquí abajo."/>
+        <text name="ps_help_harvesters" text="Humo de cosechadoras, picadoras y arrancadoras de remolacha."/>
+        <text name="ps_help_trucks" text="Humo de los camiones."/>
+        <text name="ps_help_cars" text="Parte del humo que echan coches, camionetas, motos y quads. 0 % = sin humo."/>
+        <text name="ps_help_quality" text="Número de bocanadas. Bájala si humean muchas máquinas a la vez."/>
+        <text name="ps_help_distance" text="Más lejos no se dibuja humo."/>
+        <text name="ps_help_cabin" text="Sin humo delante de los ojos cuando miras desde la cabina."/>
+        <text name="ps_help_power" text="Enciende o apaga el mod. Apagado = efecto de escape del juego."/>
+        <text name="ps_help_test" text="Da dos acelerones para ver el resultado sin conducir."/>
+        <text name="ps_help_defaults" text="Todos los valores y todos los vehículos como al principio."/>
+        <text name="ps_help_reset" text="Volver al valor original."/>
+        <text name="ps_test" text="Probar acelerón"/>
+        <text name="ps_defaults" text="Restablecer"/>
+        <text name="ps_keys" text="Rueda: ajuste fino · Clic derecho: valor original · Esc: cerrar"/>
+        <text name="ps_hint" text="Pasa el ratón por un valor para ver qué hace. El cambio se ve al momento en el tractor."/>
+        <text name="ps_testNeedsEngine" text="Arranca el motor de un vehículo para hacer la prueba."/>
+        <text name="ps_scope_vehicle" text="Este vehículo"/>
+        <text name="ps_scope_all" text="Todos los vehículos"/>
+        <text name="ps_help_scope_vehicle" text="Los cambios son solo para este vehículo. Desde ese momento tiene sus propios valores (punto rojo) y ya no sigue a los demás."/>
+        <text name="ps_help_scope_all" text="Los cambios van a todos los vehículos, también a los que tienen valores propios."/>
+        <text name="ps_help_defaults_vehicle" text="Este vehículo vuelve a usar los valores de todos los vehículos."/>
+        <text name="ps_confirmDefaults" text="Esto borra también los valores propios de cada vehículo. Haz clic otra vez para confirmar."/>
+        <text name="ps_noteVideo" text="Estos valores son para todos los vehículos."/>
+    </texts>
+</l10n>

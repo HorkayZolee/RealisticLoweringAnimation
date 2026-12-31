@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: nastavení kouře"/>
+        <text name="ps_noVehicle" text="Žádné vozidlo poblízku"/>
+        <text name="ps_opacity" text="Kouřivost"/>
+        <text name="ps_m_rpm" text="Otáčky"/>
+        <text name="ps_m_load" text="Zatížení"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Moderní"/>
+        <text name="ps_preset_working" text="Pracovní"/>
+        <text name="ps_preset_classic" text="Klasický"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Čistý motor s úpravou spalin: lehký opar a málo černého kouře."/>
+        <text name="ps_help_preset_working" text="Udržovaný pracovní diesel: černý kouř jen při těžkém tahu."/>
+        <text name="ps_help_preset_classic" text="Starý mechanický diesel: každé přidání plynu vyfoukne černý mrak."/>
+        <text name="ps_help_preset_pulling" text="Přidané čerpadlo na tractor pulling: moc nafty, hustý kouř bez přestávky."/>
+        <text name="ps_tab_smoke" text="Kouř"/>
+        <text name="ps_tab_air" text="Vzduch"/>
+        <text name="ps_tab_engine" text="Motor"/>
+        <text name="ps_tab_vehicle" text="Vozidla"/>
+        <text name="ps_tab_video" text="Obraz"/>
+        <text name="ps_black" text="Černý kouř"/>
+        <text name="ps_density" text="Hustota"/>
+        <text name="ps_size" text="Velikost mraku"/>
+        <text name="ps_duration" text="Doba ve vzduchu"/>
+        <text name="ps_idle" text="Kouř při volnoběhu"/>
+        <text name="ps_tone" text="Hnědý odstín"/>
+        <text name="ps_speed" text="Síla výfuku"/>
+        <text name="ps_turbulence" text="Turbulence"/>
+        <text name="ps_wind" text="Unášení větrem"/>
+        <text name="ps_rise" text="Stoupání"/>
+        <text name="ps_throttle" text="Přidání plynu"/>
+        <text name="ps_load" text="Kouř při zatížení"/>
+        <text name="ps_cold" text="Studený start"/>
+        <text name="ps_wear" text="Opotřebení motoru"/>
+        <text name="ps_modern" text="Motory s AdBlue"/>
+        <text name="ps_model" text="Kouř tohoto vozidla"/>
+        <text name="ps_modelAmount" text="Množství u tohoto vozidla"/>
+        <text name="ps_tractors" text="Traktory"/>
+        <text name="ps_harvesters" text="Sklízecí stroje"/>
+        <text name="ps_trucks" text="Nákladní auta"/>
+        <text name="ps_cars" text="Auta, motorky, čtyřkolky"/>
+        <text name="ps_quality" text="Kvalita"/>
+        <text name="ps_distance" text="Viditelný do"/>
+        <text name="ps_cabin" text="Čistý výhled z kabiny"/>
+        <text name="ps_quality_1" text="Nízká"/>
+        <text name="ps_quality_2" text="Střední"/>
+        <text name="ps_quality_3" text="Vysoká"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Kolik sazí motor vytváří. Při 0 % zůstane jen šedý výfuk."/>
+        <text name="ps_help_density" text="Jak moc kouř zakrývá to, co je za ním. Platí pro všechen kouř."/>
+        <text name="ps_help_size" text="Velikost obláčků od výfuku až po rozplynutí."/>
+        <text name="ps_help_duration" text="Jak dlouho kouř visí ve vzduchu, než zmizí."/>
+        <text name="ps_help_idle" text="Tenký šedý výfuk při volnoběhu nebo bez zátěže."/>
+        <text name="ps_help_tone" text="0 % = studená čerň, 100 % = hnědé saze jako proti večernímu slunci."/>
+        <text name="ps_help_speed" text="Jak silně plyn vyráží z výfuku: větší tlak, vyšší mraky."/>
+        <text name="ps_help_turbulence" text="Jak moc se proud vlní a trhá na chuchvalce. 0 % = klidný sloup."/>
+        <text name="ps_help_wind" text="Jak daleko vítr mapy kouř odnese."/>
+        <text name="ps_help_rise" text="Jak rychle teplý kouř stoupá. 0 % = zůstane viset."/>
+        <text name="ps_help_throttle" text="Černý mrak hned po přidání plynu, než turbo dožene tlak."/>
+        <text name="ps_help_load" text="Stálý černý kouř, když motor těžce táhne."/>
+        <text name="ps_help_cold" text="Bílý kouř studeného motoru a černý mrak při startu."/>
+        <text name="ps_help_wear" text="O kolik víc kouří poškozený motor. Oprava pomůže."/>
+        <text name="ps_help_modern" text="Vozidla s nádrží AdBlue jsou čistší: jejich podíl kouře."/>
+        <text name="ps_help_model" text="Vypnuto = toto vozidlo nekouří."/>
+        <text name="ps_help_modelAmount" text="Toto vozidlo kouří více nebo méně než ostatní."/>
+        <text name="ps_help_tractors" text="Kouř traktorů a strojů, které níže nejsou."/>
+        <text name="ps_help_harvesters" text="Kouř sklízecích mlátiček, řezaček a sklízečů řepy."/>
+        <text name="ps_help_trucks" text="Kouř nákladních aut."/>
+        <text name="ps_help_cars" text="Podíl kouře pro auta, pick-upy, motorky a čtyřkolky. 0 % = bez kouře."/>
+        <text name="ps_help_quality" text="Počet obláčků. Sniž, když kouří hodně strojů najednou."/>
+        <text name="ps_help_distance" text="Dál se kouř nekreslí."/>
+        <text name="ps_help_cabin" text="Žádný kouř přímo před očima při pohledu z kabiny."/>
+        <text name="ps_help_power" text="Zapíná nebo vypíná mod. Vypnuto = efekt výfuku ze hry."/>
+        <text name="ps_help_test" text="Dvakrát přidá plyn, abys viděl výsledek bez jízdy."/>
+        <text name="ps_help_defaults" text="Všechny hodnoty a všechna vozidla zpět do původního stavu."/>
+        <text name="ps_help_reset" text="Zpět na původní hodnotu."/>
+        <text name="ps_test" text="Zkusit přidat plyn"/>
+        <text name="ps_defaults" text="Obnovit"/>
+        <text name="ps_keys" text="Kolečko: jemně · Pravé tlačítko: původní hodnota · Esc: zavřít"/>
+        <text name="ps_hint" text="Najeď myší na hodnotu a uvidíš, co dělá. Změna je hned vidět na traktoru."/>
+        <text name="ps_testNeedsEngine" text="Pro zkoušku nastartuj motor vozidla."/>
+        <text name="ps_scope_vehicle" text="Toto vozidlo"/>
+        <text name="ps_scope_all" text="Všechna vozidla"/>
+        <text name="ps_help_scope_vehicle" text="Změny platí jen pro toto vozidlo. Od té chvíle má vlastní hodnoty (červená tečka) a neřídí se ostatními."/>
+        <text name="ps_help_scope_all" text="Změny platí pro všechna vozidla, i pro ta s vlastními hodnotami."/>
+        <text name="ps_help_defaults_vehicle" text="Toto vozidlo znovu používá hodnoty všech vozidel."/>
+        <text name="ps_confirmDefaults" text="Tím se smažou i vlastní hodnoty jednotlivých vozidel. Potvrďte dalším kliknutím."/>
+        <text name="ps_noteVideo" text="Tyto hodnoty platí pro všechna vozidla."/>
+    </texts>
+</l10n>

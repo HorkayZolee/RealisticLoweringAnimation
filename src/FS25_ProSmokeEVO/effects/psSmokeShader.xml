@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<CustomShader version="5" shaderType="PARTICLE_SYSTEM">
+    <Groups>
+        <Group name="lightmap" define="LIGHTMAP" />
+    </Groups>
+    <Parameters>
+        <Parameter name="colorAlpha" target="colorAlpha" group="base" type="float4" defaultValue="0.0145 0.0145 0.016 2.0" minValue="0 0 0 0"       maxValue="1 1 1 40"  description="XYZ - colour of the thick smoke\nW - density (optical depth of a fresh puff)"/>
+        <Parameter name="thinColor"  target="thinColor"  group="base" type="float4" defaultValue="0.066 0.057 0.052 0.85" minValue="0 0 0 0"       maxValue="1 1 1 1"   description="XYZ - colour of the thin smoke\nW - strength of the ambient shading"/>
+        <Parameter name="puffLife"   target="puffLife"   group="base" type="float4" defaultValue="0 15 0.75 2.6"         minValue="0 0 0.1 0"     maxValue="15 15 4 20" description="X - first frame\nY - last frame\nZ - exponent of the way through the frames over the life\nW - dilution while the puff grows"/>
+        <Parameter name="puffShape"  target="puffShape"  group="base" type="float4" defaultValue="0.62 0.2 0.01 0.4"     minValue="0.1 0.001 0 0" maxValue="1 1 1 0.99" description="X - size at the pipe (part of the sprite)\nY - part of the life until the full size\nZ - fade in (part of the life)\nW - start of the fade out (part of the life)"/>
+        <Parameter name="viewClip"   target="viewClip"   group="base" type="float4" defaultValue="0 0.6 0.35 1.0"        minValue="0 0 0.01 0"    maxValue="10 10 5 4"  description="X - smoke closer to the camera than this (m) is hidden, 0 = off\nY - fade range (m)\nZ - soft edge against objects (m)\nW - strength of the direct light"/>
+    </Parameters>
+    <UvUsages>
+        <UvUsage textureName="baseMap"   uvType="uv0" uvScale="1.0"/>
+        <UvUsage textureName="normalMap" uvType="uv0" uvScale="1.0"/>
+        <UvUsage textureName="glossMap"  uvType="uv0" uvScale="1.0"/>
+        <UvUsage textureName="lightMap"  uvType="uv0" uvScale="1.0"/>
+    </UvUsages>
+    <Textures>
+        <Texture name="lightMap" group="lightmap" defaultColorProfile="linearRGB" />
+    </Textures>
+    <VertexAttributes>
+        <VertexAttribute name="uv1" group="uv1"/>
+    </VertexAttributes>
+    <Variations>
+        <Variation name="puff" groups="base lightmap uv1">
+<![CDATA[
+    /*
+    PUFF - every particle shows one of the 4 puffs (mirrored or not) from its first to its last frame over its life
+    */
+    #define PUFF_FRAMES 16.0
+    #define PUFF_COLUMNS 8.0
+    #define PUFF_ROWS 8.0
+]]>
+        </Variation>
+    </Variations>
+    <LodLevel startDistance="0">
+        <CodeInjections>
+            <CodeInjection position="CONFIG_DEFINES">
+<![CDATA[
+/*
+    This shader is meant to be used with particle systems only
+*/
+#if !defined(PUFF_FRAMES)
+    #define PUFF_FRAMES 16.0
+    #define PUFF_COLUMNS 8.0
+    #define PUFF_ROWS 8.0
+#endif
+]]>
+            </CodeInjection>
+            <CodeInjection position="OBJECT_PARAMETERS">
+<![CDATA[
+/*
+    ProSmoke EVO: exhaust smoke. The puffs of the atlas come from a fluid simulation (4 puffs, 16 frames each, 8 x 8 frames):
+        baseMap.a       square root of the optical depth
+        baseMap.r/g     light through the puff from the front / from the back
+        baseMap.b       light from all around (ambient)
+        lightMap.rgba   light from the right / left / top / bottom
+    The smoke absorbs light like the real one: opacity = 1 - exp(-density * depth), so thin parts are translucent and
+    brownish, thick ones black, and the light of the sun, the lamps and the headlights falls on the side it comes from.
+*/
+    float4 colorAlpha;
+    float4 thinColor;
+    float4 puffLife;
+    float4 puffShape;
+    float4 viewClip;
+]]>
+            </CodeInjection>
+            <CodeInjection position="LIB_FUNCTION">
+<![CDATA[
+#include "$data/shaders/sharedFunctions.gsl"
+]]>
+            </CodeInjection>
+            <CodeInjection position="LIB_FUNCTION_VS">
+<![CDATA[
+#include "$data/shaders/sharedFunctions_vs.gsl"
+]]>
+            </CodeInjection>
+            <CodeInjection position="LIB_FUNCTION_FS">
+<![CDATA[
+#include "$data/shaders/sharedFunctions_fs.gsl"
+]]>
+            </CodeInjection>
+            <CodeInjection position="FS_GLOBALS">
+<![CDATA[
+    float4   gPuffBase;       // front, back, ambient, optical depth
+    float4   gPuffLight;      // right, left, top, bottom
+    float    gPuffAlpha;      // opacity of the smoke before the soft edges
+    float    gPuffMirror;
+    float3x3 gPuffWorldToTangent;
+]]>
+            </CodeInjection>
+            <CodeInjection position="VS_OUTPUT">
+<![CDATA[
+    float4 puffCoords : TEXCOORDn;    // xy position in the frame, z way to the next frame, w mirrored (-1) or not (1)
+    float4 puffSlots  : TEXCOORDn;    // xy slot of the frame, zw slot of the next frame
+    float2 puffFade   : TEXCOORDn;    // x density over the life, y fade in
+]]>
+            </CodeInjection>
+            <CodeInjection position="POST_SET_TEXCOORDS_VS">
+<![CDATA[
+    Out.puffCoords = float4(0.5, 0.5, 0.0, 1.0);
+    Out.puffSlots  = float4(0.0, 0.0, 0.0, 0.0);
+    Out.puffFade   = float2(0.0, 0.0);
+#if GEOMETRY_TYPE == GEOMETRY_PARTICLE_SYSTEM
+    {
+        float mLife   = saturate(In.texCoords1.x);    // 0 .. 1 over the life of the particle
+        float mRandom = saturate(In.texCoords1.y);    // 0 .. 1 random value of the particle
+
+        float mPuff   = min(floor(mRandom * 4.0), 3.0);
+        float mMirror = (frac(mRandom * 37.7) < 0.5) ? -1.0 : 1.0;
+
+        // way through the frames, the frames are faded into each other in the pixel shader
+        float mTime   = lerp(object.puffLife.x, object.puffLife.y, pow(max(mLife, 0.0001), object.puffLife.z));
+        float mFrame  = min(floor(mTime), PUFF_FRAMES - 1.0);
+        float mFirst  = mPuff * PUFF_FRAMES;
+        float mSlotA  = mFirst + mFrame;
+        float mSlotB  = mFirst + min(mFrame + 1.0, PUFF_FRAMES - 1.0);
+        float mRowA   = floor((mSlotA + 0.5) / PUFF_COLUMNS);
+        float mRowB   = floor((mSlotB + 0.5) / PUFF_COLUMNS);
+        // (the first row of the atlas is the top one, v runs from the bottom)
+        Out.puffSlots = float4(mSlotA - mRowA * PUFF_COLUMNS, PUFF_ROWS - 1.0 - mRowA, mSlotB - mRowB * PUFF_COLUMNS, PUFF_ROWS - 1.0 - mRowB);
+
+        // small at the pipe, soon as large as the sprite
+        float mZoom   = lerp(object.puffShape.x, 1.0, pow(saturate(mLife / max(object.puffShape.y, 0.001)), 0.7));
+        float2 mUV    = convertDefaultTexCoords(In, object, In.texCoords0.xy) - 0.5;
+        mUV.x        *= mMirror;
+        Out.puffCoords = float4(mUV / max(mZoom, 0.05) + 0.5, saturate(mTime - mFrame), mMirror);
+
+        // the same soot in a growing puff: the optical depth falls with its area
+        float mDilution = 1.0 + object.puffLife.w * mLife;
+        float mFadeOut  = saturate((1.0 - mLife) / max(1.0 - object.puffShape.w, 0.01));
+        Out.puffFade    = float2(mFadeOut * sqrt(mFadeOut) / (mDilution * mDilution), saturate(mLife / max(object.puffShape.z, 0.001)));
+    }
+#endif
+]]>
+            </CodeInjection>
+            <CodeInjection position="START_FS">
+<![CDATA[
+    globals.gPuffBase   = float4(1.0, 1.0, 1.0, 0.0);
+    globals.gPuffLight  = float4(1.0, 1.0, 1.0, 1.0);
+    globals.gPuffAlpha  = 0.0;
+    globals.gPuffMirror = (In.vs.puffCoords.w < 0.0) ? -1.0 : 1.0;
+#if defined(ALBEDO_MAP) && defined(LIGHTMAP)
+    {
+        float2 mUV     = clamp(In.vs.puffCoords.xy, 0.004, 0.996);
+        float2 mInside = step(abs(In.vs.puffCoords.xy - 0.5), float2(0.5, 0.5));
+        float2 mSize   = float2(1.0 / PUFF_COLUMNS, 1.0 / PUFF_ROWS);
+        float2 mUVa    = (floor(In.vs.puffSlots.xy + 0.5) + mUV) * mSize;
+        float2 mUVb    = (floor(In.vs.puffSlots.zw + 0.5) + mUV) * mSize;
+        float  mWeight = saturate(In.vs.puffCoords.z);
+        // white mark = first row of the file: found at v = 0 if the engine has not turned the texture over while loading
+        float2 mRowsBase  = (tex2DSample(baseMap, ALBEDO_MAP_SAMPLER, float2(0.006, 0.006)).r > 0.5) ? float2(-1.0, 1.0) : float2(1.0, 0.0);
+        float2 mRowsLight = (tex2DSample(lightMap, standardMaterialSampler, float2(0.006, 0.006)).r > 0.5) ? float2(-1.0, 1.0) : float2(1.0, 0.0);
+        float2 mBaseA  = float2(mUVa.x, mUVa.y * mRowsBase.x + mRowsBase.y);
+        float2 mBaseB  = float2(mUVb.x, mUVb.y * mRowsBase.x + mRowsBase.y);
+        float2 mLightA = float2(mUVa.x, mUVa.y * mRowsLight.x + mRowsLight.y);
+        float2 mLightB = float2(mUVb.x, mUVb.y * mRowsLight.x + mRowsLight.y);
+        globals.gPuffBase  = lerp(tex2DSample(baseMap, ALBEDO_MAP_SAMPLER, mBaseA), tex2DSample(baseMap, ALBEDO_MAP_SAMPLER, mBaseB), mWeight);
+        globals.gPuffLight = lerp(tex2DSample(lightMap, standardMaterialSampler, mLightA), tex2DSample(lightMap, standardMaterialSampler, mLightB), mWeight);
+        float mDepth       = globals.gPuffBase.a * globals.gPuffBase.a * mInside.x * mInside.y;
+        globals.gPuffAlpha = saturate((1.0 - exp(-object.colorAlpha.w * In.vs.puffFade.x * mDepth)) * In.vs.puffFade.y);
+    }
+#endif
+]]>
+            </CodeInjection>
+            <CodeInjection position="GET_UNNORMALIZED_TANGENT_SPACE_NORMAL_FS">
+<![CDATA[
+#if defined(NORMAL_MAP)
+    // the side the light comes through is the side the surface looks to
+    return float3((globals.gPuffLight.r - globals.gPuffLight.g) * globals.gPuffMirror, globals.gPuffLight.b - globals.gPuffLight.a, max(globals.gPuffBase.r - globals.gPuffBase.g, 0.0) + 0.35);
+#endif
+]]>
+            </CodeInjection>
+            <CodeInjection position="SHARED_VARIABLES_FS">
+<![CDATA[
+    globals.gPuffWorldToTangent = worldToTangentSpaceMat;
+]]>
+            </CodeInjection>
+            <CodeInjection position="POST_DIFFUSE_COLOR_FS">
+<![CDATA[
+    // thin smoke is brownish and translucent, thick smoke black; less light reaches the folds
+    diffuseColor = lerp(object.thinColor.rgb, object.colorAlpha.rgb, saturate(globals.gPuffAlpha * 1.15));
+    diffuseColor *= lerp(1.0, saturate(0.20 + 1.15 * globals.gPuffBase.b), object.thinColor.w);
+]]>
+            </CodeInjection>
+            <CodeInjection position="ALPHA_FS">
+<![CDATA[
+#if defined(ALPHA_BLENDED) || defined(ALPHA_TESTED)
+    alpha = globals.gPuffAlpha;
+#endif
+#if defined(ALPHA_BLENDED)
+    #if defined(PARTICLE_SYSTEM_BILLBOARD) && GPU_PROFILE >= GPU_PROFILE_HIGH
+        // no hard line where the smoke meets the cab roof, the hood or a wall
+        alpha *= getDepthFade(In, globals, instance, object, max(object.viewClip.z, 0.01));
+    #endif
+    {
+        // never right in front of the lens, and not inside a closed cab
+        float mEyeDepth = convertDepthToEyeZ(In.vs.screenPosZ / In.vs.screenPosW);
+        alpha *= saturate((mEyeDepth - 0.15) / 0.5);
+        if (object.viewClip.x > 0.0) {
+            alpha *= saturate((mEyeDepth - object.viewClip.x) / max(object.viewClip.y, 0.01));
+        }
+    }
+    reflectingLightingScale = alpha;
+#endif
+]]>
+            </CodeInjection>
+            <CodeInjection position="GET_LIGHTING_POST_SHADING_ANGLES_FS">
+<![CDATA[
+    {
+        // light from its real direction through the puff (right / left, top / bottom, front / back)
+        float3 mLight  = normalize(mul(globals.gPuffWorldToTangent, lightDir.xyz)).xyz;
+        mLight.x      *= globals.gPuffMirror;
+        float  mSide   = (mLight.x > 0.0) ? globals.gPuffLight.r : globals.gPuffLight.g;
+        float  mUp     = (mLight.y > 0.0) ? globals.gPuffLight.b : globals.gPuffLight.a;
+        float  mFront  = (mLight.z > 0.0) ? globals.gPuffBase.r  : globals.gPuffBase.g;
+        diffuseIrradiance = atten * object.viewClip.w * (mSide * mLight.x * mLight.x + mUp * mLight.y * mLight.y + mFront * mLight.z * mLight.z);
+    }
+]]>
+            </CodeInjection>
+        </CodeInjections>
+    </LodLevel>
+</CustomShader>

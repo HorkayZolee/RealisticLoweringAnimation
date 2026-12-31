@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="input_PROSMOKE_MENU" text="ProSmoke EVO: Einstellungen Abgasrauch"/>
+        <text name="ps_noVehicle" text="Kein Fahrzeug in der Nähe"/>
+        <text name="ps_opacity" text="Trübung"/>
+        <text name="ps_m_rpm" text="Drehzahl"/>
+        <text name="ps_m_load" text="Last"/>
+        <text name="ps_m_boost" text="Turbo"/>
+        <text name="ps_preset_modern" text="Modern"/>
+        <text name="ps_preset_working" text="Arbeit"/>
+        <text name="ps_preset_classic" text="Klassisch"/>
+        <text name="ps_preset_pulling" text="Pulling"/>
+        <text name="ps_help_preset_modern" text="Sauberer Motor mit Abgasreinigung: leichter Dunst und kaum schwarzer Rauch."/>
+        <text name="ps_help_preset_working" text="Gepflegter Arbeitsdiesel: schwarzer Rauch nur, wenn er schwer ziehen muss."/>
+        <text name="ps_help_preset_classic" text="Alter mechanischer Diesel: jeder Gasstoß bläst eine schwarze Wolke aus."/>
+        <text name="ps_help_preset_pulling" text="Aufgedrehte Pumpe fürs Tractor Pulling: viel zu viel Diesel, dichter Rauch ohne Pause."/>
+        <text name="ps_tab_smoke" text="Rauch"/>
+        <text name="ps_tab_air" text="Luft"/>
+        <text name="ps_tab_engine" text="Motor"/>
+        <text name="ps_tab_vehicle" text="Fahrzeuge"/>
+        <text name="ps_tab_video" text="Anzeige"/>
+        <text name="ps_black" text="Schwarzer Rauch"/>
+        <text name="ps_density" text="Dichte"/>
+        <text name="ps_size" text="Größe der Wolke"/>
+        <text name="ps_duration" text="Zeit in der Luft"/>
+        <text name="ps_idle" text="Rauch im Leerlauf"/>
+        <text name="ps_tone" text="Brauner Ton"/>
+        <text name="ps_speed" text="Ausstoßkraft"/>
+        <text name="ps_turbulence" text="Turbulenz"/>
+        <text name="ps_wind" text="Mitnahme durch Wind"/>
+        <text name="ps_rise" text="Auftrieb"/>
+        <text name="ps_throttle" text="Gasstöße"/>
+        <text name="ps_load" text="Rauch unter Last"/>
+        <text name="ps_cold" text="Kaltstart"/>
+        <text name="ps_wear" text="Verschleiß des Motors"/>
+        <text name="ps_modern" text="Motoren mit AdBlue"/>
+        <text name="ps_model" text="Rauch dieses Fahrzeugs"/>
+        <text name="ps_modelAmount" text="Menge dieses Fahrzeugs"/>
+        <text name="ps_tractors" text="Traktoren"/>
+        <text name="ps_harvesters" text="Erntemaschinen"/>
+        <text name="ps_trucks" text="Lkw"/>
+        <text name="ps_cars" text="Autos, Motorräder, Quads"/>
+        <text name="ps_quality" text="Qualität"/>
+        <text name="ps_distance" text="Sichtbar bis"/>
+        <text name="ps_cabin" text="Kabine freihalten"/>
+        <text name="ps_quality_1" text="Niedrig"/>
+        <text name="ps_quality_2" text="Mittel"/>
+        <text name="ps_quality_3" text="Hoch"/>
+        <text name="ps_quality_4" text="Ultra"/>
+        <text name="ps_help_black" text="Wie viel Ruß der Motor erzeugt. Bei 0 % bleibt nur das graue Abgas."/>
+        <text name="ps_help_density" text="Wie stark der Rauch verdeckt, was dahinter liegt. Gilt für jeden Rauch."/>
+        <text name="ps_help_size" text="Größe der Schwaden vom Rohr bis zur Auflösung."/>
+        <text name="ps_help_duration" text="Wie lange der Rauch in der Luft hängt."/>
+        <text name="ps_help_idle" text="Dünnes graues Abgas im Leerlauf und ohne Last."/>
+        <text name="ps_help_tone" text="0 % = kaltes Schwarz, 100 % = bräunlicher Ruß wie gegen die Abendsonne."/>
+        <text name="ps_help_speed" text="Wie kräftig das Gas aus dem Rohr schießt: höhere Wolken mit mehr Druck."/>
+        <text name="ps_help_turbulence" text="Wie stark der Strahl schwankt und in Ballen zerfällt. 0 % = ruhige Säule."/>
+        <text name="ps_help_wind" text="Wie weit der Wind der Karte den Rauch mitnimmt."/>
+        <text name="ps_help_rise" text="Wie schnell der warme Rauch steigt. 0 % = er bleibt stehen."/>
+        <text name="ps_help_throttle" text="Schwarze Wolke direkt nach dem Gasgeben, bis der Turbo nachkommt."/>
+        <text name="ps_help_load" text="Dauerhafter schwarzer Rauch, wenn der Motor schwer zieht."/>
+        <text name="ps_help_cold" text="Weißer Rauch eines kalten Motors und die schwarze Wolke beim Start."/>
+        <text name="ps_help_wear" text="Wie viel mehr ein beschädigter Motor raucht. Reparieren hilft."/>
+        <text name="ps_help_modern" text="Fahrzeuge mit AdBlue-Tank sind sauberer: ihr Anteil am Rauch."/>
+        <text name="ps_help_model" text="Aus = kein Rauch bei diesem Fahrzeug."/>
+        <text name="ps_help_modelAmount" text="Lässt dieses Fahrzeug mehr oder weniger rauchen als die anderen."/>
+        <text name="ps_help_tractors" text="Rauch für Traktoren und alle hier nicht genannten Maschinen."/>
+        <text name="ps_help_harvesters" text="Rauch für Mähdrescher, Häcksler und Rübenroder."/>
+        <text name="ps_help_trucks" text="Rauch für Lkw."/>
+        <text name="ps_help_cars" text="Anteil des Rauchs für Autos, Pick-ups, Motorräder und Quads. 0 % = kein Rauch."/>
+        <text name="ps_help_quality" text="Anzahl der Schwaden. Senken, wenn viele Maschinen gleichzeitig rauchen."/>
+        <text name="ps_help_distance" text="Weiter entfernt wird kein Rauch gezeichnet."/>
+        <text name="ps_help_cabin" text="Kein Rauch direkt vor den Augen beim Blick aus der Kabine."/>
+        <text name="ps_help_power" text="Schaltet den Mod ein oder aus. Aus = Abgaseffekt des Spiels."/>
+        <text name="ps_help_test" text="Gibt zweimal Gas, damit du das Ergebnis ohne Fahren siehst."/>
+        <text name="ps_help_defaults" text="Alle Werte und alle Fahrzeuge zurück in den Urzustand."/>
+        <text name="ps_help_reset" text="Zurück zum ursprünglichen Wert."/>
+        <text name="ps_test" text="Gasstoß testen"/>
+        <text name="ps_defaults" text="Zurücksetzen"/>
+        <text name="ps_keys" text="Mausrad: feine Schritte · Rechtsklick: Ausgangswert · Esc: schließen"/>
+        <text name="ps_hint" text="Fahre mit der Maus über einen Wert, um ihn erklärt zu bekommen. Änderungen siehst du sofort am Traktor."/>
+        <text name="ps_testNeedsEngine" text="Starte für den Test den Motor eines Fahrzeugs."/>
+        <text name="ps_scope_vehicle" text="Dieses Fahrzeug"/>
+        <text name="ps_scope_all" text="Alle Fahrzeuge"/>
+        <text name="ps_help_scope_vehicle" text="Änderungen gelten nur für dieses Fahrzeug. Ab dann hat es eigene Werte (roter Punkt) und folgt den anderen nicht mehr."/>
+        <text name="ps_help_scope_all" text="Änderungen gelten für alle Fahrzeuge, auch für die mit eigenen Werten."/>
+        <text name="ps_help_defaults_vehicle" text="Dieses Fahrzeug nutzt wieder die Werte für alle Fahrzeuge."/>
+        <text name="ps_confirmDefaults" text="Das löscht auch die eigenen Werte einzelner Fahrzeuge. Zum Bestätigen noch einmal klicken."/>
+        <text name="ps_noteVideo" text="Diese Werte gelten für alle Fahrzeuge."/>
+    </texts>
+</l10n>
