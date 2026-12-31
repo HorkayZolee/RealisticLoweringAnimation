@@ -198,9 +198,9 @@ Ezt a funkciót csak a megfelelő XML-konfigurációval rendelkező munkagépek 
     <iconFilename>icon_realisticLoweringAnimation.png</iconFilename>
     <multiplayer supported="true" />
 
-    <specializations>
+    <!--<specializations>
         <specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/realisticLoweringAnimation.lua" />
-    </specializations>
+    </specializations>-->
 
     <!--<extraSourceFiles>
         <sourceFile filename="scripts/addSpec.lua" />
