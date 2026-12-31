@@ -5,6 +5,8 @@
 
 RealisticLoweringAnimation = {}
 
+RLA.MOD_DIR = g_currentModDirectory or ""
+
 local RLA = RealisticLoweringAnimation
 
 local COLLISION_FILE = "i3d/supportCol.i3d"
@@ -119,7 +121,7 @@ function RLA:onLoad(savegame)
     -- Load collision I3D
     local filename = Utils.getFilename(
         COLLISION_FILE,
-        g_currentModDirectory
+        RLA.MOD_DIR
     )
 
     local rootNode, requestId =
