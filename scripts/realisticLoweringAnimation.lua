@@ -150,6 +150,9 @@ function RLA:onLoad(savegame)
 
     -- Attach collision directly to main component
     link(componentNode, collisionNode)
+    print("RLA parent:", getParent(collisionNode))
+    print("RLA component:", componentNode)
+    print("RLA compoundChild:", getIsCompoundChild(collisionNode))
 
     -- Set position relative to main component
     setTranslation(
