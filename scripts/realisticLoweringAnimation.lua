@@ -180,6 +180,11 @@ function RLA:onLoad(savegame)
     log("supportCol attached to main component")
     log("Collision node: " .. tostring(collisionNode))
 
+    addToPhysics(collisionNode)
+
+    log("[RLA TEST] Added after addToPhysics: " ..
+        tostring(getIsAddedToPhysics(collisionNode)))
+
     local physicsOk, isAdded = pcall(
         getIsAddedToPhysics,
         collisionNode
