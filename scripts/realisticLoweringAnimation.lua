@@ -1,4 +1,3 @@
-
 -- RealisticLoweringAnimation
 -- Dynamic support collision test
 -- Farming Simulator 25
@@ -29,9 +28,7 @@ function RLA.prerequisitesPresent(specializations)
     return true
 end
 
-
 function RLA.registerEventListeners(vehicleType)
-
     SpecializationUtil.registerEventListener(
         vehicleType,
         "onLoad",
@@ -51,17 +48,15 @@ function RLA.registerEventListeners(vehicleType)
     )
 end
 
-
 function RLA:onLoad(savegame)
-
     local configName = tostring(self.configFileName or "")
 
     if not string.find(
-        string.upper(configName),
-        TEST_VEHICLE,
-        1,
-        true
-    ) then
+            string.upper(configName),
+            TEST_VEHICLE,
+            1,
+            true
+        ) then
         return
     end
 
@@ -72,7 +67,6 @@ function RLA:onLoad(savegame)
     if self.components == nil
         or self.components[1] == nil
         or self.components[1].node == nil then
-
         log("ERROR: First component not available")
         return
     end
@@ -87,17 +81,15 @@ function RLA:onLoad(savegame)
     if groundSpec == nil
         or groundSpec.groundReferenceNodes == nil
         or groundSpec.groundReferenceNodes[1] == nil then
-
         log("ERROR: Ground reference not found")
         return
     end
 
     local groundReferenceNode =
-        groundSpec.groundReferenceNodes[1].node
+        groundSpec.groundReferenceNodes[1].depthNode
 
     if groundReferenceNode == nil
         or groundReferenceNode == 0 then
-
         log("ERROR: Invalid ground reference node")
         return
     end
@@ -151,7 +143,7 @@ function RLA:onLoad(savegame)
     if collisionNode == nil or collisionNode == 0 then
         log("ERROR: supportCol not found in I3D")
 
-        --delete(rootNode)
+        delete(rootNode)
         g_i3DManager:releaseSharedI3DFile(requestId)
         return
     end
@@ -195,7 +187,6 @@ function RLA:onLoad(savegame)
 end
 
 function RLA:onUpdate(dt)
-
     local spec = self.spec_realisticLoweringAnimation
 
     if spec == nil or spec.collisionNode == nil then
@@ -213,7 +204,6 @@ function RLA:onUpdate(dt)
 end
 
 function RLA:onDelete()
-
     local spec = self.spec_realisticLoweringAnimation
 
     if spec == nil then
@@ -224,7 +214,6 @@ function RLA:onDelete()
 
     if spec.collisionNode ~= nil
         and spec.collisionNode ~= 0 then
-
         delete(spec.collisionNode)
     end
 
