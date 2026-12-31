@@ -17,7 +17,7 @@ local TEST_VEHICLE = "AGD2_5"
 
 -- Collision height: 10 cm
 -- Move center 5 cm below ground reference
-local COLLISION_OFFSET_Y = -0.05
+local COLLISION_OFFSET_Y = 0
 
 
 local function log(message)
