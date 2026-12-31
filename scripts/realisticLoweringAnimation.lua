@@ -169,7 +169,13 @@ function RLA:onLoad(savegame)
     }
 
     -- The collision is now detached from the loaded I3D root
+    log("Added before root delete: " ..
+        tostring(getIsAddedToPhysics(collisionNode)))
+
     delete(rootNode)
+
+    log("Added after root delete: " ..
+        tostring(getIsAddedToPhysics(collisionNode)))
 
     log("supportCol attached to main component")
     log("Collision node: " .. tostring(collisionNode))
