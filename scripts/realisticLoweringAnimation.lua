@@ -126,7 +126,7 @@ function RLA:onLoad(savegame)
         g_i3DManager:loadSharedI3DFile(
             filename,
             false,
-            true
+            false
         )
 
     if rootNode == nil or rootNode == 0 then
