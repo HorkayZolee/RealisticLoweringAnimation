@@ -1,178 +1,215 @@
+
 -- RealisticLoweringAnimation
--- Component and Ground Reference Debug
+-- Dynamic support collision test
 -- Farming Simulator 25
 
 RealisticLoweringAnimation = {}
 
+local RLA = RealisticLoweringAnimation
+
+local COLLISION_FILE = "i3d/supportCol.i3d"
+local COLLISION_NAME = "supportCol"
+
+-- Test only on AGD 2.5
+local TEST_VEHICLE = "AGD2_5"
+
+-- Collision height: 10 cm
+-- Move center 5 cm below ground reference
+local COLLISION_OFFSET_Y = -0.05
+
+
 local function log(message)
-    print("[RLA DEBUG] " .. tostring(message))
+    print("[RLA TEST] " .. tostring(message))
 end
 
-local function safeCall(func, ...)
-    if func == nil then
-        return false, "Function unavailable"
-    end
 
-    return pcall(func, ...)
-end
-
-local function debugNode(label, node)
-    log("----------------------------------------")
-    log(label .. ": " .. tostring(node))
-
-    if node == nil or node == 0 then
-        log("Invalid node")
-        return
-    end
-
-    local ok, value = safeCall(getName, node)
-    log("Name: " .. tostring(ok and value or "ERROR"))
-
-    ok, value = safeCall(getParent, node)
-    log("Parent: " .. tostring(ok and value or "ERROR"))
-
-    if ok and value ~= nil and value ~= 0 then
-        local parentNameOk, parentName = safeCall(getName, value)
-        log("Parent name: " ..
-            tostring(parentNameOk and parentName or "ERROR"))
-    end
-
-    ok, value = safeCall(getNumOfChildren, node)
-    log("Children: " .. tostring(ok and value or "ERROR"))
-
-    ok, value = safeCall(getIsAddedToPhysics, node)
-    log("Added to physics: " .. tostring(ok and value or "ERROR"))
-
-    local x, y, z
-    ok, x, y, z = safeCall(getTranslation, node)
-
-    if ok then
-        log(string.format(
-            "Local position: %.4f, %.4f, %.4f", x, y, z
-        ))
-    else
-        log("Local position: ERROR")
-    end
-
-    ok, x, y, z = safeCall(getWorldTranslation, node)
-
-    if ok then
-        log(string.format(
-            "World position: %.4f, %.4f, %.4f", x, y, z
-        ))
-    else
-        log("World position: ERROR")
-    end
-
-    ok, x, y, z = safeCall(getRotation, node)
-
-    if ok then
-        log(string.format(
-            "Local rotation: %.4f, %.4f, %.4f", x, y, z
-        ))
-    else
-        log("Local rotation: ERROR")
-    end
-end
-
-local function debugChildren(node)
-    if node == nil or node == 0 then
-        return
-    end
-
-    local ok, count = safeCall(getNumOfChildren, node)
-
-    if not ok or count == nil then
-        return
-    end
-
-    log("Direct child count: " .. tostring(count))
-
-    for i = 0, count - 1 do
-        local childOk, child = safeCall(getChildAt, node, i)
-
-        if childOk and child ~= nil and child ~= 0 then
-            debugNode("Child " .. tostring(i), child)
-        end
-    end
-end
-
-local function searchGroundReference(data, path, visited, depth)
-    if type(data) ~= "table" or visited[data] or depth > 6 then
-        return
-    end
-
-    visited[data] = true
-
-    for key, value in pairs(data) do
-        local keyName = string.lower(tostring(key))
-        local currentPath = path .. "." .. tostring(key)
-
-        if string.find(keyName, "groundreferencenode", 1, true) then
-            log("Ground reference field found: " .. currentPath)
-            log("Value: " .. tostring(value))
-
-            if type(value) == "number" and value ~= 0 then
-                debugNode("Ground reference candidate", value)
-            end
-        end
-
-        if type(value) == "table" then
-            searchGroundReference(
-                value,
-                currentPath,
-                visited,
-                depth + 1
-            )
-        end
-    end
-end
-
-local function debugComponents(self)
-    log("========== VEHICLE DEBUG ==========")
-    log("Vehicle: " .. tostring(self.configFileName))
-    log("Type: " .. tostring(self.typeName))
-
-    debugNode("Vehicle rootNode", self.rootNode)
-
-    log("========== COMPONENTS ==========")
-
-    if self.components == nil then
-        log("self.components is NIL")
-    else
-        log("Component count: " .. tostring(#self.components))
-
-        for index, component in ipairs(self.components) do
-            log("========== COMPONENT " .. index .. " ==========")
-            log("Mass: " .. tostring(component.mass))
-            log("Center of mass: " .. tostring(component.centerOfMass))
-
-            debugNode("Component node", component.node)
-
-            if index == 1 then
-                log("========== FIRST COMPONENT CHILDREN ==========")
-                debugChildren(component.node)
-            end
-        end
-    end
-
-    log("========== GROUND REFERENCE SEARCH ==========")
-
-end
-
-function RealisticLoweringAnimation.prerequisitesPresent(specializations)
+function RLA.prerequisitesPresent(specializations)
     return true
 end
 
-function RealisticLoweringAnimation.registerEventListeners(vehicleType)
+
+function RLA.registerEventListeners(vehicleType)
+
     SpecializationUtil.registerEventListener(
         vehicleType,
         "onLoad",
-        RealisticLoweringAnimation
+        RLA
+    )
+
+    SpecializationUtil.registerEventListener(
+        vehicleType,
+        "onDelete",
+        RLA
     )
 end
 
-function RealisticLoweringAnimation:onLoad(savegame)
-    log("RealisticLoweringAnimation loaded")
-    debugComponents(self)
+
+function RLA:onLoad(savegame)
+
+    local configName = tostring(self.configFileName or "")
+
+    if not string.find(
+        string.upper(configName),
+        TEST_VEHICLE,
+        1,
+        true
+    ) then
+        return
+    end
+
+    log("----------------------------------------")
+    log("Vehicle: " .. configName)
+
+    -- Get first physical component (0>)
+    if self.components == nil
+        or self.components[1] == nil
+        or self.components[1].node == nil then
+
+        log("ERROR: First component not available")
+        return
+    end
+
+    local componentNode = self.components[1].node
+
+    log("Main component: " .. tostring(componentNode))
+
+    -- Get ground reference specialization data
+    local groundSpec = self.spec_groundReference
+
+    if groundSpec == nil
+        or groundSpec.groundReferenceNodes == nil
+        or groundSpec.groundReferenceNodes[1] == nil then
+
+        log("ERROR: Ground reference not found")
+        return
+    end
+
+    local groundReferenceNode =
+        groundSpec.groundReferenceNodes[1].node
+
+    if groundReferenceNode == nil
+        or groundReferenceNode == 0 then
+
+        log("ERROR: Invalid ground reference node")
+        return
+    end
+
+    log("Ground reference: " .. tostring(groundReferenceNode))
+
+    -- Convert ground reference position
+    -- into the first component's local coordinates
+    local x, y, z = localToLocal(
+        groundReferenceNode,
+        componentNode,
+        0, 0, 0
+    )
+
+    if x == nil or y == nil or z == nil then
+        log("ERROR: Coordinate conversion failed")
+        return
+    end
+
+    y = y + COLLISION_OFFSET_Y
+
+    log(string.format(
+        "Collision position: %.4f, %.4f, %.4f",
+        x, y, z
+    ))
+
+    -- Load collision I3D
+    local filename = Utils.getFilename(
+        COLLISION_FILE,
+        g_currentModDirectory
+    )
+
+    local rootNode, requestId =
+        g_i3DManager:loadSharedI3DFile(
+            filename,
+            false,
+            false
+        )
+
+    if rootNode == nil or rootNode == 0 then
+        log("ERROR: Collision I3D loading failed")
+        return
+    end
+
+    -- Find collision shape
+    local collisionNode = getChild(
+        rootNode,
+        COLLISION_NAME
+    )
+
+    if collisionNode == nil or collisionNode == 0 then
+        log("ERROR: supportCol not found in I3D")
+
+        delete(rootNode)
+        g_i3DManager:releaseSharedI3DFile(requestId)
+        return
+    end
+
+    -- Attach collision directly to main component
+    link(componentNode, collisionNode)
+
+    -- Set position relative to main component
+    setTranslation(
+        collisionNode,
+        x,
+        y,
+        z
+    )
+
+    -- Store references for cleanup
+    self.spec_realisticLoweringAnimation = {
+        collisionNode = collisionNode,
+        requestId = requestId
+    }
+
+    -- The collision is now detached from the loaded I3D root
+    delete(rootNode)
+
+    log("supportCol attached to main component")
+    log("Collision node: " .. tostring(collisionNode))
+
+    local physicsOk, isAdded = pcall(
+        getIsAddedToPhysics,
+        collisionNode
+    )
+
+    if physicsOk then
+        log("Added to physics: " .. tostring(isAdded))
+    else
+        log("Added to physics: CHECK FAILED")
+    end
+
+    log("Collision test setup finished")
+    log("----------------------------------------")
+end
+
+
+function RLA:onDelete()
+
+    local spec = self.spec_realisticLoweringAnimation
+
+    if spec == nil then
+        return
+    end
+
+    log("Removing supportCol")
+
+    if spec.collisionNode ~= nil
+        and spec.collisionNode ~= 0 then
+
+        delete(spec.collisionNode)
+    end
+
+    if spec.requestId ~= nil then
+        g_i3DManager:releaseSharedI3DFile(
+            spec.requestId
+        )
+    end
+
+    self.spec_realisticLoweringAnimation = nil
+
+    log("supportCol removed")
 end
