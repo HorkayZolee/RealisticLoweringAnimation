@@ -40,6 +40,12 @@ function RLA.registerEventListeners(vehicleType)
 
     SpecializationUtil.registerEventListener(
         vehicleType,
+        "onUpdate",
+        RLA
+    )
+
+    SpecializationUtil.registerEventListener(
+        vehicleType,
         "onDelete",
         RLA
     )
@@ -188,6 +194,23 @@ function RLA:onLoad(savegame)
     log("----------------------------------------")
 end
 
+function RLA:onUpdate(dt)
+
+    local spec = self.spec_realisticLoweringAnimation
+
+    if spec == nil or spec.collisionNode == nil then
+        return
+    end
+
+    if not spec.physicsChecked then
+        local isAdded = getIsAddedToPhysics(spec.collisionNode)
+
+        if isAdded then
+            log("Added to physics: true")
+            spec.physicsChecked = true
+        end
+    end
+end
 
 function RLA:onDelete()
 
