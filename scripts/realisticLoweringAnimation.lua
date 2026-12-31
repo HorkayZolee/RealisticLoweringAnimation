@@ -5,9 +5,9 @@
 
 RealisticLoweringAnimation = {}
 
-RLA.MOD_DIR = g_currentModDirectory or ""
-
 local RLA = RealisticLoweringAnimation
+
+RLA.MOD_DIR = g_currentModDirectory or ""
 
 local COLLISION_FILE = "i3d/supportCol.i3d"
 local COLLISION_NAME = "supportCol"
