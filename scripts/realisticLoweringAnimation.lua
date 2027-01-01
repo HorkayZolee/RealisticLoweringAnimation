@@ -1,49 +1,42 @@
--- RealisticLoweringAnimation
--- Dynamic support collision test
+-- Realistic Lowering Animation
 -- Farming Simulator 25
 
 RealisticLoweringAnimation = {}
-
 local RLA = RealisticLoweringAnimation
 
-RLA.MOD_DIR = g_currentModDirectory or ""
+local MOD_DIR = g_currentModDirectory or ""
 
 local COLLISION_FILE = "i3d/supportCol.i3d"
 local COLLISION_NAME = "supportCol"
-
--- Test only on AGD 2.5
-local TEST_VEHICLE = "AGD2_5"
-
--- Collision height: 10 cm
--- Move center 5 cm below ground reference
-local COLLISION_OFFSET_Y = 0
-
-
-local function log(message)
-    print("[RLA TEST] " .. tostring(message))
-end
-
 
 function RLA.prerequisitesPresent(specializations)
     return true
 end
 
+function RLA.initSpecialization()
+    local schema = Vehicle.xmlSchema
+
+    schema:setXMLSpecializationType("RealisticLoweringAnimation")
+
+    schema:register(
+        XMLValueType.NODE_INDEX,
+        "vehicle.gradualWorkingDepth#heightNode",
+        "Height node"
+    )
+
+    schema:register(
+        XMLValueType.FLOAT,
+        "vehicle.gradualWorkingDepth#duration",
+        "Lowering distance factor"
+    )
+
+    schema:setXMLSpecializationType()
+end
+
 function RLA.registerEventListeners(vehicleType)
     SpecializationUtil.registerEventListener(
         vehicleType,
-        "onLoad",
-        RLA
-    )
-
-    SpecializationUtil.registerEventListener(
-        vehicleType,
         "onLoadFinished",
-        RLA
-    )
-
-    SpecializationUtil.registerEventListener(
-        vehicleType,
-        "onUpdate",
         RLA
     )
 
@@ -55,55 +48,61 @@ function RLA.registerEventListeners(vehicleType)
 end
 
 function RLA:onLoadFinished(savegame)
-    local configName = tostring(self.configFileName or "")
-
-    if not string.find(
-            string.upper(configName),
-            TEST_VEHICLE,
-            1,
-            true
-        ) then
+    -- Physics setup is performed on the server
+    if not self.isServer then
         return
     end
 
-    log("----------------------------------------")
-    log("Vehicle: " .. configName)
+    -- Only configured implements use this feature
+    local heightNode = self.xmlFile:getValue(
+        "vehicle.gradualWorkingDepth#heightNode",
+        nil,
+        self.components,
+        self.i3dMappings
+    )
 
-    -- Get first physical component (0>)
+    if heightNode == nil or heightNode == 0 then
+        return
+    end
+
+    -- Get the main physical component
     if self.components == nil
         or self.components[1] == nil
         or self.components[1].node == nil then
-        log("ERROR: First component not available")
+        Logging.xmlWarning(
+            self.xmlFile,
+            "[RLA] Main component not found"
+        )
         return
     end
 
     local componentNode = self.components[1].node
 
-    log("Main component: " .. tostring(componentNode))
-
-    -- Get ground reference specialization data
+    -- Get the first ground reference node
     local groundSpec = self.spec_groundReference
 
     if groundSpec == nil
         or groundSpec.groundReferenceNodes == nil
         or groundSpec.groundReferenceNodes[1] == nil then
-        log("ERROR: Ground reference not found")
+        Logging.xmlWarning(
+            self.xmlFile,
+            "[RLA] Ground reference not found"
+        )
         return
     end
 
     local groundReferenceNode =
         groundSpec.groundReferenceNodes[1].depthNode
 
-    if groundReferenceNode == nil
-        or groundReferenceNode == 0 then
-        log("ERROR: Invalid ground reference node")
+    if groundReferenceNode == nil or groundReferenceNode == 0 then
+        Logging.xmlWarning(
+            self.xmlFile,
+            "[RLA] Invalid ground reference node"
+        )
         return
     end
 
-    log("Ground reference: " .. tostring(groundReferenceNode))
-
-    -- Convert ground reference position
-    -- into the first component's local coordinates
+    -- Convert ground reference position to component-local coordinates
     local x, y, z = localToLocal(
         groundReferenceNode,
         componentNode,
@@ -111,21 +110,17 @@ function RLA:onLoadFinished(savegame)
     )
 
     if x == nil or y == nil or z == nil then
-        log("ERROR: Coordinate conversion failed")
+        Logging.xmlWarning(
+            self.xmlFile,
+            "[RLA] Ground reference coordinate conversion failed"
+        )
         return
     end
 
-    y = y + COLLISION_OFFSET_Y
-
-    log(string.format(
-        "Collision position: %.4f, %.4f, %.4f",
-        x, y, z
-    ))
-
-    -- Load collision I3D
+    -- Load the collision I3D
     local filename = Utils.getFilename(
         COLLISION_FILE,
-        RLA.MOD_DIR
+        MOD_DIR
     )
 
     local rootNode, requestId =
@@ -136,31 +131,37 @@ function RLA:onLoadFinished(savegame)
         )
 
     if rootNode == nil or rootNode == 0 then
-        log("ERROR: Collision I3D loading failed")
+        Logging.xmlWarning(
+            self.xmlFile,
+            "[RLA] Collision I3D could not be loaded"
+        )
         return
     end
 
-    -- Find collision shape
+    -- Find the collision shape
     local collisionNode = getChild(
         rootNode,
         COLLISION_NAME
     )
 
     if collisionNode == nil or collisionNode == 0 then
-        log("ERROR: supportCol not found in I3D")
-
         delete(rootNode)
         g_i3DManager:releaseSharedI3DFile(requestId)
+
+        Logging.xmlWarning(
+            self.xmlFile,
+            "[RLA] Collision node '%s' not found",
+            COLLISION_NAME
+        )
         return
     end
 
-    -- Attach collision directly to main component
-    link(componentNode, collisionNode)
-    print("RLA parent:", getParent(collisionNode))
-    print("RLA component:", componentNode)
-    print("RLA compoundChild:", getIsCompoundChild(collisionNode))
+    -- Remove the component from physics before changing its compound structure
+    removeFromPhysics(componentNode)
 
-    -- Set position relative to main component
+    -- Attach and position the collision
+    link(componentNode, collisionNode)
+
     setTranslation(
         collisionNode,
         x,
@@ -168,105 +169,22 @@ function RLA:onLoadFinished(savegame)
         z
     )
 
-    -- Store references for cleanup
+    -- Configure the compound collision
+    setIsCompound(componentNode, true)
+    setIsCompoundChild(collisionNode, true)
+
+    -- The collision is now detached from the loaded I3D root
+    delete(rootNode)
+
+    -- Keep references for cleanup
     self.spec_realisticLoweringAnimation = {
         componentNode = componentNode,
         collisionNode = collisionNode,
         requestId = requestId
     }
 
-    -- The collision is now detached from the loaded I3D root
-    log("Added before root delete: " ..
-        tostring(getIsAddedToPhysics(collisionNode)))
-
-    delete(rootNode)
-
-    log("Added after root delete: " ..
-        tostring(getIsAddedToPhysics(collisionNode)))
-
-    log("supportCol attached to main component")
-    log("Collision node: " .. tostring(collisionNode))
-
-    removeFromPhysics(componentNode)
-
-    setIsCompound(componentNode, true)
-    setIsCompoundChild(collisionNode, true)
-
+    -- Add the modified component back to physics
     addToPhysics(componentNode)
-
-    log("Component isCompound: " ..
-        tostring(getIsCompound(componentNode)))
-
-    log("supportCol isCompoundChild: " ..
-        tostring(getIsCompoundChild(collisionNode)))
-
-    -- Main component collision state
-    log("Component hasCollision: " ..
-        tostring(getHasCollision(componentNode)))
-
-    -- Support collision state
-    log("supportCol hasCollision: " ..
-        tostring(getHasCollision(collisionNode)))
-
-    -- Collision filters
-    local componentGroup, componentMask = getCollisionFilter(componentNode)
-    local collisionGroup, collisionMask = getCollisionFilter(collisionNode)
-
-    log("Component filter: group=" ..
-        tostring(componentGroup) .. " mask=" .. tostring(componentMask))
-
-    log("supportCol filter: group=" ..
-        tostring(collisionGroup) .. " mask=" .. tostring(collisionMask))
-
-    log("supportCol filter: group=" ..
-        tostring(collisionGroup) .. " mask=" .. tostring(collisionMask))
-
-    log("[RLA TEST] Added after addToPhysics: " ..
-        tostring(getIsAddedToPhysics(collisionNode)))
-
-    local physicsOk, isAdded = pcall(
-        getIsAddedToPhysics,
-        collisionNode
-    )
-
-    if physicsOk then
-        log("Added to physics: " .. tostring(isAdded))
-    else
-        log("Added to physics: CHECK FAILED")
-    end
-
-    log("Collision test setup finished")
-    log("----------------------------------------")
-end
-
-function RLA:onUpdate(dt)
-    local spec = self.spec_realisticLoweringAnimation
-
-    if spec == nil
-        or spec.componentNode == nil
-        or spec.collisionNode == nil then
-        return
-    end
-
-    if not spec.physicsChecked then
-        local componentAdded =
-            getIsAddedToPhysics(spec.componentNode)
-
-        local collisionAdded =
-            getIsAddedToPhysics(spec.collisionNode)
-
-        if componentAdded and collisionAdded then
-            log("Component added to physics: true")
-            log("supportCol added to physics: true")
-            log("Component rigidBodyType: " ..
-                tostring(getRigidBodyType(spec.componentNode)))
-
-            log("supportCol rigidBodyType: " ..
-                tostring(getRigidBodyType(spec.collisionNode)))
-
-            spec.physicsChecked = true
-        end
-    end
 end
 
 function RLA:onDelete()
@@ -276,7 +194,12 @@ function RLA:onDelete()
         return
     end
 
-    log("Removing supportCol")
+    -- Remove the component from physics before deleting its child collision
+    if spec.componentNode ~= nil
+        and spec.componentNode ~= 0
+        and getIsAddedToPhysics(spec.componentNode) then
+        removeFromPhysics(spec.componentNode)
+    end
 
     if spec.collisionNode ~= nil
         and spec.collisionNode ~= 0 then
@@ -284,12 +207,8 @@ function RLA:onDelete()
     end
 
     if spec.requestId ~= nil then
-        g_i3DManager:releaseSharedI3DFile(
-            spec.requestId
-        )
+        g_i3DManager:releaseSharedI3DFile(spec.requestId)
     end
 
     self.spec_realisticLoweringAnimation = nil
-
-    log("supportCol removed")
 end

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="114">
+    <author>RMark</author>
+    <version>1.2.0.0</version>
+    <title>
+        <en>Realistic Physics</en>
+        <hu>Realistic Physics</hu>
+    </title>
+    <description>
+        <en>This mod brings the suspension, grip and weight distribution of vehicles closer to the real thing.
+
+What's new
+- The suspension of cars can be chosen in the shop: passenger car / sports car / off-road vehicle / light van.
+- When buying a vehicle in the shop you can choose whether the mod applies to that vehicle or not.
+- ABS for keyboard players, on by default; it brakes harder now (shorter stopping distance). It can be switched on or off in the game settings (Esc > Settings > General > Realistic Physics > ABS).
+- Grip mode in the game settings (Esc > Settings > General > Realistic Physics): Factory (the game's own grip), Realistic (the factory grip is scaled with fixed percentages per ground type: road 75, hard ground 75, field 80, snow 100, wet ground 80, the wet percentage grows with the rain) or Custom (the same, but you set the percentages yourself). In multiplayer the host or a logged-in admin can change it (also on a dedicated server); everyone sees the current setting.
+- Tyre pressure can be adjusted on all motorized vehicles with wheels (tractors, combines, loaders, forestry machines; not cars, trucks or motorbikes; left Alt + T): Low / Medium / High. It also changes the grip; smaller wheels flatten proportionally less. !!May conflict with other mods that adjust tyre pressure!!
+- The centre of gravity of tractors has been modified because of instability.
+
+If you have the old Realistic Physics mod, delete it. The two cannot be in the game at the same time.
+If you remove the mod, everything goes back to how it was.
+The mod is still in beta, so bugs may turn up.
+Multiplayer: experimental.
+
+Made by RMark.</en>
+        <hu>Ez a mod a járművek rugózását, tapadását és súlyeloszlását közelebb viszi a valósághoz.
+
+Újdonságok
+- Az autók felfüggesztése a boltban választható: személyautó / sport / terepjáró / kisteherautó.
+- Hozzáadva: a bolti vásárláskor választható, hogy a mod érvényes legyen-e a járműre vagy sem.
+- ABS billentyűzetes játékosoknak, alapból be van kapcsolva; élesebb lett (rövidebb fékút). A játék beállításaiban ki- és bekapcsolható (Esc > Beállítások > Általános > Realistic Physics > ABS).
+- Tapadás mód a játék beállításaiban (Esc > Beállítások > Általános > Realistic Physics): Gyári (a játék saját tapadása), Realisztikus (a gyári tapadás talajonként fix százalékokkal módosul: út 75, kemény talaj 75, szántó 80, hó 100, nedves talaj 80; a nedves érték az esővel arányosan hat) vagy Egyéni (ugyanez, de a százalékokat te állítod). Többjátékosban a host vagy a bejelentkezett admin állíthatja (dedikált szerveren is); mindenki a jelenlegi beállítást látja.
+- Minden motoros, kerekes járművön (traktor, kombájn, rakodó, favágó gépek; az autókon, kamionokon és motorokon nincs) a guminyomás állítható (bal Alt + T): alacsony / közepes / magas. A tapadást is állítja; a kisebb kerekek arányosan kevésbé lapulnak. !!Ütközhet a guminyomást állító modokkal!!
+- A traktorok súlypontja módosítva lett az instabilitás miatt.
+
+Ha van régi Realistic Physics mod, azt töröld, mert nem lehet egyszerre bent a kettő.
+Ha kiveszed a modot, minden úgy lesz, mint régen.
+A mod még béta, előfordulhatnak hibák.
+Multiplayer: kísérleti.
+
+Készítette: RMark.</hu>
+    </description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/RealisticPhysics.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsSound.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsHop.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsTrailer.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsCog.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsAxle.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsMachines.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsHydro.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsTruck.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsCar.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsShop.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsTrailerSusp.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsGrip.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsTyrePressure.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsAbs.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsStab.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsLive.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsSettings.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsGroundTest.lua"/>
+        <sourceFile filename="scripts/RealisticPhysicsMenu.lua"/>
+    </extraSourceFiles>
+    <actions>
+        <action name="RS_TYRE_PRESSURE" category="VEHICLE" axisType="HALF"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="RS_TYRE_PRESSURE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_t"/>
+        </actionBinding>
+    </inputBinding>
+    <l10n>
+        <text name="rs_phys_title">
+            <en>Realistic Physics</en>
+            <hu>Realisztikus fizika</hu>
+        </text>
+        <text name="rs_phys_on">
+            <en>On</en>
+            <hu>Be</hu>
+        </text>
+        <text name="rs_phys_off">
+            <en>Off (original physics)</en>
+            <hu>Ki (gyári fizika)</hu>
+        </text>
+        <text name="rs_susp_title">
+            <en>Suspension</en>
+            <hu>Futómű</hu>
+        </text>
+        <text name="rs_susp_rigid">
+            <en>Rigid axle</en>
+            <hu>Merev tengely</hu>
+        </text>
+        <text name="rs_susp_leaf">
+            <en>Leaf spring</en>
+            <hu>Laprugó</hu>
+        </text>
+        <text name="rs_susp_air">
+            <en>Air suspension</en>
+            <hu>Légrugó</hu>
+        </text>
+        <text name="rs_susp_hydro">
+            <en>Hydraulic suspension</en>
+            <hu>Hidraulikus futómű</hu>
+        </text>
+        <text name="rs_susp_car_street">
+            <en>Passenger car (street)</en>
+            <hu>Személyautó (utcai)</hu>
+        </text>
+        <text name="rs_susp_car_sport">
+            <en>Sports car</en>
+            <hu>Sportautó</hu>
+        </text>
+        <text name="rs_susp_car_offroad">
+            <en>Off-road vehicle</en>
+            <hu>Terepjáró</hu>
+        </text>
+        <text name="rs_susp_car_van">
+            <en>Light van</en>
+            <hu>Kisteherautó</hu>
+        </text>
+        <text name="rs_susp_truck_leaf">
+            <en>Leaf springs</en>
+            <hu>Laprugó</hu>
+        </text>
+        <text name="rs_susp_truck_airrear">
+            <en>Air suspension (rear)</en>
+            <hu>Légrugó hátul</hu>
+        </text>
+        <text name="rs_susp_truck_airboth">
+            <en>Air suspension (front and rear)</en>
+            <hu>Légrugó elöl és hátul</hu>
+        </text>
+        <text name="input_RS_TYRE_PRESSURE">
+            <en>Tyre pressure: low / medium / high</en>
+            <hu>Guminyomás: alacsony / közepes / magas</hu>
+        </text>
+        <text name="rs_tyre_title">
+            <en>Tyre pressure</en>
+            <hu>Guminyomás</hu>
+        </text>
+        <text name="rs_tyre_soft">
+            <en>Low</en>
+            <hu>Alacsony</hu>
+        </text>
+        <text name="rs_tyre_medium">
+            <en>Medium</en>
+            <hu>Közepes</hu>
+        </text>
+        <text name="rs_tyre_hard">
+            <en>High</en>
+            <hu>Magas</hu>
+        </text>
+        <text name="rs_menu_title">
+            <en>Realistic Physics</en>
+            <hu>Realistic Physics</hu>
+        </text>
+        <text name="rs_menu_mode">
+            <en>Grip mode</en>
+            <hu>Tapadás mód</hu>
+        </text>
+        <text name="rs_menu_mode_tip">
+            <en>Factory: the game's own grip, the mod does not change it. Realistic: the factory grip is scaled per ground type with fixed percentages (road 75, hard ground 75, field 80, snow 100, wet 80). Custom: the same, but you set the percentages below (100% = factory). Host only in multiplayer.</en>
+            <hu>Gyári: a játék saját tapadása, a mod nem nyúl hozzá. Realisztikus: a gyári tapadás talajonként fix százalékokkal módosul (út 75, kemény talaj 75, szántó 80, hó 100, nedves 80). Egyéni: ugyanez, de a lenti százalékokat te állítod (100% = gyári). Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_mode_factory">
+            <en>Factory</en>
+            <hu>Gyári</hu>
+        </text>
+        <text name="rs_menu_mode_real">
+            <en>Realistic</en>
+            <hu>Realisztikus</hu>
+        </text>
+        <text name="rs_menu_mode_custom">
+            <en>Custom</en>
+            <hu>Egyéni</hu>
+        </text>
+        <text name="rs_menu_pct_road">
+            <en>Grip: road (%)</en>
+            <hu>Tapadás: út (%)</hu>
+        </text>
+        <text name="rs_menu_pct_road_tip">
+            <en>Percentage of the factory grip on road. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka úton. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_pct_hard">
+            <en>Grip: hard ground (%)</en>
+            <hu>Tapadás: kemény talaj (%)</hu>
+        </text>
+        <text name="rs_menu_pct_hard_tip">
+            <en>Percentage of the factory grip on hard ground (as the game classifies it). Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka kemény talajon (a játék besorolása szerint). Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_pct_field">
+            <en>Grip: field (%)</en>
+            <hu>Tapadás: szántó (%)</hu>
+        </text>
+        <text name="rs_menu_pct_field_tip">
+            <en>Percentage of the factory grip on fields. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka szántón. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_pct_mud">
+            <en>Grip: mud (%)</en>
+            <hu>Tapadás: sár (%)</hu>
+        </text>
+        <text name="rs_menu_pct_mud_tip">
+            <en>Percentage of the factory grip on ground painted as mud. Replaces the hard-ground value there. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka sárnak festett talajon. Ott a kemény talaj értéke helyett hat. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_pct_sand">
+            <en>Grip: sand (%)</en>
+            <hu>Tapadás: homok (%)</hu>
+        </text>
+        <text name="rs_menu_pct_sand_tip">
+            <en>Percentage of the factory grip on ground painted as sand. Replaces the hard-ground value there. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka homoknak festett talajon. Ott a kemény talaj értéke helyett hat. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_pct_grass">
+            <en>Grip: grass (%)</en>
+            <hu>Tapadás: fű (%)</hu>
+        </text>
+        <text name="rs_menu_pct_grass_tip">
+            <en>Percentage of the factory grip on ground painted as grass. Replaces the field value there. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka fűnek festett talajon. Ott a szántó értéke helyett hat. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_pct_snow">
+            <en>Grip: snow (%)</en>
+            <hu>Tapadás: hó (%)</hu>
+        </text>
+        <text name="rs_menu_pct_wet">
+            <en>Grip: wet ground (%)</en>
+            <hu>Tapadás: nedves talaj (%)</hu>
+        </text>
+        <text name="rs_menu_pct_wet_tip">
+            <en>Extra grip change on wet ground (rain). Scales with the ground wetness: dry = no effect, fully wet = this percentage. Not applied on snow. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>Extra tapadásváltozás nedves talajon (eső). A talaj nedvességével arányosan hat: száraz = nincs hatás, teljesen nedves = ez a százalék. Havon nem hat. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+        <text name="rs_menu_abs">
+            <en>ABS</en>
+            <hu>ABS</hu>
+        </text>
+        <text name="rs_menu_abs_tip">
+            <en>Anti-lock braking for keyboard players: the wheels do not lock up when braking. Off: the game's own braking. Everyone sets this on their own machine.</en>
+            <hu>Blokkolásgátló billentyűzetes játékosoknak: fékezéskor a kerekek nem blokkolnak. Ki: a játék saját fékezése. Mindenki a saját gépén állítja.</hu>
+        </text>
+        <text name="rs_menu_on">
+            <en>On</en>
+            <hu>Be</hu>
+        </text>
+        <text name="rs_menu_off">
+            <en>Off</en>
+            <hu>Ki</hu>
+        </text>
+        <text name="rs_menu_pct_snow_tip">
+            <en>Percentage of the factory grip on snow. Editable in Custom mode only (otherwise it shows the fixed Realistic value). 100% = factory. Host only in multiplayer.</en>
+            <hu>A gyári tapadás százaléka havon. Csak az Egyéni módban állítható (máskor a Realisztikus fix értékét mutatja). 100% = gyári. Multiplayerben csak a host állíthatja.</hu>
+        </text>
+    </l10n>
+</modDesc>
