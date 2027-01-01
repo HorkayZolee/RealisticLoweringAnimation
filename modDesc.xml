@@ -199,7 +199,8 @@ Ezt a funkciót csak a megfelelő XML-konfigurációval rendelkező munkagépek 
     <multiplayer supported="true" />
 
     <specializations>
-        <specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/realisticLoweringAnimation.lua" />
+        <!--<specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/realisticLoweringAnimation.lua" />-->
+        <specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/rlaCompoundTest.lua" />
     </specializations>
 
     <extraSourceFiles>
