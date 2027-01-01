@@ -190,14 +190,18 @@ function RLA:onLoad(savegame)
     log("supportCol hasCollision: " ..
         tostring(getHasCollision(collisionNode)))
 
-    -- Collision filter
-    local group, mask = getCollisionFilter(
-        collisionNode,
-        collisionNode
-    )
+    -- Collision filters
+    local componentGroup, componentMask = getCollisionFilter(componentNode)
+    local collisionGroup, collisionMask = getCollisionFilter(collisionNode)
+
+    log("Component filter: group=" ..
+        tostring(componentGroup) .. " mask=" .. tostring(componentMask))
 
     log("supportCol filter: group=" ..
-        tostring(group) .. " mask=" .. tostring(mask))
+        tostring(collisionGroup) .. " mask=" .. tostring(collisionMask))
+
+    log("supportCol filter: group=" ..
+        tostring(collisionGroup) .. " mask=" .. tostring(collisionMask))
 
     log("[RLA TEST] Added after addToPhysics: " ..
         tostring(getIsAddedToPhysics(collisionNode)))
