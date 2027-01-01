@@ -37,6 +37,12 @@ function RLA.registerEventListeners(vehicleType)
 
     SpecializationUtil.registerEventListener(
         vehicleType,
+        "onLoadFinished",
+        RLA
+    )
+
+    SpecializationUtil.registerEventListener(
+        vehicleType,
         "onUpdate",
         RLA
     )
@@ -48,7 +54,7 @@ function RLA.registerEventListeners(vehicleType)
     )
 end
 
-function RLA:onLoad(savegame)
+function RLA:onLoadFinished(savegame)
     local configName = tostring(self.configFileName or "")
 
     if not string.find(
