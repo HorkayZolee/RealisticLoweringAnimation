@@ -164,6 +164,7 @@ function RLA:onLoad(savegame)
 
     -- Store references for cleanup
     self.spec_realisticLoweringAnimation = {
+        componentNode = componentNode,
         collisionNode = collisionNode,
         requestId = requestId
     }
@@ -235,15 +236,23 @@ end
 function RLA:onUpdate(dt)
     local spec = self.spec_realisticLoweringAnimation
 
-    if spec == nil or spec.collisionNode == nil then
+    if spec == nil
+        or spec.componentNode == nil
+        or spec.collisionNode == nil then
         return
     end
 
     if not spec.physicsChecked then
-        local isAdded = getIsAddedToPhysics(spec.collisionNode)
+        local componentAdded =
+            getIsAddedToPhysics(spec.componentNode)
 
-        if isAdded then
-            log("Added to physics: true")
+        local collisionAdded =
+            getIsAddedToPhysics(spec.collisionNode)
+
+        if componentAdded and collisionAdded then
+            log("Component added to physics: true")
+            log("supportCol added to physics: true")
+
             spec.physicsChecked = true
         end
     end
