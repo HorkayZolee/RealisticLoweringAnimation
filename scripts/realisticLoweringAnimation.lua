@@ -252,6 +252,11 @@ function RLA:onUpdate(dt)
         if componentAdded and collisionAdded then
             log("Component added to physics: true")
             log("supportCol added to physics: true")
+            log("Component rigidBodyType: " ..
+                tostring(getRigidBodyType(spec.componentNode)))
+
+            log("supportCol rigidBodyType: " ..
+                tostring(getRigidBodyType(spec.collisionNode)))
 
             spec.physicsChecked = true
         end
