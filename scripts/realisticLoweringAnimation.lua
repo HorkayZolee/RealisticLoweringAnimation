@@ -180,7 +180,12 @@ function RLA:onLoad(savegame)
     log("supportCol attached to main component")
     log("Collision node: " .. tostring(collisionNode))
 
-    addToPhysics(collisionNode)
+    removeFromPhysics(componentNode)
+
+    setIsCompound(componentNode, true)
+    setIsCompoundChild(collisionNode, true)
+
+    addToPhysics(componentNode)
 
     -- Main component collision state
     log("Component hasCollision: " ..
