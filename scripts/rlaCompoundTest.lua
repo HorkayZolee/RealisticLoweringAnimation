@@ -181,6 +181,7 @@ function RLA:onLoadFinished()
     -- Follow the GIANTS hard-attach ordering:
     -- compound parent, compound child, then link.
     setIsCompound(componentNode, true)
+    setRigidBodyType(collisionNode, RigidBodyType.NONE)
     setIsCompoundChild(collisionNode, true)
     link(componentNode, collisionNode)
 
