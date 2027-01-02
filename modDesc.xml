@@ -200,7 +200,8 @@ Ezt a funkciót csak a megfelelő XML-konfigurációval rendelkező munkagépek 
 
     <specializations>
         <!--<specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/realisticLoweringAnimation.lua" />-->
-        <specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/rlaCompoundTest.lua" />
+        <!--<specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/rlaCompoundTest.lua" />-->
+        <specialization name="RealisticLoweringAnimation" className="RealisticLoweringAnimation" filename="scripts/rlaStaticI3DTest.lua" />
     </specializations>
 
     <extraSourceFiles>
