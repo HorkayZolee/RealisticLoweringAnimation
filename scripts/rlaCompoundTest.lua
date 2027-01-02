@@ -42,23 +42,6 @@ function RLA.prerequisitesPresent(specializations)
     return true
 end
 
-function RLA.initSpecialization()
-    local schema = Vehicle.xmlSchema
-
-    schema:setXMLSpecializationType("RealisticLoweringAnimation")
-    schema:register(
-        XMLValueType.NODE_INDEX,
-        "vehicle.gradualWorkingDepth#heightNode",
-        "Height node"
-    )
-    schema:register(
-        XMLValueType.FLOAT,
-        "vehicle.gradualWorkingDepth#duration",
-        "Lowering distance factor"
-    )
-    schema:setXMLSpecializationType()
-end
-
 function RLA.registerEventListeners(vehicleType)
     SpecializationUtil.registerEventListener(vehicleType, "onLoadFinished", RLA)
     SpecializationUtil.registerEventListener(vehicleType, "onDelete", RLA)
@@ -74,19 +57,6 @@ function RLA:onLoadFinished()
     end
 
     log("onLoadFinished entered: " .. tostring(self.configFileName))
-
-    -- Keep the same XML opt-in as the current RLA.
-    local heightNode = self.xmlFile:getValue(
-        "vehicle.gradualWorkingDepth#heightNode",
-        nil,
-        self.components,
-        self.i3dMappings
-    )
-
-    if heightNode == nil or heightNode == 0 then
-        log("Skipped: gradualWorkingDepth#heightNode is not configured")
-        return
-    end
 
     if self.components == nil
         or self.components[1] == nil
