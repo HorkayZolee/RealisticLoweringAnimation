@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+  <texts>
+
+    <text name="mudsys_settings_nopermission" text="Лише сервер або керівник ферми може змінювати налаштування Mud System Physics." />
+    <!-- Common -->
+    <text name="mudsys_option_off" text="Вимк." />
+    <text name="mudsys_option_on" text="Увімк." />
+
+	<text name="setting_mp_freezeAllLayersInWinterEnable" text="Замерзання бруду взимку (вимкнути всі шари)" />
+	<text name="tooltip_mp_freezeAllLayersInWinterEnable" text="Якщо увімкнено і температура нижча за поріг — шари бруду/вологи/бризок не реагують на вологість (як лід/сніг)." />
+
+	<text name="setting_mp_freezeAllLayersTempC" text="Температура замерзання (°C)" />
+	<text name="tooltip_mp_freezeAllLayersTempC" text="Нижче цієї температури активується зимове замерзання (за замовчуванням -1°C)." />
+
+	<text name="setting_fg_freezeAllLayersInWinterEnable" text="Замерзання бруду взимку (поля)" />
+	<text name="tooltip_fg_freezeAllLayersInWinterEnable" text="Якщо увімкнено і температура нижча за поріг — польовий бруд і його частинки не реагують на вологість (як лід/сніг)." />
+
+	<text name="setting_fg_freezeAllLayersTempC" text="Поріг замерзання (°C) (поля)" />
+	<text name="tooltip_fg_freezeAllLayersTempC" text="Нижче цієї температури активується зимове замерзання (за замовчуванням -1°C)." />
+    <text name="menu_MudSystemPresets_TITLE" text="Пресети" />
+    
+    <text name="menu_MudSystemGeneral_TITLE" text="Загальне" />
+    <text name="setting_mudsys_difficultyPreset" text="Пресет складності багна" />
+    <text name="tooltip_mudsys_difficultyPreset" text="Змінює лише складність фізики бруду: занурення, опір, зчеплення та ризик застрягання. Візуальні налаштування й меню зберігаються." />
+    <text name="mudsys_preset_easy" text="Легкий" />
+    <text name="mudsys_preset_balanced" text="Збалансований" />
+    <text name="mudsys_preset_hard" text="Реалістичний" />
+    <!-- Section titles in Settings menu -->
+    <text name="menu_MudSystemPhysics_TITLE" text="Бруд пензля" />
+    <text name="menu_FieldGroundMudPhysics_TITLE" text="Польовий бруд" />
+
+    <!-- MudPhysics: switches -->
+    <text name="setting_mp_enabled" text="Бруд пензля місцевості: увімкнено" />
+    <text name="tooltip_mp_enabled" text="Повністю вмикає/вимикає бруд пензля місцевості" />
+    <text name="setting_mp_showAdvancedSettings" text="Показувати додаткові налаштування" />
+    <text name="tooltip_mp_showAdvancedSettings" text="Показує або приховує докладні параметри бруду на пензлях. Змінюється лише вигляд вашого меню налаштувань." />
+
+    <text name="setting_mp_freezeMudByTempEnable" text="Замерзання бруду за температурою" />
+    <text name="tooltip_mp_freezeMudByTempEnable" text="Якщо увімкнено, поведінка бруду змінюється при мінусовій температурі" />
+
+    <text name="setting_mp_extraWheelSinkEnable" text="Додаткове занурення коліс" />
+    <text name="tooltip_mp_extraWheelSinkEnable" text="Додаткове зменшення радіуса колеса в бруді" />
+
+    <text name="setting_mp_permaStuckEnable" text="Постійне застрягання" />
+    <text name="tooltip_mp_permaStuckEnable" text="Дозволяє режим повного застрягання в глибокому бруді" />
+
+    <text name="setting_mp_motorLoadEnable" text="Навантаження двигуна" />
+    <text name="tooltip_mp_motorLoadEnable" text="Додає втрату тяги/навантаження двигуна під час руху через бруд" />
+
+    <text name="setting_mp_particlesEnable" text="Частинки (базові)" />
+    <text name="tooltip_mp_particlesEnable" text="Увімкнути базові ефекти бруду/вологи на колесах" />
+
+    <text name="setting_mp_extraParticlesEnable" text="Частинки (додаткові)" />
+    <text name="setting_mp_wheelMudSheddingEnable" text="Розліт бруду з коліс" />
+    <text name="tooltip_mp_wheelMudSheddingEnable" text="Коли на колесі є забруднений mudMesh, під час обертання відлітають невеликі шматки бруду." />
+    <text name="tooltip_mp_extraParticlesEnable" text="Увімкнути додатковий шар частинок" />
+    <text name="setting_mp_extraParticlesPreset" text="Пресет додаткових частинок" />
+    <text name="tooltip_mp_extraParticlesPreset" text="Вибирає, який пресет додаткових частинок бруду використовується для бруду пензля місцевості." />
+
+    <text name="setting_mp_dirtEnable" text="Бруд на техніці" />
+    <text name="tooltip_mp_dirtEnable" text="Увімкнути накопичення бруду на техніці" />
+	
+	<text name="setting_mp_useDIRTBrushes" text="Використовувати DIRT шари місцевості" />
+	<text name="tooltip_mp_useDIRTBrushes" text="Якщо вимкнено, шари місцевості з назвою DIRT ігноруються системою MudPhysics (вони не вважатимуться брудом)." />
+
+    <text name="setting_mp_wheelBrakeEnable" text="В'язке гальмування коліс" />
+    <text name="tooltip_mp_wheelBrakeEnable" text="Додає опір/гальмування колесам у бруді" />
+
+    <!-- MudPhysics: sliders -->
+    <text name="setting_mp_winterSlipMul" text="Множник ковзання взимку" />
+    <text name="tooltip_mp_winterSlipMul" text="0..1: множник ковзання для мерзлого/зимового бруду" />
+
+    <text name="setting_mp_normalSlipMul" text="Множник звичайного ковзання" />
+    <text name="tooltip_mp_normalSlipMul" text="0..1: множник ковзання за звичайних умов" />
+
+    <text name="setting_mp_sinkInSpeed" text="Швидкість занурення" />
+    <text name="tooltip_mp_sinkInSpeed" text="0..10: наскільки швидко колеса занурюються в бруд" />
+
+    <text name="setting_mp_sinkOutSpeed" text="Швидкість відновлення" />
+    <text name="tooltip_mp_sinkOutSpeed" text="0..10: наскільки швидко колеса відновлюються після бруду" />
+    <text name="setting_mp_widthBonusEnable" text="Бонус ширини колеса" />
+    <text name="tooltip_mp_widthBonusEnable" text="Якщо увімкнено: ширші колеса менше грузнуть у MudPhysics." />
+    <text name="setting_mp_widthBonusRefWidth" text="Базова ширина колеса" />
+    <text name="tooltip_mp_widthBonusRefWidth" text="Ширина колеса в метрах, з якої починає діяти бонус ширини." />
+    <text name="setting_mp_widthBonusStrength" text="Сила бонусу ширини" />
+    <text name="tooltip_mp_widthBonusStrength" text="Наскільки сильно ширші колеса зменшують загрузання." />
+    <text name="setting_mp_widthBonusMax" text="Макс. бонус ширини" />
+    <text name="tooltip_mp_widthBonusMax" text="Верхня межа бонусу ширини колеса (0..1)." />
+
+    <text name="setting_mp_radiusMinFactor" text="Мінімальний радіус колеса" />
+    <text name="tooltip_mp_radiusMinFactor" text="0..1: мінімальний коефіцієнт радіуса колеса (глибина занурення)" />
+
+    <text name="setting_mp_emitMultWetMud" text="Частинки: емісія" />
+    <text name="tooltip_mp_emitMultWetMud" text="0..50: множник кількості частинок на мокрому бруді. (Стандартні частинки)" />
+
+    <text name="setting_mp_sizeMultWetMud" text="Частинки: розмір" />
+    <text name="tooltip_mp_sizeMultWetMud" text="0..50: множник розміру частинок на мокрому бруді. (Стандартні частинки)" />
+
+    <text name="setting_mp_speedMultWetMud" text="Частинки: швидкість" />
+    <text name="tooltip_mp_speedMultWetMud" text="0..50: множник швидкості частинок на мокрому бруді. (Стандартні частинки)" />
+
+    <text name="setting_mp_wheelBrakeBase" text="Гальмування: база" />
+    <text name="tooltip_mp_wheelBrakeBase" text="0..15: базовий опір (в'язкість)" />
+
+    <text name="setting_mp_wheelBrakeFromSink" text="Гальмування: від занурення" />
+    <text name="tooltip_mp_wheelBrakeFromSink" text="0..15: додатковий опір від глибини занурення" />
+
+    <text name="setting_mp_wheelBrakeFromSlip" text="Гальмування: від пробуксовки" />
+    <text name="tooltip_mp_wheelBrakeFromSlip" text="0..15: додатковий опір від пробуксовки колеса" />
+
+    <!-- FieldGroundMudPhysics: switches -->
+    <text name="setting_fg_enabled" text="Увімкнено" />
+    <text name="tooltip_fg_enabled" text="Повністю вмикає/вимикає фізику бруду на полях" />
+    <text name="setting_fg_showAdvancedSettings" text="Показувати додаткові налаштування" />
+    <text name="tooltip_fg_showAdvancedSettings" text="Показує або приховує докладні параметри бруду на полях. Налаштування профілів ґрунту вмикаються окремо." />
+
+    <text name="setting_fg_motorLoadEnable" text="Навантаження двигуна" />
+    <text name="tooltip_fg_motorLoadEnable" text="Втрата тяги/навантаження двигуна на типах ґрунту поля" />
+
+    <text name="setting_fg_wheelBrakeEnable" text="В'язке гальмування" />
+    <text name="tooltip_fg_wheelBrakeEnable" text="Опір коліс на полях" />
+
+    <text name="setting_fg_extraParticlesEnable" text="Додаткові частинки" />
+    <text name="tooltip_fg_extraParticlesEnable" text="Додаткові частинки бруду на полях" />
+    <text name="setting_fg_extraParticlesPreset" text="Пресет додаткових частинок для поля" />
+    <text name="tooltip_fg_extraParticlesPreset" text="Вибирає, який пресет додаткових частинок бруду використовується на полях." />
+
+    <text name="setting_fg_dirtEnable" text="Бруд на техніці" />
+    <text name="tooltip_fg_dirtEnable" text="Накопичення бруду на техніці під час роботи на полях" />
+
+    <!-- FieldGroundMudPhysics: sliders -->
+    <text name="setting_fg_radiusMinFactor" text="Мінімальний радіус колеса" />
+    <text name="tooltip_fg_radiusMinFactor" text="0..1: мінімальний коефіцієнт радіуса колеса на полях" />
+    <text name="setting_fg_widthBonusEnable" text="Бонус ширини колеса" />
+    <text name="tooltip_fg_widthBonusEnable" text="Якщо увімкнено: ширші колеса менше грузнуть на полях." />
+    <text name="setting_fg_widthBonusRefWidth" text="Базова ширина колеса" />
+    <text name="tooltip_fg_widthBonusRefWidth" text="Ширина колеса в метрах, з якої починає діяти бонус ширини на полях." />
+    <text name="setting_fg_widthBonusStrength" text="Сила бонусу ширини" />
+    <text name="tooltip_fg_widthBonusStrength" text="Наскільки сильно ширші колеса зменшують загрузання на полях." />
+    <text name="setting_fg_widthBonusMax" text="Макс. бонус ширини" />
+    <text name="tooltip_fg_widthBonusMax" text="Верхня межа бонусу ширини колеса на полях (0..1)." />
+
+    <text name="setting_fg_wheelBrakeBase" text="Гальмування: база" />
+    <text name="tooltip_fg_wheelBrakeBase" text="0..15: базовий опір на полях" />
+
+    <text name="setting_fg_wheelBrakeFromSink" text="Гальмування: від занурення" />
+    <text name="tooltip_fg_wheelBrakeFromSink" text="0..15: додатковий опір від глибини занурення на полях" />
+
+    <text name="setting_fg_wheelBrakeFromSlip" text="Гальмування: від пробуксовки" />
+    <text name="tooltip_fg_wheelBrakeFromSlip" text="0..15: додатковий опір від пробуксовки колеса на полях" />
+  
+    <!-- MudPhysics: slip modes -->
+    <text name="setting_mp_winterSlipEnable" text="Зимове ковзання (за температурою)" />
+    <text name="tooltip_mp_winterSlipEnable" text="Якщо увімкнено: коли температура нижча за поріг, застосовується зимовий множник тяги." />
+
+    <text name="setting_mp_winterSlipTempC" text="Поріг зимового ковзання (°C)" />
+    <text name="tooltip_mp_winterSlipTempC" text="Температура, нижче якої вмикається зимове ковзання." />
+
+    <text name="setting_mp_normalSlipEnable" text="Звичайне ковзання" />
+    <text name="tooltip_mp_normalSlipEnable" text="Якщо увімкнено: множник тяги застосовується за звичайних умов (коли не зима/не йде дощ)." />
+
+    <text name="setting_mp_rainSlipEnable" text="Ковзання під дощем" />
+    <text name="tooltip_mp_rainSlipEnable" text="Якщо увімкнено: при достатній вологості/дощі застосовується множник тяги." />
+
+    <text name="setting_mp_rainSlipWetnessMin" text="Ковзання під дощем: мін. вологість" />
+    <text name="tooltip_mp_rainSlipWetnessMin" text="При якій вологості починається ефект ковзання під дощем." />
+
+    <text name="setting_mp_rainSlipMul" text="Ковзання під дощем: множник" />
+    <text name="tooltip_mp_rainSlipMul" text="Множник тяги під час помірного дощу/вологості. Нижче = слизькіше." />
+
+    <text name="setting_mp_rainSlipMaxMul" text="Ковзання під дощем: макс. множник" />
+    <text name="tooltip_mp_rainSlipMaxMul" text="Мінімальний множник тяги під час сильного дощу (максимальний ефект)." />
+
+    <!-- MudPhysics: perma stuck -->
+    <text name="setting_mp_permaStuckChanceOnStruggle" text="Шанс постійного застрягання при спробі вибратися (%)" />
+    <text name="tooltip_mp_permaStuckChanceOnStruggle" text="Шанс за секунду застрягти назавжди, коли колеса буксують і гравець намагається вибратися. (краще не чіпати, інакше може бути занадто складно)" />
+
+    <!-- MudPhysics: mud variation -->
+    <text name="setting_mp_mudVarStrength" text="Варіативність бруду: сила" />
+    <text name="tooltip_mp_mudVarStrength" text="0 = однаковий бруд всюди, 1 = дуже різні ділянки." />
+
+    <text name="setting_mp_mudVarCell" text="Варіативність бруду: розмір ділянки (м)" />
+    <text name="tooltip_mp_mudVarCell" text="Розмір ділянки в метрах. Більше = більші ділянки." />
+
+    <text name="setting_mp_mudBobAmp" text="Коливання глибини: амплітуда" />
+    <text name="tooltip_mp_mudBobAmp" text="Наскільки сильно бруд просідає та відпускає." />
+
+    <!-- MudPhysics: extra particles -->
+    <text name="setting_mp_extraParticleOnlyWetMud" text="Додаткові частинки: лише в мокрому бруді" />
+    <text name="tooltip_mp_extraParticleOnlyWetMud" text="Якщо увімкнено: другий шар частинок активний лише тоді, коли бруд вважається мокрим." />
+
+    <text name="setting_mp_extraParticleOffsetY" text="Додаткові частинки: зсув Y" />
+    <text name="tooltip_mp_extraParticleOffsetY" text="Вертикальний зсув додаткового шару частинок (метри)." />
+
+    <!-- MudPhysics: dirt -->
+    <text name="setting_mp_dirtMinEffMud" text="Накопичення бруду: мін. ефективність бруду" />
+    <text name="tooltip_mp_dirtMinEffMud" text="Нижче цього значення бруд майже не прилипає." />
+
+    <text name="setting_mp_dirtWetnessMin" text="Накопичення бруду: мін. вологість" />
+    <text name="tooltip_mp_dirtWetnessMin" text="Мінімальна вологість, щоб бруд прилипав." />
+
+    <text name="setting_mp_dirtBodyPerSec" text="Бруд на кузові за секунду" />
+    <text name="tooltip_mp_dirtBodyPerSec" text="Швидкість накопичення бруду на кузові за секунду при максимальному бруді." />
+
+    <!-- FieldGroundMudPhysics: radius sink -->
+    <text name="setting_fg_radiusSinkEnable" text="Поля: зменшення радіуса колеса" />
+    <text name="tooltip_fg_radiusSinkEnable" text="Якщо увімкнено: колесо візуально/фізично занурюється в бруд (радіус зменшується)." />
+
+    <text name="setting_fg_radiusSinkInSpeed" text="Поля: швидкість занурення" />
+    <text name="tooltip_fg_radiusSinkInSpeed" text="Наскільки швидко колесо зменшує радіус (занурюється)." />
+
+    <text name="setting_fg_radiusSinkOutSpeed" text="Поля: швидкість відновлення" />
+    <text name="tooltip_fg_radiusSinkOutSpeed" text="Наскільки швидко колесо відновлює радіус (вибирається)." />
+	
+	<text name="setting_fg_eraseFoliageOnlyFields" text="Пошкодження культур: лише на полях" />
+	<text name="tooltip_fg_eraseFoliageOnlyFields" text="Якщо увімкнено — культури пошкоджуються лише на ділянках, які гра визначає як поле." />
+	
+    <!-- FieldGroundMudPhysics: slip -->
+    <text name="setting_fg_slipMinMul" text="Поля: мін. множник тяги" />
+    <text name="tooltip_fg_slipMinMul" text="Нижня межа множника тяги. Нижче = більше ковзання." />
+
+    <text name="setting_fg_slipMaxMul" text="Поля: макс. множник тяги" />
+    <text name="tooltip_fg_slipMaxMul" text="Верхня межа множника тяги." />
+
+    <!-- FieldGroundMudPhysics: dirt -->
+    <text name="setting_fg_dirtMinEffMud" text="Поля: накопичення бруду — мін. бруд" />
+    <text name="tooltip_fg_dirtMinEffMud" text="Нижче цього значення накопичення бруду майже не відбувається." />
+
+    <text name="setting_fg_dirtWetnessMin" text="Поля: накопичення бруду — мін. вологість" />
+    <text name="tooltip_fg_dirtWetnessMin" text="Мінімальна вологість, щоб бруд прилипав на полях." />
+
+    <text name="setting_fg_dirtBodyPerSec" text="Поля: бруд на кузові за секунду" />
+    <text name="tooltip_fg_dirtBodyPerSec" text="Швидкість накопичення бруду на кузові за секунду." />
+
+	<text name="setting_fg_eraseFruitEnable" text="Пошкодження культур під колесами" />
+	<text name="tooltip_fg_eraseFruitEnable" text="Пошкоджує культури під колесами в бруді через стандартну систему пошкодження культур, як у тварин-шкідників." />
+
+    <!-- Reset -->
+    <text name="setting_mudsys_resetAll" text="Скинути налаштування Mud System Physics" />
+    <text name="tooltip_mudsys_resetAll" text="Скидає всі параметри до значень за замовчуванням зі скриптів (MudPhysics і FieldGroundMudPhysics)." />
+	
+	<text name="mudsys_ui_resetAll" text="Скинути налаштування MudSystem" />
+	<text name="buttonText_mudsys_resetAll" text="Скинути" />
+	<text name="mudsys_ui_resetTitle" text="Скинути налаштування" />
+	<text name="mudsys_ui_resetConfirm" text="Скинути налаштування MudSystem до значень за замовчуванням?" />
+	
+	<!-- ===== FieldGround Profiles ===== -->
+	<text name="menu_FieldGroundProfiles_TITLE" text="Налаштування профілів ґрунту" />
+
+	<text name="menu_fgprof_01_TITLE" text="Профіль 01: Стерня після обробітку" />
+	<text name="menu_fgprof_02_TITLE" text="Профіль 02: Культивоване" />
+	<text name="menu_fgprof_03_TITLE" text="Профіль 03: Посівне ложе" />
+	<text name="menu_fgprof_04_TITLE" text="Профіль 04: Зоране" />
+	<text name="menu_fgprof_05_TITLE" text="Профіль 05: Ущільнене посівне ложе" />
+	<text name="menu_fgprof_06_TITLE" text="Профіль 06: Гребені" />
+	<text name="menu_fgprof_07_TITLE" text="Профіль 07: Засіяне" />
+	<text name="menu_fgprof_08_TITLE" text="Профіль 08: Прямий посів" />
+	<text name="menu_fgprof_09_TITLE" text="Профіль 09: Посаджене" />
+	<text name="menu_fgprof_10_TITLE" text="Профіль 10: Посів на гребенях" />
+	<text name="menu_fgprof_11_TITLE" text="Профіль 11: Сліди котка" />
+	<text name="menu_fgprof_12_TITLE" text="Профіль 12: Готове до збирання" />
+	<text name="menu_fgprof_13_TITLE" text="Профіль 13: Готове до збирання O" />
+	<text name="menu_fgprof_14_TITLE" text="Профіль 14: Трава" />
+	<text name="menu_fgprof_15_TITLE" text="Профіль 15: Скошена трава" />
+
+	<text name="setting_fgp_mud" text="бруд" />
+	<text name="tooltip_fgp_mud" text="Базовий рівень бруду/в'язкості профілю (0..1)." />
+
+	<text name="setting_fgp_wetMul" text="коеф. вологості" />
+	<text name="tooltip_fgp_wetMul" text="Множник впливу вологості." />
+
+	<text name="setting_fgp_sinkMul" text="коеф. занурення" />
+	<text name="tooltip_fgp_sinkMul" text="Множник занурення/просідання колеса." />
+
+	<text name="setting_fgp_brakeMul" text="коеф. гальмування" />
+	<text name="tooltip_fgp_brakeMul" text="Множник ефективності гальмування." />
+
+	<text name="setting_fgp_motorMul" text="коеф. двигуна" />
+	<text name="tooltip_fgp_motorMul" text="Множник тяги/потужності двигуна." />
+
+	<text name="setting_fgp_radiusMinFactor" text="мін. коеф. радіуса" />
+	<text name="tooltip_fgp_radiusMinFactor" text="Мінімальний радіус колеса як частка від базового радіуса (0..1)." />
+
+	<text name="setting_fgp_dirtMul" text="коеф. бруду" />
+	<text name="tooltip_fgp_dirtMul" text="Множник накопичення бруду/грязі." />
+
+	<text name="setting_fgp_slip" text="ковзання" />
+	<text name="tooltip_fgp_slip" text="Коефіцієнт ковзання (нижче = менше зчеплення)." />
+
+	<text name="setting_fgp_fxExtra" text="дод. ефекти" />
+	<text name="tooltip_fgp_fxExtra" text="Увімкнути додаткові ефекти (частинки/візуальні FX)." />
+
+	<text name="setting_fgp_permaStuck" text="пост. застрягання" />
+	<text name="tooltip_fgp_permaStuck" text="Дозволити постійне застрягання для цього профілю." />
+
+	    <!-- HUD: icon preset -->
+    <text name="menu_MudHUD_TITLE" text="HUD: іконки вологості" />
+
+    <text name="setting_hud_iconPreset" text="Пресет іконок HUD" />
+    <text name="tooltip_hud_iconPreset" text="Виберіть набір іконок (волога/дощ) для міні-HUD вологості/дощу" />
+
+    <text name="mudsys_iconPreset_standard" text="Стандарт" />
+    <text name="mudsys_iconPreset_rmg" text="Іконки RMG" />
+    <text name="mudsys_iconPreset_custom" text="Власні іконки" />
+    <text name="mudsys_extraParticlePreset_standard" text="Стандарт" />
+    <text name="mudsys_extraParticlePreset_dark" text="Темний стандарт" />
+    <text name="mudsys_extraParticlePreset_small" text="Малі частинки" />
+    <text name="mudsys_extraParticlePreset_medium" text="Середні частинки" />
+    <text name="mudsys_extraParticlePreset_mediumHeavy" text="Середньо-важкі частинки" />
+
+    <!-- HUD position -->
+    <text name="setting_hud_offsetXPx" text="Зсув HUD по X (px)" />
+    <text name="tooltip_hud_offsetXPx" text="+ ліворуч, - праворуч (у пікселях)" />
+
+    <text name="setting_hud_offsetYPx" text="Зсув HUD по Y (px)" />
+    <text name="tooltip_hud_offsetYPx" text="+ вгору, - вниз (у пікселях)" />
+
+    <text name="setting_hud_moveStep" text="Крок переміщення HUD" />
+    <text name="tooltip_hud_moveStep" text="Розмір кроку для налаштування зсуву X/Y (у пікселях)" />
+
+    <text name="setting_hud_resetPos" text="Скинути позицію HUD" />
+    <text name="tooltip_hud_resetPos" text="Скинути зсув HUD до значень за замовчуванням" />
+
+    <!-- HUD position preset -->
+    <text name="setting_hud_posPreset" text="Пресет позиції HUD" />
+    <text name="tooltip_hud_posPreset" text="Застосувати попередньо визначені координати позиції HUD" />
+
+    <text name="mudsys_hudPosPreset_standard" text="Стандарт" />
+    <text name="mudsys_hudPosPreset_bottomLeft" text="Лівий нижній кут" />
+    <text name="mudsys_hudPosPreset_topLeft" text="Лівий верхній кут" />
+    <text name="mudsys_hudPosPreset_bottomRight" text="Правий нижній кут" />
+
+	<!-- HUD: precipitation timer -->
+	<text name="setting_hud_showNextPrecipTimer" text="Показувати час до опадів" />
+	<text name="tooltip_hud_showNextPrecipTimer" text="Якщо увімкнено: показує час до наступного дощу/снігу поруч з опадами." />
+	<text name="setting_hud_showCurrentPrecipRemainingTimer" text="Показувати залишок часу опадів" />
+	<text name="tooltip_hud_showCurrentPrecipRemainingTimer" text="Якщо увімкнено: поки опади активні, показує, скільки вони триватимуть до зміни погоди." />
+
+	<!-- HUD: time units -->
+
+	<text name="mudhud_unit_h" text="г" />
+	<text name="mudhud_unit_m" text="хв" />
+
+	<!-- HUD: precipitation names -->
+	<text name="mudhud_precip_rain" text="Дощ" />
+	<text name="mudhud_precip_snow" text="Сніг" />
+	<text name="mudhud_precip_hail" text="Град" />
+	<text name="mudhud_precip_thunder" text="Гроза" />
+	
+	<text name="setting_fg_showFieldGroundProfiles" text="Показувати додаткові налаштування профілів ґрунту" />
+	<text name="tooltip_fg_showFieldGroundProfiles" text="Увімкнути або приховати додаткові налаштування профілів ґрунту. Зміни набудуть чинності після наступного перезапуску гри." />
+	
+	<text name="setting_fg_permaStuckEnable" text="Поля: перманентне застрягання" />
+	<text name="tooltip_fg_permaStuckEnable" text="Якщо ввімкнено: техніка може намертво застрягати в багнюці на полях." />
+
+    <text name="setting_fg_dirtColorUseSprayLayers" text="Адаптивний колір бруду за шарами внесення" />
+    <text name="tooltip_fg_dirtColorUseSprayLayers" text="Якщо ввімкнено, колір польового бруду підлаштовується під вапно, добриво, гній і рідкий гній. Якщо вимкнено, бруд завжди лишається звичайного брудного кольору." />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE" text="Перемкнути режим миші для інтерфейсу" />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE_OFF" text="Сховати курсор інтерфейсу" />
+    <!-- Added Mud System Physics keys -->
+    <text name="settingspage_title" text="Mud System Physics" />
+    <text name="menu_FieldLocalWetness_TITLE" text="Локальна вологість полів" />
+    <text name="setting_flw_enabled" text="Локальна вологість у низинах" />
+    <text name="tooltip_flw_enabled" text="Якщо ввімкнено, бруд на полі використовує сітку вологості на основі рельєфу. У низинах техніка глибше занурюється й частіше застрягає." />
+    <text name="setting_flw_effectStrength" text="Вплив локальної вологості" />
+    <text name="tooltip_flw_effectStrength" text="Визначає, наскільки локальна вологість замінює звичайну вологість ґрунту в розрахунку польового бруду." />
+    <text name="setting_flw_cellSize" text="Розмір комірки вологості" />
+    <text name="tooltip_flw_cellSize" text="Розмір комірки поля в метрах. Менші комірки дають більше деталей, більші згладжують результат і потребують менше обчислень." />
+    <text name="setting_flw_lowlandStrength" text="Затримання води в низинах" />
+    <text name="tooltip_flw_lowlandStrength" text="Визначає, скільки води затримується в низинах після опадів." />
+    <text name="setting_flw_permaChanceMinWetness" text="Поріг застрягання в низинах" />
+    <text name="tooltip_flw_permaChanceMinWetness" text="Мінімальна вологість комірки, від якої зростає ризик остаточно застрягти." />
+    <text name="setting_flw_permaChanceStrength" text="Ризик застрягання в низинах" />
+    <text name="tooltip_flw_permaChanceStrength" text="Додатковий множник ризику остаточно застрягти в мокрих низинах." />
+    <text name="setting_fieldHud_enabled" text="HUD ризику на полі" />
+    <text name="tooltip_fieldHud_enabled" text="Показує окремий рухомий блок із вологістю поля, впливом низини та ризиком застрягання." />
+    <text name="setting_fieldHud_offsetXPx" text="HUD поля: зміщення X (px)" />
+    <text name="tooltip_fieldHud_offsetXPx" text="+ ліворуч, − праворуч. Блок також можна перетягнути, коли активовано курсор інтерфейсу." />
+    <text name="setting_fieldHud_offsetYPx" text="HUD поля: зміщення Y (px)" />
+    <text name="tooltip_fieldHud_offsetYPx" text="+ вгору, − вниз. Блок також можна перетягнути, коли активовано курсор інтерфейсу." />
+    <text name="setting_fieldHud_resetPos" text="Скинути позицію HUD поля" />
+    <text name="tooltip_fieldHud_resetPos" text="Повертає індикатор ризику застрягання в початкове положення." />
+    <text name="setting_hud_dragMode" text="Перетягування інтерфейсу мишею" />
+    <text name="tooltip_hud_dragMode" text="Вмикає одноразове перетягування. Закрийте меню та перетягніть блок мишею." />
+<text name="menu_SoilDryingTuner_TITLE" text="Вологість і висихання ґрунту" />
+    <text name="setting_sdt_enabled" text="Використовувати налаштування вологості та висихання" />
+    <text name="tooltip_sdt_enabled" text="Якщо вимкнено, гра використовує стандартне намокання та висихання ґрунту без налаштувань мода." />
+    <text name="setting_sdt_showAdvancedSettings" text="Показувати додаткові налаштування" />
+    <text name="tooltip_sdt_showAdvancedSettings" text="Показує або приховує докладні параметри вологості ґрунту та висихання. Змінюється лише вигляд вашого меню налаштувань." />
+    <text name="setting_sdt_dryDurationMul" text="Тривалість висихання після дощу" />
+    <text name="tooltip_sdt_dryDurationMul" text="Базовий множник тривалості висихання. Вище значення довше зберігає вологу після дощу." />
+    <text name="setting_sdt_wetDurationMul" text="Тривалість зволоження під час дощу" />
+    <text name="tooltip_sdt_wetDurationMul" text="Множник часу, за який ґрунт намокає. Вище значення сповільнює зволоження." />
+    <text name="setting_sdt_enableDynamic" text="Динамічне висихання" />
+    <text name="tooltip_sdt_enableDynamic" text="Якщо ввімкнено, температура та хмарність додатково впливають на висихання." />
+    <text name="setting_sdt_coldTemp" text="Поріг холоду (°C)" />
+    <text name="tooltip_sdt_coldTemp" text="Нижче цієї температури висихання помітно сповільнюється." />
+    <text name="setting_sdt_warmTemp" text="Поріг тепла (°C)" />
+    <text name="tooltip_sdt_warmTemp" text="Вище цієї температури додаткове сповільнення майже зникає." />
+    <text name="setting_sdt_coldDryExtraMul" text="Сповільнення висихання на холоді" />
+    <text name="tooltip_sdt_coldDryExtraMul" text="Визначає, наскільки довше ґрунт висихає в холодну погоду." />
+    <text name="setting_sdt_cloudyFrom" text="Хмарність для початку впливу" />
+    <text name="tooltip_sdt_cloudyFrom" text="Рівень хмарності, від якого починається додаткове сповільнення висихання." />
+    <text name="setting_sdt_cloudyTo" text="Хмарність для максимального впливу" />
+    <text name="tooltip_sdt_cloudyTo" text="Рівень хмарності, за якого висихання сповільнюється найбільше." />
+    <text name="setting_sdt_cloudDryExtraMul" text="Сповільнення висихання через хмарність" />
+    <text name="tooltip_sdt_cloudDryExtraMul" text="Визначає, наскільки хмарність додатково сповільнює висихання." />
+    <text name="setting_sdt_maxTotalExtraMul" text="Максимальне сумарне сповільнення" />
+    <text name="tooltip_sdt_maxTotalExtraMul" text="Верхня межа сповільнення висихання від усіх динамічних чинників." />
+    <text name="setting_sdt_dynamicWetnessThreshold" text="Поріг вологості для динамічного висихання" />
+    <text name="tooltip_sdt_dynamicWetnessThreshold" text="Мінімальна вологість, від якої активується розрахунок динамічного висихання." />
+
+    <text name="mudsys_mapOverviewWetness" text="ВОЛОГІСТЬ ҐРУНТУ" />
+    <text name="mudsys_mapWetnessDry" text="Сухо (0–20%)" />
+    <text name="mudsys_mapWetnessSlight" text="Слабка вологість (20–40%)" />
+    <text name="mudsys_mapWetnessMedium" text="Волого (40–60%)" />
+    <text name="mudsys_mapWetnessWet" text="Мокро (60–80%)" />
+    <text name="mudsys_mapWetnessSaturated" text="Перезволоження (80–100%)" />
+    <text name="mudsys_vmt_conflict_text" text="Виявлено FS25_VisualMudTracks. Обидва моди керують тими самими параметрами фізики гри: тиском у шинах, зчепленням, зануренням коліс і застряганням. Спільна робота не підтримується та може призвести до подвійної фізики, нестабільної поведінки техніки й інших проблем. Вимкніть один із модів, щоб уникнути проблем." />
+    <text name="mudsys_vmt_conflict_ok" text="Зрозуміло" />
+    
+    
+    <text name="setting_turf_enabled" text="Пошкодження дернини" />
+    <text name="tooltip_turf_enabled" text="Тривале буксування або різкий поворот зривають траву поза полями та оголюють культивований ґрунт. Сліди зберігаються; вимкнення запобігає новим пошкодженням." />
+    <text name="setting_flw_waterFreezingEnabled" text="Замерзання води" />
+    <text name="tooltip_flw_waterFreezingEnabled" text="На морозі калюжі й водойми вкриваються льодом, а вода в коліях зникає. Вимкніть, щоб прибрати лід і залишити воду рідкою навіть на морозі." />
+    <text name="setting_flw_puddlesEnabled" text="Утворювати калюжі в низинах" />
+    <text name="tooltip_flw_puddlesEnabled" text="Калюжі в замкнутих западинах. З локальною вологістю — повний стік і вбирання; без неї — до 25% запасу та висихання втричі швидше. Вимкнення приховує калюжі й призупиняє розрахунок." />
+    <text name="setting_flw_rutPuddlesEnabled" text="Вода в коліях на намальованому бруді" />
+    <text name="setting_flw_fieldRutPuddlesEnabled" text="Вода в коліях на полях" />
+    <text name="setting_flw_fieldRutMode" text="Режим води в польових коліях" />
+    <text name="setting_flw_fieldRutRadius" text="Радіус біля калюж (м)" />
+    <text name="mudsys_rutMode_near" text="Біля калюж" />
+    <text name="mudsys_rutMode_field" text="По всьому полю" />
+    <text name="tooltip_flw_rutPuddlesEnabled" text="Колії на намальованому бруді працюють незалежно від калюж у низинах." />
+    <text name="tooltip_flw_fieldRutPuddlesEnabled" text="Вмикає воду в польових коліях." />
+    <text name="tooltip_flw_fieldRutMode" text="Вода біля калюж або по всьому полю." />
+    <text name="tooltip_flw_fieldRutRadius" text="Радіус за сухої погоди. За дощу зона ширша." />
+    <text name="setting_flw_wheelSprayEnabled" text="Бризки з-під коліс" />
+    <text name="tooltip_flw_wheelSprayEnabled" text="Показувати бризки під час руху калюжами й коліями з водою. Хвилі та намокання шин зберігаються. Особисте налаштування." />
+    <text name="setting_flw_puddleDrawDistance" text="Дальність відображення калюж (м)" />
+    <text name="tooltip_flw_puddleDrawDistance" text="Дальність води та льоду: 80–400 м. Типово 160 м. Ділянки завантажуються заздалегідь; збільшення дальності підвищує навантаження на відеокарту та пам’ять. Особисте налаштування гравця." />
+      <!-- Loaded water mod compatibility warnings -->
+    <text name="mudsys_water_conflict_text" text="Виявлено %s (назва у збереженні: %s). Цей мод несумісний із Mud System Physics, спільне використання не рекомендується. Щоб уникнути конфліктів води, вологості та поведінки техніки, вимкніть виявлений мод у списку модів цього збереження та завантажте його знову. Якщо натиснути «Зрозуміло», попередження з’явиться знову через 4 хвилини." />
+    <text name="mudsys_water_conflict_reminder" text="Повторне попередження: виявлений мод досі ввімкнено." />
+      <text name="mudsys_rtw_conflict_text" text="Виявлено %s (назва у збереженні: %s). Спільне використання з Mud System Physics не підтримується й не рекомендується. Радимо вимкнути та видалити RealTireWear, а для зносу шин використовувати Reifenverschleiss (Real Physics - Tire Wear) від duestereLegende. Після зміни списку модів завантажте збереження знову. Якщо натиснути «Зрозуміло», попередження з’явиться знову через 4 хвилини." />
+    <text name="menu_MudSystemGrip_TITLE" text="Зчеплення і ковзання" />
+    <text name="setting_mp_warmRainGripLossScale" text="Дощ у теплий сезон (%)" />
+    <text name="setting_mp_winterRainGripLossScale" text="Дощ узимку (%)" />
+    <text name="setting_mp_snowGripLossScale" text="Сніговий покрив (%)" />
+    <text name="setting_mp_fallingSnowContactScale" text="Падіння снігу (%)" />
+    <text name="setting_fg_crawlerMudGripMul" text="Зчеплення гусениць у багнюці" />
+    
+    <text name="tooltip_mp_warmRainGripLossScale" text="Частка втрати зчеплення. 0% повертає сухе зчеплення, 100% застосовує повну втрату." />
+    <text name="tooltip_mp_winterRainGripLossScale" text="Частка втрати зчеплення. 0% повертає сухе зчеплення, 100% застосовує повну втрату." />
+    <text name="tooltip_mp_snowGripLossScale" text="Частка втрати зчеплення. 0% повертає сухе зчеплення, 100% застосовує повну втрату." />
+    <text name="tooltip_mp_fallingSnowContactScale" text="Частка ефекту снігового покриву під час снігопаду на відкритому ґрунті." />
+    <text name="tooltip_fg_crawlerMudGripMul" text="Множник зчеплення гусениць у польовій багнюці." />
+    
+    <text name="setting_mp_drySlipPercent" text="Без опадів" />
+    <text name="tooltip_mp_drySlipPercent" text="0% — мінімальне ковзання, 50% — стандарт, 100% — максимум." />
+    <text name="setting_mp_rainSlipPercent" text="Дощ" />
+    <text name="tooltip_mp_rainSlipPercent" text="0% — мінімальне ковзання, 50% — стандарт, 100% — максимум." />
+    <text name="setting_mp_snowSlipPercent" text="Сніг" />
+    <text name="tooltip_mp_snowSlipPercent" text="0% — мінімальне ковзання, 50% — стандарт, 100% — максимум." />
+    <!-- English fallback for entries awaiting translation. -->
+    <text name="setting_flw_radiusEffectStrength" text="Локальний вплив на радіус колеса" />
+    <text name="tooltip_flw_radiusEffectStrength" text="Додаткове занурення через локальну вологість. Більше значення сильніше зменшує радіус колеса в мокрих низинах." />
+
+    <text name="bmp_ttd_conflict_single" text="Мод Tractor Terrain Dynamics несумісний із Mud System Physics. Обидва моди змінюють занурення коліс і зчеплення. Вимкніть один із модів і перезавантажте збереження." />
+    <text name="bmp_ttd_conflict_both" text="Мод Tractor Terrain Dynamics несумісний із Mud System Physics і Wheel Replacement. Моди змінюють радіус коліс і зчеплення. Вимкніть Tractor Terrain Dynamics або обидва інші моди й перезавантажте збереження." />
+    <text name="bmp_realmud_conflict_single" text="Мод Real Mud несумісний із Mud System Physics. Моди змінюють радіус коліс і зчеплення. Вимкніть один із модів і перезавантажте збереження." />
+    <text name="bmp_realmud_conflict_both" text="Мод Real Mud несумісний із Mud System Physics і Wheel Replacement. Моди змінюють радіус коліс і зчеплення. Вимкніть Real Mud або обидва інші моди й перезавантажте збереження." />
+    <text name="mudsys_dialog_hide" text="Більше не показувати" />
+    <text name="bmp_alive_terrain_bridge" text="Міст сумісності з Alive Terrain активний. Mud System Physics керує зануренням коліс і зчепленням. Alive Terrain відповідає за деформацію ґрунту, буксирування й евакуацію техніки." />
+    <text name="bmp_alive_terrain_conflict_single" text="Alive Terrain (Realistic Mud Deformation) конфліктує з Mud System Physics. Обидва моди змінюють занурення коліс і зчеплення з ґрунтом. Вимкніть один із модів і знову завантажте збереження." />
+    <text name="bmp_alive_terrain_conflict_both" text="Alive Terrain (Realistic Mud Deformation) конфліктує з Mud System Physics і може заважати регулюванню тиску в шинах у Wheel Replacement. Вимкніть Alive Terrain і знову завантажте збереження." />
+    <text name="bmp_deep_mud_ruts_conflict_single" text="Мод Deep Mud Ruts несумісний із Mud System Physics. Deep Mud Ruts змінює деформацію ґрунту, яку враховує симуляція бруду та колій із водою. Вимкніть один із модів і перезавантажте збереження." />
+    <text name="bmp_deep_mud_ruts_conflict_both" text="Мод Deep Mud Ruts несумісний із Mud System Physics і Wheel Replacement. Моди можуть впливати на глибину колій і на їх заповнення водою. Вимкніть Deep Mud Ruts або обидва інші моди й перезавантажте збереження." />
+  </texts>
+    
+</l10n>
+

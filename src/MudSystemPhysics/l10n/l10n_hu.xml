@@ -1,0 +1,419 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+  <texts>
+    <text name="menu_MudSystemPresets_TITLE" text="Előbeállítások" />
+    <text name="setting_mudsys_difficultyPreset" text="Sár nehézségi előbeállítás" />
+    <text name="tooltip_mudsys_difficultyPreset" text="Csak a sárfizika nehézségét módosítja: süllyedés, ellenállás, tapadás és elakadás kockázata. A vizuális és menübeállítások megmaradnak." />
+    <text name="mudsys_preset_easy" text="Könnyű" />
+    <text name="mudsys_preset_balanced" text="Kiegyensúlyozott" />
+    <text name="mudsys_preset_hard" text="Nehéz" />
+    <text name="mudsys_settings_nopermission" text="Csak a szerver, vagy a gazdasági vezető kezelheti a beállításokat!" />
+    <text name="mudsys_option_off" text="KI" />
+    <text name="mudsys_option_on" text="BE" />
+
+<text name="setting_mp_freezeAllLayersInWinterEnable" text="Téli fagyás (összes réteg)" />
+    <text name="tooltip_mp_freezeAllLayersInWinterEnable" text="Ha be van kapcsolva és a hőmérséklet a küszöbérték alatt van — a sár, a nedves rétegek és a felcsapódások nem reagálnak a nedvességre." />
+
+    <text name="setting_mp_freezeAllLayersTempC" text="Fagypont hőmérséklet (°C)" />
+    <text name="tooltip_mp_freezeAllLayersTempC" text="Ezen hőmérséklet alatt aktiválódik a téli fagyás funkció (alapértelmezett: -1°C)." />
+
+    <text name="setting_fg_freezeAllLayersInWinterEnable" text="Téli talajfagyás (szántóföldeken)" />
+    <text name="tooltip_fg_freezeAllLayersInWinterEnable" text="Ha be van kapcsolva és a hőmérséklet a küszöbérték alatt van — a szántóföldi sár és részecskéi nem reagálnak a nedvességre." />
+
+    <text name="setting_fg_freezeAllLayersTempC" text="Fagyási küszöb (szántóföldek) (°C)" />
+    <text name="tooltip_fg_freezeAllLayersTempC" text="Ezen hőmérséklet alatt aktiválódik a szántóföldi fagyás." />
+
+    <text name="menu_MudSystemPhysics_TITLE" text="SÁR (TEREP)" />
+    <text name="menu_FieldGroundMudPhysics_TITLE" text="SÁR (SZÁNTÓFÖLD)" />
+
+    <text name="setting_mp_enabled" text="Sár fizika engedélyezése" />
+    <text name="tooltip_mp_enabled" text="Teljesen be- vagy kikapcsolja a sárfizikát a térképen (utakon és terepen)." />
+    <text name="setting_mp_showAdvancedSettings" text="Speciális sárbeállítások megjelenítése" />
+    <text name="tooltip_mp_showAdvancedSettings" text="Megjeleníti vagy elrejti a terepi sár részletes paramétereit. Ez csak a saját beállítási menü elrendezését módosítja." />
+    
+    <text name="setting_mp_freezeMudByTempEnable" text="Fagyás hőmérséklet alapján" />
+    <text name="tooltip_mp_freezeMudByTempEnable" text="Bekapcsolja a sár megkeményedését és fagyását a külső hőmérséklet függvényében." />
+    
+    <text name="setting_mp_extraWheelSinkEnable" text="Extra keréksüllyedés" />
+    <text name="tooltip_mp_extraWheelSinkEnable" text="Engedélyezi a kerekek mélyebbre süllyedését a sárban a realisztikusabb hatás érdekében." />
+    
+    <text name="setting_mp_permaStuckEnable" text="Teljes elakadás" />
+    <text name="tooltip_mp_permaStuckEnable" text="Lehetővé teszi, hogy a jármű teljesen elakadjon a mély sárban, amiből csak vontatással lehet kijutni." />
+    
+    <text name="setting_mp_motorLoadEnable" text="Motor terhelés" />
+    <text name="tooltip_mp_motorLoadEnable" text="A sár ellenállása plusz terhelést ró a motorra, növelve a fogyasztást és csökkentve a sebességet." />
+    
+    <text name="setting_mp_particlesEnable" text="Részecskék (alap)" />
+    <text name="tooltip_mp_particlesEnable" text="Sár- és vízfelcsapódások megjelenítése a kerekeknél sárban való haladáskor." />
+    
+    <text name="setting_mp_extraParticlesEnable" text="Extra effektek" />
+    <text name="setting_mp_wheelMudSheddingEnable" text="Sárdarabok a kerekekről" />
+    <text name="tooltip_mp_wheelMudSheddingEnable" text="A forgó kerekek apró sárdarabokat szórnak le, amíg a mosható sárréteg szennyezett." />
+    <text name="tooltip_mp_extraParticlesEnable" text="További, intenzívebb sár- és vízpermet effektek engedélyezése." />
+    
+    <text name="setting_mp_dirtEnable" text="Koszolódás" />
+    <text name="tooltip_mp_dirtEnable" text="A járművek koszolódási sebességének növelése sárban való közlekedés közben." />
+    
+    <text name="setting_mp_useDIRTBrushes" text="DIRT rétegek használata" />
+    <text name="tooltip_mp_useDIRTBrushes" text="Figyelembe veszi a térkép készítője által egyedileg felfestett sár-rétegeket is." />
+    
+    <text name="setting_mp_wheelBrakeEnable" text="Kerékellenállás" />
+    <text name="tooltip_mp_wheelBrakeEnable" text="Fizikai fékezőerőt fejt ki a kerekekre a sár viszkozitása alapján." />
+
+    <text name="setting_mp_winterSlipMul" text="Téli csúszás szorzó" />
+    <text name="tooltip_mp_winterSlipMul" text="Beállítja a tapadás mértékét fagyott, téli sár esetén." />
+    
+    <text name="setting_mp_normalSlipMul" text="Normál csúszás szorzó" />
+    <text name="tooltip_mp_normalSlipMul" text="A tapadás mértéke normál sár esetén (nem esőben vagy télen)." />
+    
+    <text name="setting_mp_sinkInSpeed" text="Süllyedési sebesség" />
+    <text name="tooltip_mp_sinkInSpeed" text="Meghatározza, milyen gyorsan süllyedjen a kerék a sárba." />
+    
+    <text name="setting_mp_sinkOutSpeed" text="Kiemelkedési sebesség" />
+    <text name="tooltip_mp_sinkOutSpeed" text="Meghatározza, milyen gyorsan emelkedjen ki a kerék a süllyedésből a sár elhagyásakor." />
+    
+    <text name="setting_mp_widthBonusEnable" text="Széles kerék bónusz" />
+    <text name="tooltip_mp_widthBonusEnable" text="Engedélyezi, hogy a szélesebb gumiabroncsok kevésbé süllyedjenek el a sárban." />
+    
+    <text name="setting_mp_widthBonusRefWidth" text="Referencia kerékszélesség" />
+    <text name="tooltip_mp_widthBonusRefWidth" text="A bónusz számításához használt alap kerékszélesség (méterben)." />
+    
+    <text name="setting_mp_widthBonusStrength" text="Szélességi bónusz ereje" />
+    <text name="tooltip_mp_widthBonusStrength" text="Meghatározza, mennyit számítson a plusz szélesség a süllyedés megakadályozásában." />
+    
+    <text name="setting_mp_widthBonusMax" text="Maximum szélességi bónusz" />
+    <text name="tooltip_mp_widthBonusMax" text="A széles kerék által elérhető maximális süllyedés-csökkentés korlátja." />
+    
+    <text name="setting_mp_radiusMinFactor" text="Minimális keréksugár tényező" />
+    <text name="tooltip_mp_radiusMinFactor" text="Meghatározza a maximális süllyedési mélységet (a keréksugár arányában)." />
+    
+    <text name="setting_mp_emitMultWetMud" text="Részecske mennyiség (nedves sár)" />
+    <text name="tooltip_mp_emitMultWetMud" text="A felcsapódó részecskék mennyiségének szorzója nedves sárban." />
+    
+    <text name="setting_mp_sizeMultWetMud" text="Részecske méret (nedves sár)" />
+    <text name="tooltip_mp_sizeMultWetMud" text="A felcsapódó sár-részecskék méretének szorzója." />
+    
+    <text name="setting_mp_speedMultWetMud" text="Részecske sebesség (nedves sár)" />
+    <text name="tooltip_mp_speedMultWetMud" text="A felcsapódó részecskék kirepülési sebességének szorzója." />
+    
+    <text name="setting_mp_wheelBrakeBase" text="Alap kerékellenállás" />
+    <text name="tooltip_mp_wheelBrakeBase" text="A sár által kifejtett alapvető fékezőerő." />
+    
+    <text name="setting_mp_wheelBrakeFromSink" text="Süllyedésből adódó ellenállás" />
+    <text name="tooltip_mp_wheelBrakeFromSink" text="Extra ellenállás, ami a kerék süllyedési mélységétől függ." />
+    
+    <text name="setting_mp_wheelBrakeFromSlip" text="Csúszásból adódó ellenállás" />
+    <text name="tooltip_mp_wheelBrakeFromSlip" text="Extra ellenállás, ami a kerék kipörgésének mértékétől függ." />
+
+    <text name="setting_fg_enabled" text="Engedélyezve" />
+    <text name="tooltip_fg_enabled" text="Sárfizika engedélyezése kifejezetten a szántóföldeken." />
+    <text name="setting_fg_showAdvancedSettings" text="Speciális szántóföldi sárbeállítások megjelenítése" />
+    <text name="tooltip_fg_showAdvancedSettings" text="Megjeleníti vagy elrejti a szántóföldi sár részletes paramétereit. A talajprofilok külön kapcsolhatók." />
+    
+    <text name="setting_fg_motorLoadEnable" text="Motor terhelés" />
+    <text name="tooltip_fg_motorLoadEnable" text="Motor terhelésének növelése szántóföldi talajon való haladáskor." />
+    
+    <text name="setting_fg_wheelBrakeEnable" text="Kerékellenállás" />
+    <text name="tooltip_fg_wheelBrakeEnable" text="Ellenállás és fékezőerő engedélyezése a szántóföldeken." />
+    
+    <text name="setting_fg_extraParticlesEnable" text="Extra részecskék" />
+    <text name="tooltip_fg_extraParticlesEnable" text="Extra sár-effektek megjelenítése szántóföldi munka közben." />
+    
+    <text name="setting_fg_dirtEnable" text="Koszolódás" />
+    <text name="tooltip_fg_dirtEnable" text="A szántóföldi munka miatti fokozott koszolódás engedélyezése." />
+    
+    <text name="setting_fg_radiusSinkEnable" text="Vizuális süllyedés engedélyezése" />
+    <text name="tooltip_fg_radiusSinkEnable" text="Engedélyezi a kerekek vizuális besüllyedését a szántóföld talajába." />
+    
+    <text name="setting_fg_radiusMinFactor" text="Minimális keréksugár (szántóföld)" />
+    <text name="tooltip_fg_radiusMinFactor" text="Maximális süllyedési mélység a szántóföldeken." />
+    
+    <text name="setting_fg_radiusSinkInSpeed" text="Süllyedési sebesség (szántóföld)" />
+    <text name="tooltip_fg_radiusSinkInSpeed" text="Milyen gyorsan süllyedjen el a gép a laza szántóföldi talajon." />
+    
+    <text name="setting_fg_radiusSinkOutSpeed" text="Kiemelkedési sebesség (szántóföld)" />
+    <text name="tooltip_fg_radiusSinkOutSpeed" text="Milyen gyorsan emelkedjen ki a kerék a süllyedésből a szántóföld elhagyásakor." />
+    
+    <text name="setting_fg_slipMinMul" text="Minimum tapadási szorzó" />
+    <text name="tooltip_fg_slipMinMul" text="A legalacsonyabb tapadási szint szántóföldön." />
+    
+    <text name="setting_fg_slipMaxMul" text="Maximum tapadási szorzó" />
+    <text name="tooltip_fg_slipMaxMul" text="A legmagasabb elérhető tapadás szántóföldön." />
+    
+    <text name="setting_fg_wheelBrakeBase" text="Alap ellenállás (szántóföld)" />
+    <text name="tooltip_fg_wheelBrakeBase" text="A talaj által kifejtett alapvető fékezőerő szántóföldön." />
+    
+    <text name="setting_fg_wheelBrakeFromSink" text="Süllyedési ellenállás (szántóföld)" />
+    <text name="tooltip_fg_wheelBrakeFromSink" text="Süllyedési mélységtől függő extra ellenállás szántóföldön." />
+    
+    <text name="setting_fg_wheelBrakeFromSlip" text="Csúszási ellenállás (szántóföld)" />
+    <text name="tooltip_fg_wheelBrakeFromSlip" text="Kerékpörgéstől függő extra ellenállás szántóföldön." />
+    
+    <text name="setting_fg_widthBonusEnable" text="Széles kerék bónusz (szántóföld)" />
+    <text name="tooltip_fg_widthBonusEnable" text="Szélesebb kerekek süllyedés-csökkentő hatása szántóföldön." />
+    
+    <text name="setting_fg_widthBonusRefWidth" text="Referencia szélesség (szántóföld)" />
+    <text name="tooltip_fg_widthBonusRefWidth" text="Alap kerékszélesség a szántóföldi bónusz számításához." />
+    
+    <text name="setting_fg_widthBonusStrength" text="Széles kerekek tapadási bónusza(szántóföld)" />
+    <text name="tooltip_fg_widthBonusStrength" text="A széles kerék bónuszának hatékonysága szántóföldön." />
+    
+    <text name="setting_fg_widthBonusMax" text="Maximum bónusz (szántóföld)" />
+    <text name="tooltip_fg_widthBonusMax" text="A szántóföldi széles kerék bónusz felső korlátja." />
+  
+    <text name="setting_mp_winterSlipEnable" text="Téli csúszás" />
+    <text name="tooltip_mp_winterSlipEnable" text="Engedélyezi a tapadás módosulását fagypont alatti sárban." />
+    
+    <text name="setting_mp_winterSlipTempC" text="Téli csúszás hőmérséklete" />
+    <text name="tooltip_mp_winterSlipTempC" text="A hőmérséklet, ami alatt a téli csúszási szorzó érvénybe lép." />
+    
+    <text name="setting_mp_normalSlipEnable" text="Normál csúszás engedélyezése" />
+    <text name="tooltip_mp_normalSlipEnable" text="Engedélyezi a tapadáskezelést normál időjárási körülmények között." />
+    
+    <text name="setting_mp_rainSlipEnable" text="Eső miatti csúszás" />
+    <text name="tooltip_mp_rainSlipEnable" text="Engedélyezi a tapadás csökkenését eső és nedvesség hatására." />
+    
+    <text name="setting_mp_rainSlipWetnessMin" text="Minimum nedvesség a csúszáshoz" />
+    <text name="tooltip_mp_rainSlipWetnessMin" text="A nedvesség szintje, ami felett az eső miatti csúszás aktiválódik." />
+    
+    <text name="setting_mp_rainSlipMul" text="Eső csúszás szorzó" />
+    <text name="tooltip_mp_rainSlipMul" text="Csúszási szorzó esős időben." />
+    
+    <text name="setting_mp_rainSlipMaxMul" text="Maximum eső csúszás szorzó" />
+    <text name="tooltip_mp_rainSlipMaxMul" text="Legkisebb tapadási szint heves esőzéskor." />
+    
+    <text name="setting_mp_permaStuckChanceOnStruggle" text="Elakadási esély pörgő kerekeknél" />
+    <text name="tooltip_mp_permaStuckChanceOnStruggle" text="Mekkora eséllyel ragad be végleg a gép, ha a kerekek egy helyben pörögnek." />
+    
+    <text name="setting_mp_mudVarStrength" text="Sár variáció erőssége" />
+    <text name="tooltip_mp_mudVarStrength" text="Milyen mértékben változzon a sár állaga és mélysége a foltokon belül." />
+    
+    <text name="setting_mp_mudVarCell" text="Sárfoltok mérete" />
+    <text name="tooltip_mp_mudVarCell" text="A sárfoltok kiterjedésének mérete méterben." />
+    
+    <text name="setting_mp_mudBobAmp" text="Jármű billegés mértéke" />
+    <text name="tooltip_mp_mudBobAmp" text="Mennyire rázkódjon vagy billegjen a jármű a sárban való haladáskor." />
+    
+    <text name="setting_mp_extraParticleOnlyWetMud" text="Extra effektek csak nedves sárnál" />
+    <text name="tooltip_mp_extraParticleOnlyWetMud" text="Csak akkor jelennek meg a plusz részecskék, ha a talaj nedves." />
+    
+    <text name="setting_mp_extraParticleOffsetY" text="Extra részecskék függőleges eltolása" />
+    <text name="tooltip_mp_extraParticleOffsetY" text="A felcsapódó sár megjelenési magasságának módosítása." />
+    
+    <text name="setting_mp_dirtMinEffMud" text="Minimum sár a koszolódáshoz" />
+    <text name="tooltip_mp_dirtMinEffMud" text="A sár szintje, ami felett a jármű elkezd látványosan koszolódni." />
+    
+    <text name="setting_mp_dirtWetnessMin" text="Minimum nedvesség a koszolódáshoz" />
+    <text name="tooltip_mp_dirtWetnessMin" text="Szükséges nedvességtartalom a sár tapadásához." />
+    
+    <text name="setting_mp_dirtBodyPerSec" text="Karosszéria koszolódási sebessége" />
+    <text name="tooltip_mp_dirtBodyPerSec" text="Milyen gyorsan koszolódjon a váz sárban." />
+
+    <text name="setting_fg_eraseFoliageOnlyFields" text="Növényzet kitaposása csak szántóföldön" />
+    <text name="tooltip_fg_eraseFoliageOnlyFields" text="Csak a szántóföldi területeken tapossák ki a növényzetetet a kerekek ." />
+    
+    <text name="setting_fg_eraseFruitEnable" text="Növényzet eltávolítása kerekek alatt" />
+    <text name="tooltip_fg_eraseFruitEnable" text="Tönkreteszi a terményt ott, ahol a kerekek a sárba süllyednek." />
+
+    <text name="menu_FieldGroundProfiles_TITLE" text="TALAJPROFILOK FINOMHANGOLÁSA" />
+    
+    <text name="setting_fgp_mud" text="Sár intenzitás" />
+    <text name="tooltip_fgp_mud" text="A sár mennyisége az adott talajtípuson." />
+    
+    <text name="setting_fgp_wetMul" text="Nedvesség szorzó" />
+    <text name="tooltip_fgp_wetMul" text="A nedvesség hatása az adott talajprofilra." />
+    
+    <text name="setting_fgp_sinkMul" text="Süllyedés szorzó" />
+    <text name="tooltip_fgp_sinkMul" text="A süllyedés mértékének szorzója ebben a profilban." />
+    
+    <text name="setting_fgp_brakeMul" text="Fékerő szorzó" />
+    <text name="tooltip_fgp_brakeMul" text="A fékezési ellenállás mértéke ebben a profilban." />
+    
+    <text name="setting_fgp_motorMul" text="Motor terhelés szorzó" />
+    <text name="tooltip_fgp_motorMul" text="A motorra nehezedő terhelés mértéke." />
+    
+    <text name="setting_fgp_radiusMinFactor" text="Minimum keréksugár tényező" />
+    <text name="tooltip_fgp_radiusMinFactor" text="A maximális süllyedés ebben a talajprofilban." />
+    
+    <text name="setting_fgp_dirtMul" text="Koszolódás szorzó" />
+    <text name="tooltip_fgp_dirtMul" text="Milyen mértékben koszoljon ez a talaj." />
+    
+    <text name="setting_fgp_slip" text="Tapadás / Csúszás" />
+    <text name="tooltip_fgp_slip" text="Alapvető tapadási érték ehhez a profilhoz." />
+    
+    <text name="setting_fgp_fxExtra" text="Extra részecskék" />
+    <text name="tooltip_fgp_fxExtra" text="Extra vizuális effektek engedélyezése ennél a talajnál." />
+    
+    <text name="setting_fgp_permaStuck" text="Végleges elakadás lehetősége" />
+    <text name="tooltip_fgp_permaStuck" text="Lehetővé teszi a végleges elakadást ezen a talajtípuson." />
+
+    <text name="menu_MudHUD_TITLE" text="MUD HUD" />
+    
+    <text name="setting_hud_iconPreset" text="Ikon készlet" />
+    <text name="tooltip_hud_iconPreset" text="Válassz a HUD ikonok különböző stílusai közül." />
+    
+    <text name="setting_hud_offsetXPx" text="HUD vízszintes eltolás (X)" />
+    <text name="tooltip_hud_offsetXPx" text="A HUD vízszintes pozíciójának finomhangolása pixelben." />
+    
+    <text name="setting_hud_offsetYPx" text="HUD függőleges eltolás (Y)" />
+    <text name="tooltip_hud_offsetYPx" text="A HUD függőleges pozíciójának finomhangolása pixelben." />
+
+    <text name="setting_hud_moveStep" text="Mozgatási lépték" />
+    <text name="tooltip_hud_moveStep" text="Mekkora lépésekben mozduljon a HUD a beállításkor." />
+    
+    <text name="setting_hud_resetPos" text="HUD pozíció alaphelyzetbe" />
+    <text name="tooltip_hud_resetPos" text="Visszaállítja a HUD-ot az alapértelmezett helyére." />
+    
+    <text name="setting_hud_posPreset" text="HUD pozíció beállítás" />
+    <text name="tooltip_hud_posPreset" text="Válassz előre meghatározott HUD pozíciók közül (pl.sarkok)." />
+    
+    <text name="setting_hud_showNextPrecipTimer" text="Következő csapadék időzítő" />
+    <text name="tooltip_hud_showNextPrecipTimer" text="Megmutatja, mennyi idő van hátra a következő csapadékig (pl.eső,hó)" />
+    
+    <text name="setting_fg_showFieldGroundProfiles" text="Talajprofilok megjelenítése" />
+    <text name="tooltip_fg_showFieldGroundProfiles" text="Engedélyezi a részletes talajprofil beállítások láthatóságát a menüben." />
+
+    <text name="setting_fg_dirtMinEffMud" text="Minimum sárszint (koszolódás)" />
+    <text name="tooltip_fg_dirtMinEffMud" text="Minimum sárszint, ami felett megkezdődik a szántóföldi koszolódás." />
+
+    <text name="setting_fg_dirtWetnessMin" text="Minimum nedvesség (koszolódás)" />
+    <text name="tooltip_fg_dirtWetnessMin" text="Minimum nedvességtartalom a koszolódáshoz a szántóföldön." />
+
+    <text name="setting_fg_dirtBodyPerSec" text="Koszolódás sebessége (karosszéria)" />
+    <text name="tooltip_fg_dirtBodyPerSec" text="Milyen gyorsan legyenek sárosak a gép karosszéria elemei szántóföldi munka alatt." />
+
+    <text name="setting_hud_showCurrentPrecipRemainingTimer" text="Az aktuális csapadék hátralévő idejének mutatása" />
+    <text name="tooltip_hud_showCurrentPrecipRemainingTimer" text="Ha be van kapcsolva: a HUD a jelenlegi csapadék hátralévő idejét is mutatja." />
+
+    <text name="setting_fg_permaStuckEnable" text="Földek: végleges beragadás" />
+    <text name="tooltip_fg_permaStuckEnable" text="Ha be van kapcsolva: a járművek tartósan beleragadhatnak a sáros szántóföldbe." />
+
+    <text name="setting_fg_dirtColorUseSprayLayers" text="Adaptív sárszín a kijuttatási rétegek alapján" />
+    <text name="tooltip_fg_dirtColorUseSprayLayers" text="Ha be van kapcsolva, a mezei sár színe alkalmazkodik a mész, műtrágya, trágya és hígtrágya rétegekhez. Ha ki van kapcsolva, a sár mindig normál sáros színű marad." />
+  <text name="setting_mp_extraParticlesPreset" text="További részecskék beállítása" /><text name="tooltip_mp_extraParticlesPreset" text="Kiválaszthatod, hogy melyik előbeállított sár-részecske típust szeretnéd használni a terepen koszolódáshoz." /><text name="setting_fg_extraParticlesPreset" text="A földek kiegészítő részecskéi." /><text name="tooltip_fg_extraParticlesPreset" text="Kiválaszthatod, hogy melyik előbeállított sár-részecske típust szeretnéd használni a szántóföldi koszolódáshoz." /><text name="setting_mudsys_resetAll" text="MudSystem (sárrendszer) fizikai beállításainak visszaállítása." /><text name="tooltip_mudsys_resetAll" text="Visszaállítja az összes sár és a szántóföldi talaj sárosságának paramétereit az alapértelmezett értékekre (MudPhysics és FieldGroundMudPhysics)." /><text name="mudsys_ui_resetAll" text="MudSystem (sárrendszer) beállítások visszaállítása." /><text name="buttonText_mudsys_resetAll" text="Visszaállítás." /><text name="mudsys_ui_resetTitle" text="Beállítások visszaállítása." /><text name="mudsys_ui_resetConfirm" text="Visszaállítod a MudSystem (sárrendszer) beállításait az alapértelmezett értékekre." /><text name="menu_fgprof_01_TITLE" text="01. profil: Tarlóhántás (mulcsozás)" /><text name="menu_fgprof_02_TITLE" text="02. profil: Talajlazított/Tárcsázott" /><text name="menu_fgprof_03_TITLE" text="03. profil: Vetőágy" /><text name="menu_fgprof_04_TITLE" text="04. Profil: Felszántott" /><text name="menu_fgprof_05_TITLE" text="05. profil: Hengerelt" /><text name="menu_fgprof_06_TITLE" text="06. profil: Bakhátak*(magasított vetőágyak*) (Burgonya,Paszternák és más gyökérzöldségek)" /><text name="menu_fgprof_07_TITLE" text="07. profil: Bevetett (maggal bevetett)" /><text name="menu_fgprof_08_TITLE" text="08. profil: Direkt vetés (Talajlazító-vetőgéppel, Tárcsázó-vetőgéppel vagy Mulcsozó-vetőgéppel)" /><text name="menu_fgprof_09_TITLE" text="09. profil: Beültetett" /><text name="menu_fgprof_10_TITLE" text="10. profil: Bakhátas vetés (Burgonya,Paszternák vagy más gyökérzöldség)" /><text name="menu_fgprof_11_TITLE" text="11. profil: Hengerezési vonalak" /><text name="menu_fgprof_12_TITLE" text="12. profil: Betakarításra kész" /><text name="menu_fgprof_13_TITLE" text="13. profil: Betakarításra kész (alternatív variációk)" /><text name="menu_fgprof_14_TITLE" text="14. profil: Fű" /><text name="menu_fgprof_15_TITLE" text="15. profil: Lekaszált fű" /><text name="mudsys_iconPreset_standard" text="Standard" /><text name="mudsys_iconPreset_rmg" text="RMG ikonok" /><text name="mudsys_iconPreset_custom" text="Egyéni ikonok" /><text name="mudsys_extraParticlePreset_standard" text="Standard" /><text name="mudsys_extraParticlePreset_dark" text="Standard sötét" /><text name="mudsys_extraParticlePreset_small" text="Kis részecskék" /><text name="mudsys_extraParticlePreset_medium" text="Közepes részecskék" /><text name="mudsys_extraParticlePreset_mediumHeavy" text="Nagy részecskék" /><text name="mudsys_hudPosPreset_standard" text="Standard" /><text name="mudsys_hudPosPreset_bottomLeft" text="Bal alsó sarok" /><text name="mudsys_hudPosPreset_topLeft" text="Bal felső sarok" /><text name="mudsys_hudPosPreset_bottomRight" text="Jobb alsó sarok" /><text name="mudhud_unit_h" text="óra" /><text name="mudhud_unit_m" text="perc" /><text name="mudhud_precip_rain" text="Eső" /><text name="mudhud_precip_snow" text="Hó" /><text name="mudhud_precip_hail" text="Jégeső" /><text name="mudhud_precip_thunder" text="Zivatar" />
+    
+    <text name="settingspage_title" text="MUD SYSTEM PHYSICS" />
+    <text name="menu_FieldLocalWetness_TITLE" text="Helyi talajnedvesség" />
+    <text name="setting_flw_enabled" text="Helyi alacsony talajpont nedvesség" />
+    <text name="tooltip_flw_enabled" text="Ha engedélyezve van: A terep sár különálló, terepalapú nedvességcellákat használ. Az alacsony területeken a járművek gyakrabban süllyednek el és ragadnak be." />
+    <text name="setting_flw_effectStrength" text="Helyi nedvesség erősség" />
+    <text name="tooltip_flw_effectStrength" text="Mennyire erősen váltja fel a helyi szántóföldi nedvesség a normál talajnedvességet a szántóföldi sár esetében." />
+    <text name="setting_flw_cellSize" text="Nedvességcella méret" />
+    <text name="tooltip_flw_cellSize" text="A szántóföldi szakasz mérete méterben a helyi nedvességhez. Kisebb = részletesebb, nagyobb = simább és erőforrás-kímélőbb." />
+    <text name="setting_flw_lowlandStrength" text="Alacsonyan fekvő területi szorzó" />
+    <text name="tooltip_flw_lowlandStrength" text="Mennyire erősen tartják meg a vizet az alacsonyan fekvő területek csapadék után." />
+	<text name="setting_flw_radiusEffectStrength" text="Területi szorzó erőssége" />
+	<text name="tooltip_flw_radiusEffectStrength" text="Az alacsonyan fekvő területek szorzójának erősségét állíthatod." />
+    <text name="setting_flw_permaChanceMinWetness" text="Alacsony területek merülési határértéke" />
+    <text name="tooltip_flw_permaChanceMinWetness" text="A minimális helyi cellanedvesség, mielőtt az alacsonyan fekvő területek elkezdenék növelni a végleges elakadás esélyét." />
+    <text name="setting_flw_permaChanceStrength" text="Alacsony területen való elakadás esélye" />
+    <text name="tooltip_flw_permaChanceStrength" text="Extra végleges elakadási esély szorzó a nedves, alacsonyan fekvő területeken." />
+    <text name="setting_fieldHud_enabled" text="Mezőkockázat HUD" />
+    <text name="tooltip_fieldHud_enabled" text="Megjelenít egy különálló, húzható (draggable) HUD-blokkot a szántóföld nedvességével, az alacsony területi tényezőkkel (lowland factor) és az elakadási kockázattal." />
+    <text name="setting_fieldHud_offsetXPx" text="Mező HUD: X eltolás (px)" />
+    <text name="tooltip_fieldHud_offsetXPx" text="+ balra, - jobbra. Egérrel is húzható, amikor a HUD kurzor mód aktív." />
+    <text name="setting_fieldHud_offsetYPx" text="Mező HUD: Y eltolás (px)" />
+    <text name="tooltip_fieldHud_offsetYPx" text="+ fel, - le. Egérrel is húzható, amikor a HUD kurzor mód aktív." />
+    <text name="setting_fieldHud_resetPos" text="Mező HUD pozíció visszaállítása" />
+    <text name="tooltip_fieldHud_resetPos" text="Visszaállítja a szántóföldi kockázat HUD-ot az alapértelmezett pozíciójába." />
+    <text name="setting_hud_dragMode" text="HUD húzása az egérrel" />
+    <text name="tooltip_hud_dragMode" text="Bekapcsol egy egyszeri HUD-húzási módot. Zárja be a menüt, és húzza a blokkot az egérrel." />
+	<text name="menu_SoilDryingTuner_TITLE" text="Talajnedvesség és száradás" />
+    <text name="setting_sdt_enabled" text="Talajnedvesseg es szaradas beallitasainak hasznalata" />
+    <text name="tooltip_sdt_enabled" text="Ha ki van kapcsolva, a jatek az alap talajnedvesedest es szaradast hasznalja a mod hangolasa nelkul." />
+    <text name="setting_sdt_showAdvancedSettings" text="Speciális száradási beállítások megjelenítése" />
+    <text name="tooltip_sdt_showAdvancedSettings" text="Megjeleníti vagy elrejti a talajnedvesség és a száradás részletes paramétereit. Ez csak a saját beállítási menü elrendezését módosítja." />
+    <text name="setting_sdt_dryDurationMul" text="Száradási sebesség eső után" />
+    <text name="tooltip_sdt_dryDurationMul" text="Alapértelmezett szorzó a talaj száradási idejéhez. A magasabb érték azt jelenti, hogy a nedvesség lassabban tűnik el eső után." />
+    <text name="setting_sdt_wetDurationMul" text="Nedvesedési sebesség eső közben" />
+    <text name="tooltip_sdt_wetDurationMul" text="Szorzó a talaj átnedvesedési sebességéhez. A magasabb érték azt jelenti, hogy a talaj lassabban ázik át." />
+    <text name="setting_sdt_enableDynamic" text="Száradasi dinamika" />
+    <text name="tooltip_sdt_enableDynamic" text="Ha engedélyezve van, a száradási sebességet a hőmérséklet és a felhőzet is befolyásolja." />
+    <text name="setting_sdt_coldTemp" text="Hideg hőmérséklet (°C)" />
+    <text name="tooltip_sdt_coldTemp" text="Ezen hőmérséklet alatt a száradási folyamat észrevehetően lassulni kezd." />
+    <text name="setting_sdt_warmTemp" text="Meleg hőmérséklet (°C)" />
+    <text name="tooltip_sdt_warmTemp" text="Ezen hőmérséklet felett a száradás plusz lassulása szinte teljesen megszűnik." />
+    <text name="setting_sdt_coldDryExtraMul" text="Hideg hőmérséklet miatti száradás-lassulás" />
+    <text name="tooltip_sdt_coldDryExtraMul" text="Mennyivel jobban lassuljon le a száradás hideg időben." />
+    <text name="setting_sdt_cloudyFrom" text="Felhőzet: hatás kezdete" />
+    <text name="tooltip_sdt_cloudyFrom" text="Felhősödési szint, amelynél a száradás plusz lassulása elkezdődik." />
+    <text name="setting_sdt_cloudyTo" text="Felhőzet: maximális hatás" />
+    <text name="tooltip_sdt_cloudyTo" text="Felhősödési szint, amelynél a száradás maximális lassulása elérhető." />
+    <text name="setting_sdt_cloudDryExtraMul" text="Felhőzet miatti száradás-lassulás" />
+    <text name="tooltip_sdt_cloudDryExtraMul" text="Mennyire erősen növeli a felhőzet a száradás plusz lassulását." />
+    <text name="setting_sdt_maxTotalExtraMul" text="Maximális teljes lassulás" />
+    <text name="tooltip_sdt_maxTotalExtraMul" text="A felső határ az összes dinamikus tényezőből adódó teljes száradási lassulásra." />
+    <text name="setting_sdt_dynamicWetnessThreshold" text="Dinamikus nedvességi küszöbérték" />
+    <text name="tooltip_sdt_dynamicWetnessThreshold" text="A minimális nedvesség, amelynél a dinamikus száradási számítások aktívvá válnak." />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE" text="HUD egérkurzor bekapcsolása." />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE_OFF" text="HUD egérkurzor kikapcsolása." />
+
+  <text name="menu_MudSystemGeneral_TITLE" text="Általános" />
+    <text name="mudsys_mapOverviewWetness" text="TALAJNEDVESSÉG" />
+    <text name="mudsys_mapWetnessDry" text="Száraz (0–20%)" />
+    <text name="mudsys_mapWetnessSlight" text="Enyhén nedves (20–40%)" />
+    <text name="mudsys_mapWetnessMedium" text="Nedves (40–60%)" />
+    <text name="mudsys_mapWetnessWet" text="Vizes (60–80%)" />
+    <text name="mudsys_mapWetnessSaturated" text="Vízzel telített (80–100%)" />
+    <text name="mudsys_vmt_conflict_text" text="Az FS25_VisualMudTracks észlelve. Mindkét mod ugyanazokat a játékfizikai paramétereket kezeli: a gumiabroncsnyomást, a tapadást, a kerekek süllyedését és az elakadást. Együttes használatuk nem támogatott, és kettős fizikát, instabil járműviselkedést vagy más problémákat okozhat. A problémák elkerüléséhez kapcsold ki az egyik modot." />
+    <text name="mudsys_vmt_conflict_ok" text="Rendben" />
+    
+    
+    <text name="setting_turf_enabled" text="Gyepréteg sérülése" />
+    <text name="tooltip_turf_enabled" text="A hosszas kerékpörgés vagy éles kanyar felszakítja a mezőkön kívüli füvet, és megművelt talajt tár fel. A nyomok mentésre kerülnek; a kikapcsolás megelőzi az új sérülést." />
+    <text name="setting_flw_waterFreezingEnabled" text="Víz befagyása" />
+    <text name="tooltip_flw_waterFreezingEnabled" text="Fagyban a pocsolyák és a vízfelületek befagynak, a keréknyomokból pedig eltűnik a víz. Kapcsold ki a jég eltávolításához, hogy a víz fagyban is folyékony maradjon." />
+    <text name="setting_flw_puddlesEnabled" text="Pocsolyák a mélyedésekben" />
+    <text name="tooltip_flw_puddlesEnabled" text="Pocsolyák zárt mélyedésekben. Helyi nedvességgel teljes lefolyás és beszivárgás; nélküle 25% kapacitás és háromszoros száradás. Kikapcsolva a pocsolyák eltűnnek, a számítás szünetel." />
+    <text name="setting_flw_rutPuddlesEnabled" text="Víz a festett sár keréknyomaiban" />
+    <text name="setting_flw_fieldRutPuddlesEnabled" text="Víz a szántóföldi keréknyomokban" />
+    <text name="setting_flw_fieldRutMode" text="Keréknyomok vízmódja" />
+    <text name="setting_flw_fieldRutRadius" text="Tócsák körüli sugár (m)" />
+    <text name="mudsys_rutMode_near" text="Tócsák közelében" />
+    <text name="mudsys_rutMode_field" text="Az egész táblán" />
+    <text name="tooltip_flw_rutPuddlesEnabled" text="A festett sár keréknyomai a mélyedések tócsáitól függetlenül működnek." />
+    <text name="tooltip_flw_fieldRutPuddlesEnabled" text="Bekapcsolja a vizet a szántóföldi keréknyomokban." />
+    <text name="tooltip_flw_fieldRutMode" text="Víz a tócsák közelében vagy az egész táblán." />
+    <text name="tooltip_flw_fieldRutRadius" text="Száraz időben érvényes sugár. Esőben nagyobb a hatótáv." />
+    <text name="setting_flw_wheelSprayEnabled" text="Kerekek vízpermete" />
+    <text name="tooltip_flw_wheelSprayEnabled" text="A kerekek vizet vernek fel a tócsákban és a vízzel teli keréknyomokban. A hullámzás és a gumik nedvesedése változatlan marad. Egyéni beállítás." />
+    <text name="setting_flw_puddleDrawDistance" text="Pocsolyák megjelenítési távolsága (m)" />
+    <text name="tooltip_flw_puddleDrawDistance" text="A víz és a jég megjelenítési távolsága: 80–400 m. Alapérték: 160 m. A felületek előre betöltődnek. A nagyobb távolság növeli a GPU és a memória terhelését. Egyéni grafikai beállítás." />
+      <!-- Loaded water mod compatibility warnings -->
+    <text name="mudsys_water_conflict_text" text="%s észlelve (betöltési név: %s). Ez a mod nem kompatibilis a Mud System Physics moddal; együttes használatuk nem ajánlott. A víz, a nedvesség és a járművek működésének ütközései elkerüléséhez kapcsold ki az észlelt modot a mentés modlistájában, majd töltsd újra a mentést. A „Rendben” gomb megnyomása után 4 perc múlva újra megjelenik a figyelmeztetés." />
+    <text name="mudsys_water_conflict_reminder" text="Emlékeztető: az észlelt mod továbbra is aktív." />
+      <text name="mudsys_rtw_conflict_text" text="%s észlelve (betöltési név: %s). Használata a Mud System Physics moddal nem támogatott és nem ajánlott. Javasoljuk a RealTireWear kikapcsolását és eltávolítását, helyette a duestereLegende által készített Reifenverschleiss (Real Physics - Tire Wear) használatát. A modlista módosítása után töltsd újra a mentést. A „Rendben” gomb megnyomása után 4 perc múlva újra megjelenik a figyelmeztetés." />
+    <text name="menu_MudSystemGrip_TITLE" text="Tapadás és csúszás" />
+    <text name="setting_mp_warmRainGripLossScale" text="Eső a meleg évszakban (%)" />
+    <text name="setting_mp_winterRainGripLossScale" text="Téli eső (%)" />
+    <text name="setting_mp_snowGripLossScale" text="Hótakaró (%)" />
+    <text name="setting_mp_fallingSnowContactScale" text="Havazás (%)" />
+    <text name="setting_fg_crawlerMudGripMul" text="Lánctalp tapadása sárban" />
+    
+    <text name="tooltip_mp_warmRainGripLossScale" text="A tapadásvesztés aránya. 0% visszaállítja a száraz tapadást, 100% a teljes veszteséget alkalmazza." />
+    <text name="tooltip_mp_winterRainGripLossScale" text="A tapadásvesztés aránya. 0% visszaállítja a száraz tapadást, 100% a teljes veszteséget alkalmazza." />
+    <text name="tooltip_mp_snowGripLossScale" text="A tapadásvesztés aránya. 0% visszaállítja a száraz tapadást, 100% a teljes veszteséget alkalmazza." />
+    <text name="tooltip_mp_fallingSnowContactScale" text="A hótakaró hatásának aránya, amikor fedetlen talajra hullik a hó." />
+    <text name="tooltip_fg_crawlerMudGripMul" text="A lánctalp tapadásának szorzója a szántóföldi sárban." />
+    
+    <text name="setting_mp_drySlipPercent" text="Száraz" />
+    <text name="tooltip_mp_drySlipPercent" text="0% minimális csúszás, 50% alapérték, 100% maximális." />
+    <text name="setting_mp_rainSlipPercent" text="Eső" />
+    <text name="tooltip_mp_rainSlipPercent" text="0% minimális csúszás, 50% alapérték, 100% maximális." />
+    <text name="setting_mp_snowSlipPercent" text="Hó" />
+    <text name="tooltip_mp_snowSlipPercent" text="0% minimális csúszás, 50% alapérték, 100% maximális." />
+    <!-- English fallback for entries awaiting translation. -->
+
+    <text name="bmp_ttd_conflict_single" text="A(z) Tractor Terrain Dynamics nem kompatibilis a következővel: Mud System Physics. Mindkét mod módosítja a kerekek süllyedését és a tapadást. Kapcsold ki az egyik modot, majd töltsd be újra a mentést." />
+    <text name="bmp_ttd_conflict_both" text="A(z) Tractor Terrain Dynamics nem kompatibilis a következővel: Mud System Physics és Wheel Replacement. A modok módosítják a kerekek sugarát és a tapadást. Kapcsold ki a(z) Tractor Terrain Dynamics modot vagy mindkét másik modot, majd töltsd be újra a mentést." />
+    <text name="bmp_realmud_conflict_single" text="A(z) Real Mud nem kompatibilis a következővel: Mud System Physics. A modok módosítják a kerekek sugarát és a tapadást. Kapcsold ki az egyik modot, majd töltsd be újra a mentést." />
+    <text name="bmp_realmud_conflict_both" text="A(z) Real Mud nem kompatibilis a következővel: Mud System Physics és Wheel Replacement. A modok módosítják a kerekek sugarát és a tapadást. Kapcsold ki a(z) Real Mud modot vagy mindkét másik modot, majd töltsd be újra a mentést." />
+    <text name="mudsys_dialog_hide" text="Ne mutasd többé" />
+    <text name="bmp_alive_terrain_bridge" text="Az Alive Terrain kompatibilitási híd aktív. A Mud System Physics szabályozza a kerekek besüllyedését és tapadását. Az Alive Terrain kezeli a talaj deformációját, a vontatást és a járműmentést." />
+    <text name="bmp_alive_terrain_conflict_single" text="Az Alive Terrain (Realistic Mud Deformation) ütközik a Mud System Physics moddal. Mindkét mod módosítja a kerekek besüllyedését és tapadását. Kapcsold ki az egyik modot, majd töltsd be újra a mentést." />
+    <text name="bmp_alive_terrain_conflict_both" text="Az Alive Terrain (Realistic Mud Deformation) ütközik a Mud System Physics moddal, és zavarhatja a guminyomás beállítását a Wheel Replacement modban. Kapcsold ki az Alive Terrain modot, majd töltsd be újra a mentést." />
+    <text name="bmp_deep_mud_ruts_conflict_single" text="A(z) Deep Mud Ruts nem kompatibilis a következővel: Mud System Physics. A Deep Mud Ruts módosítja a talaj deformációját, amelyet a sár és a vízzel teli keréknyomok szimulációja használ. Kapcsold ki az egyik modot, majd töltsd be újra a mentést." />
+    <text name="bmp_deep_mud_ruts_conflict_both" text="A(z) Deep Mud Ruts nem kompatibilis a következővel: Mud System Physics és Wheel Replacement. A modok befolyásolhatják a keréknyomok mélységét és vízzel való telítődését. Kapcsold ki a(z) Deep Mud Ruts modot vagy mindkét másik modot, majd töltsd be újra a mentést." />
+  </texts>
+    
+</l10n>

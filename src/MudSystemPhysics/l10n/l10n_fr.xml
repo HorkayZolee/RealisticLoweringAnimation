@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+  <texts>
+
+    <text name="mudsys_settings_nopermission" text="Seul le serveur ou le responsable de la ferme peut modifier les paramètres de Mud System Physics." />
+    <!-- Common -->
+    <text name="mudsys_option_off" text="Désactivé" />
+    <text name="mudsys_option_on" text="Activé" />
+
+<text name="setting_mp_freezeAllLayersInWinterEnable" text="Gel hivernal de la boue (désactiver toutes les couches)" />
+	<text name="tooltip_mp_freezeAllLayersInWinterEnable" text="Si activé et que la température est inférieure au seuil — la boue/couches humides/éclaboussures ne réagissent pas à l'humidité (comme glace/neige)." />
+
+	<text name="setting_mp_freezeAllLayersTempC" text="Température de gel (°C)" />
+	<text name="tooltip_mp_freezeAllLayersTempC" text="En dessous de cette température, le gel hivernal est activé (par défaut -1°C)." />
+
+	<text name="setting_fg_freezeAllLayersInWinterEnable" text="Gel hivernal de la boue (champs)" />
+	<text name="tooltip_fg_freezeAllLayersInWinterEnable" text="Si activé et que la température est inférieure au seuil — la boue des champs et ses particules ne réagissent pas à l'humidité (comme glace/neige)." />
+
+	<text name="setting_fg_freezeAllLayersTempC" text="Seuil de gel (°C) (champs)" />
+	<text name="tooltip_fg_freezeAllLayersTempC" text="En dessous de cette température, le gel hivernal est activé (par défaut -1°C)." />
+    <text name="menu_MudSystemPresets_TITLE" text="Préréglages" />
+    
+    <text name="menu_MudSystemGeneral_TITLE" text="Général" />
+    <text name="setting_mudsys_difficultyPreset" text="Préréglage de difficulté de boue" />
+    <text name="tooltip_mudsys_difficultyPreset" text="Modifie uniquement la difficulté physique de la boue : enfoncement, résistance, adhérence et risque d’enlisement. Les réglages visuels et du menu sont conservés." />
+    <text name="mudsys_preset_easy" text="Facile" />
+    <text name="mudsys_preset_balanced" text="Équilibré" />
+    <text name="mudsys_preset_hard" text="Réaliste" />
+    <!-- Section titles in Settings menu -->
+    <text name="menu_MudSystemPhysics_TITLE" text="Boue des zones peintes du terrain" />
+    <text name="menu_FieldGroundMudPhysics_TITLE" text="Boue des champs" />
+
+    <!-- MudPhysics: switches -->
+    <text name="setting_mp_enabled" text="Boue des zones peintes du terrain : activée" />
+    <text name="tooltip_mp_enabled" text="Active ou désactive complètement la boue des zones peintes du terrain." />
+    <text name="setting_mp_showAdvancedSettings" text="Afficher les réglages avancés de boue" />
+    <text name="tooltip_mp_showAdvancedSettings" text="Affiche ou masque les paramètres détaillés de la boue de terrain. Seule la disposition de votre menu de réglages est modifiée." />
+
+    <text name="setting_mp_freezeMudByTempEnable" text="Gel de la boue par température" />
+    <text name="tooltip_mp_freezeMudByTempEnable" text="Si activé, le comportement de la boue change aux températures négatives" />
+
+    <text name="setting_mp_extraWheelSinkEnable" text="Enfoncement supplémentaire des roues" />
+    <text name="tooltip_mp_extraWheelSinkEnable" text="Réduction supplémentaire du rayon des roues dans la boue" />
+
+    <text name="setting_mp_permaStuckEnable" text="Enlisement permanent" />
+    <text name="tooltip_mp_permaStuckEnable" text="Permet le mode d'enlisement complet dans la boue profonde" />
+
+    <text name="setting_mp_motorLoadEnable" text="Charge du moteur" />
+    <text name="tooltip_mp_motorLoadEnable" text="Ajoute une perte de traction/charge du moteur lors de la conduite dans la boue" />
+
+    <text name="setting_mp_particlesEnable" text="Particules (basiques)" />
+    <text name="tooltip_mp_particlesEnable" text="Active les effets de boue/roues mouillées de base" />
+
+    <text name="setting_mp_extraParticlesEnable" text="Particules (supplémentaires)" />
+    <text name="setting_mp_wheelMudSheddingEnable" text="Projection de boue des roues" />
+    <text name="tooltip_mp_wheelMudSheddingEnable" text="Les roues en rotation projettent de petits morceaux de boue tant que leur couche de boue lavable est sale." />
+    <text name="tooltip_mp_extraParticlesEnable" text="Active une couche de particules supplémentaire" />
+    <text name="setting_mp_extraParticlesPreset" text="Préréglage des particules supplémentaires" />
+    <text name="tooltip_mp_extraParticlesPreset" text="Sélectionne le préréglage de particules de boue supplémentaire pour la boue du terrain." />
+
+    <text name="setting_mp_dirtEnable" text="Saleté sur le véhicule" />
+    <text name="tooltip_mp_dirtEnable" text="Active l'accumulation de saleté sur le véhicule" />
+	
+	<text name="setting_mp_useDIRTBrushes" text="Prendre en compte les zones de terrain DIRT" />
+	<text name="tooltip_mp_useDIRTBrushes" text="Si désactivé, les couches de terrain portant le nom DIRT sont ignorées par le système MudPhysics (elles ne seront pas considérées comme de la boue)." />
+
+    <text name="setting_mp_wheelBrakeEnable" text="Freinage visqueux des roues" />
+    <text name="tooltip_mp_wheelBrakeEnable" text="Ajoute une résistance/freinage aux roues dans la boue" />
+
+    <!-- MudPhysics: sliders -->
+    <text name="setting_mp_winterSlipMul" text="Multiplicateur d'adhérence hivernale" />
+    <text name="tooltip_mp_winterSlipMul" text="De 0 à 2 : multiplicateur d'adhérence en hiver et sur la neige. En dessous de 1, le sol est plus glissant ; au-dessus de 1, l'adhérence augmente." />
+
+    <text name="setting_mp_normalSlipMul" text="Multiplicateur d'adhérence normale" />
+    <text name="tooltip_mp_normalSlipMul" text="Multiplicateur d'adhérence en conditions normales (de 0 à 1)." />
+
+    <text name="setting_mp_sinkInSpeed" text="Vitesse d'enfoncement" />
+    <text name="tooltip_mp_sinkInSpeed" text="0..10: à quelle vitesse les roues s'enfoncent dans la boue" />
+
+    <text name="setting_mp_sinkOutSpeed" text="Vitesse de récupération" />
+    <text name="tooltip_mp_sinkOutSpeed" text="De 0 à 10 : vitesse à laquelle les roues retrouvent leur position normale après la boue." />
+    <text name="setting_mp_widthBonusEnable" text="Bonus de largeur des roues" />
+    <text name="tooltip_mp_widthBonusEnable" text="Si activé: les roues plus larges s'embourbent moins dans MudPhysics." />
+    <text name="setting_mp_widthBonusRefWidth" text="Largeur de roue de référence" />
+    <text name="tooltip_mp_widthBonusRefWidth" text="Largeur de roue en mètres à partir de laquelle le bonus de largeur commence." />
+    <text name="setting_mp_widthBonusStrength" text="Intensité du bonus de largeur" />
+    <text name="tooltip_mp_widthBonusStrength" text="Définit à quel point les roues plus larges réduisent l'enlisement." />
+    <text name="setting_mp_widthBonusMax" text="Bonus de largeur max." />
+    <text name="tooltip_mp_widthBonusMax" text="Limite supérieure du bonus lié à la largeur des roues (0..1)." />
+
+    <text name="setting_mp_radiusMinFactor" text="Rayon minimal de la roue" />
+    <text name="tooltip_mp_radiusMinFactor" text="0..1: facteur minimal du rayon de la roue (profondeur d'enfoncement)" />
+
+    <text name="setting_mp_emitMultWetMud" text="Particules: Émission" />
+    <text name="tooltip_mp_emitMultWetMud" text="0..50: multiplicateur de quantité de particules sur boue mouillée. (Particules vanilla)" />
+
+    <text name="setting_mp_sizeMultWetMud" text="Particules: Taille" />
+    <text name="tooltip_mp_sizeMultWetMud" text="0..50: multiplicateur de taille des particules sur boue mouillée. (Particules vanilla)" />
+
+    <text name="setting_mp_speedMultWetMud" text="Particules: Vitesse" />
+    <text name="tooltip_mp_speedMultWetMud" text="0..50: multiplicateur de vitesse des particules sur boue mouillée. (Particules vanilla)" />
+
+    <text name="setting_mp_wheelBrakeBase" text="Freinage: base" />
+    <text name="tooltip_mp_wheelBrakeBase" text="0..15: résistance de base (viscosité)" />
+
+    <text name="setting_mp_wheelBrakeFromSink" text="Freinage: de l'enfoncement" />
+    <text name="tooltip_mp_wheelBrakeFromSink" text="0..15: résistance supplémentaire de la profondeur d'enfoncement" />
+
+    <text name="setting_mp_wheelBrakeFromSlip" text="Freinage: du glissement" />
+    <text name="tooltip_mp_wheelBrakeFromSlip" text="0..15: résistance supplémentaire du glissement des roues" />
+
+    <!-- FieldGroundMudPhysics: switches -->
+    <text name="setting_fg_enabled" text="Activé" />
+    <text name="tooltip_fg_enabled" text="Active/désactive complètement la physique de la boue sur les champs" />
+    <text name="setting_fg_showAdvancedSettings" text="Afficher les réglages avancés de boue des champs" />
+    <text name="tooltip_fg_showAdvancedSettings" text="Affiche ou masque les paramètres détaillés de la boue des champs. Les profils de sol sont contrôlés séparément." />
+
+    <text name="setting_fg_motorLoadEnable" text="Charge du moteur" />
+    <text name="tooltip_fg_motorLoadEnable" text="Perte de traction/charge du moteur sur les types de sol des champs" />
+
+    <text name="setting_fg_wheelBrakeEnable" text="Freinage visqueux" />
+    <text name="tooltip_fg_wheelBrakeEnable" text="Résistance des roues sur les champs" />
+
+    <text name="setting_fg_extraParticlesEnable" text="Particules supplémentaires" />
+    <text name="tooltip_fg_extraParticlesEnable" text="Particules de boue supplémentaires sur les champs" />
+    <text name="setting_fg_extraParticlesPreset" text="Préréglage de particules des champs" />
+    <text name="tooltip_fg_extraParticlesPreset" text="Sélectionne le préréglage de particules de boue supplémentaire pour les champs." />
+
+    <text name="setting_fg_dirtEnable" text="Saleté sur le véhicule" />
+    <text name="tooltip_fg_dirtEnable" text="Accumulation de saleté sur le véhicule lors du travail sur les champs" />
+
+    <!-- FieldGroundMudPhysics: sliders -->
+    <text name="setting_fg_radiusMinFactor" text="Rayon minimal de la roue" />
+    <text name="tooltip_fg_radiusMinFactor" text="0..1: facteur minimal du rayon de la roue sur les champs" />
+    <text name="setting_fg_widthBonusEnable" text="Bonus de largeur des roues" />
+    <text name="tooltip_fg_widthBonusEnable" text="Si activé: les roues plus larges s'embourbent moins dans les champs." />
+    <text name="setting_fg_widthBonusRefWidth" text="Largeur de roue de référence" />
+    <text name="tooltip_fg_widthBonusRefWidth" text="Largeur de roue en mètres à partir de laquelle le bonus de largeur commence dans les champs." />
+    <text name="setting_fg_widthBonusStrength" text="Intensité du bonus de largeur" />
+    <text name="tooltip_fg_widthBonusStrength" text="Définit à quel point les roues plus larges réduisent l'enlisement dans les champs." />
+    <text name="setting_fg_widthBonusMax" text="Bonus de largeur max." />
+    <text name="tooltip_fg_widthBonusMax" text="Limite supérieure du bonus lié à la largeur des roues dans les champs (0..1)." />
+
+    <text name="setting_fg_wheelBrakeBase" text="Freinage: base" />
+    <text name="tooltip_fg_wheelBrakeBase" text="0..15: résistance de base sur les champs" />
+
+    <text name="setting_fg_wheelBrakeFromSink" text="Freinage: de l'enfoncement" />
+    <text name="tooltip_fg_wheelBrakeFromSink" text="0..15: résistance supplémentaire de la profondeur d'enfoncement sur les champs" />
+
+    <text name="setting_fg_wheelBrakeFromSlip" text="Freinage: du glissement" />
+    <text name="tooltip_fg_wheelBrakeFromSlip" text="0..15: résistance supplémentaire du glissement des roues sur les champs" />
+  
+    <!-- MudPhysics: slip modes -->
+    <text name="setting_mp_winterSlipEnable" text="Adhérence hivernale (température/neige)" />
+    <text name="tooltip_mp_winterSlipEnable" text="Si cette option est activée, le multiplicateur d'adhérence hivernale s'applique lorsque la température est sous le seuil ou lorsque les roues roulent sur la neige." />
+
+    <text name="setting_mp_winterSlipTempC" text="Seuil de glissement hivernal (°C)" />
+    <text name="tooltip_mp_winterSlipTempC" text="Température en dessous de laquelle le glissement hivernal est activé." />
+
+    <text name="setting_mp_normalSlipEnable" text="Glissement normal" />
+    <text name="tooltip_mp_normalSlipEnable" text="Si activé: le multiplicateur d'adhérence est appliqué dans des conditions normales (quand ce n'est pas l'hiver/il ne pleut pas)." />
+
+    <text name="setting_mp_rainSlipEnable" text="Glissement de pluie" />
+    <text name="tooltip_mp_rainSlipEnable" text="Si activé: lorsqu'il y a suffisamment d'humidité/pluie, le multiplicateur d'adhérence est appliqué." />
+
+    <text name="setting_mp_rainSlipWetnessMin" text="Glissement de pluie: humidité minimale" />
+    <text name="tooltip_mp_rainSlipWetnessMin" text="À partir de quelle humidité l'effet de glissement de pluie commence." />
+
+    <text name="setting_mp_rainSlipMul" text="Glissement de pluie: multiplicateur" />
+    <text name="tooltip_mp_rainSlipMul" text="Multiplicateur d'adhérence pendant une pluie/humidité modérée. Plus bas = plus glissant." />
+
+    <text name="setting_mp_rainSlipMaxMul" text="Glissement de pluie: multiplicateur maximum" />
+    <text name="tooltip_mp_rainSlipMaxMul" text="Multiplicateur d'adhérence minimum pendant une forte pluie (effet maximum)." />
+
+    <!-- MudPhysics: perma stuck -->
+    <text name="setting_mp_permaStuckChanceOnStruggle" text="Risque d'enlisement définitif en cas de patinage (%)" />
+    <text name="tooltip_mp_permaStuckChanceOnStruggle" text="Chance par seconde de rester définitivement coincé lorsque les roues patinent et que le joueur essaie de sortir. (mieux vaut ne pas toucher, sinon cela pourrait être trop difficile)" />
+
+    <!-- MudPhysics: mud variation -->
+    <text name="setting_mp_mudVarStrength" text="Variation de la boue: force" />
+    <text name="tooltip_mp_mudVarStrength" text="0 = même boue partout, 1 = zones très différentes." />
+
+    <text name="setting_mp_mudVarCell" text="Variation de la boue: taille des taches (m)" />
+    <text name="tooltip_mp_mudVarCell" text="Taille des taches en mètres. Plus grand = taches plus grandes." />
+
+    <text name="setting_mp_mudBobAmp" text="Oscillation de la profondeur: amplitude" />
+    <text name="tooltip_mp_mudBobAmp" text="À quel point la boue enfonce et relâche." />
+
+    <!-- MudPhysics: extra particles -->
+    <text name="setting_mp_extraParticleOnlyWetMud" text="Particules supplémentaires: seulement dans la boue mouillée" />
+    <text name="tooltip_mp_extraParticleOnlyWetMud" text="Si activé: la deuxième couche de particules n'est active que lorsque la boue est considérée comme mouillée." />
+
+    <text name="setting_mp_extraParticleOffsetY" text="Particules supplémentaires: décalage Y" />
+    <text name="tooltip_mp_extraParticleOffsetY" text="Décalage vertical de la couche supplémentaire de particules (mètres)." />
+
+    <!-- MudPhysics: dirt -->
+    <text name="setting_mp_dirtMinEffMud" text="Saleté: efficacité minimale de la boue" />
+    <text name="tooltip_mp_dirtMinEffMud" text="En dessous de cette valeur, la boue ne colle presque pas." />
+
+    <text name="setting_mp_dirtWetnessMin" text="Saleté: humidité minimale" />
+    <text name="tooltip_mp_dirtWetnessMin" text="Humidité minimale pour que la boue colle." />
+
+    <text name="setting_mp_dirtBodyPerSec" text="Saleté de la carrosserie par seconde" />
+    <text name="tooltip_mp_dirtBodyPerSec" text="Vitesse de salissure de la carrosserie par seconde avec boue maximale." />
+
+    <!-- FieldGroundMudPhysics: radius sink -->
+    <text name="setting_fg_radiusSinkEnable" text="Champs: réduction du rayon de la roue" />
+    <text name="tooltip_fg_radiusSinkEnable" text="Si activé: la roue s'enfonce visuellement/physiquement dans la boue (le rayon diminue)." />
+
+    <text name="setting_fg_radiusSinkInSpeed" text="Champs: vitesse d'enfoncement" />
+    <text name="tooltip_fg_radiusSinkInSpeed" text="À quelle vitesse la roue réduit son rayon (s'enfonce)." />
+
+    <text name="setting_fg_radiusSinkOutSpeed" text="Champs: vitesse de récupération" />
+    <text name="tooltip_fg_radiusSinkOutSpeed" text="À quelle vitesse la roue récupère son rayon (sort)." />
+	
+	<text name="setting_fg_eraseFoliageOnlyFields" text="Dégâts aux cultures: seulement sur les champs" />
+	<text name="tooltip_fg_eraseFoliageOnlyFields" text="Si activé, les cultures sont endommagées uniquement sur les zones que le jeu détecte comme champs." />
+	
+    <!-- FieldGroundMudPhysics: slip -->
+    <text name="setting_fg_slipMinMul" text="Champs : multiplicateur d'adhérence minimal" />
+    <text name="tooltip_fg_slipMinMul" text="Limite inférieure du multiplicateur d'adhérence. Plus bas = plus de glissement." />
+
+    <text name="setting_fg_slipMaxMul" text="Champs : multiplicateur d'adhérence maximal" />
+    <text name="tooltip_fg_slipMaxMul" text="Limite supérieure du multiplicateur d'adhérence." />
+
+    <!-- FieldGroundMudPhysics: dirt -->
+    <text name="setting_fg_dirtMinEffMud" text="Champs: saleté - boue minimale" />
+    <text name="tooltip_fg_dirtMinEffMud" text="En dessous de cette valeur, la salissure se produit à peine." />
+
+    <text name="setting_fg_dirtWetnessMin" text="Champs: saleté - humidité minimale" />
+    <text name="tooltip_fg_dirtWetnessMin" text="Humidité minimale pour que la boue colle sur les champs." />
+
+    <text name="setting_fg_dirtBodyPerSec" text="Champs: saleté de la carrosserie par seconde" />
+    <text name="tooltip_fg_dirtBodyPerSec" text="Vitesse de salissure de la carrosserie par seconde." />
+
+	<text name="setting_fg_eraseFruitEnable" text="Dégâts aux cultures sous les roues" />
+	<text name="tooltip_fg_eraseFruitEnable" text="Endommage les cultures sous les roues dans la boue via le système standard de dégâts aux cultures, comme les animaux nuisibles." />
+
+    <!-- Reset -->
+    <text name="setting_mudsys_resetAll" text="Réinitialiser les paramètres Mud System Physics" />
+    <text name="tooltip_mudsys_resetAll" text="Réinitialise tous les paramètres aux valeurs par défaut des scripts (MudPhysics et FieldGroundMudPhysics)." />
+	
+	<text name="mudsys_ui_resetAll" text="Réinitialiser les paramètres MudSystem" />
+	<text name="buttonText_mudsys_resetAll" text="Réinitialiser" />
+	<text name="mudsys_ui_resetTitle" text="Réinitialiser les paramètres" />
+	<text name="mudsys_ui_resetConfirm" text="Réinitialiser les paramètres MudSystem aux valeurs par défaut ?" />
+	
+	<!-- ===== Ground Profiles menu ===== -->
+	<text name="menu_FieldGroundProfiles_TITLE" text="Réglage des profils de sol" />
+
+	<text name="menu_fgprof_01_TITLE" text="Profil 01 : Déchaumage" />
+	<text name="menu_fgprof_02_TITLE" text="Profil 02 : Sol cultivé" />
+	<text name="menu_fgprof_03_TITLE" text="Profil 03 : Lit de semences" />
+	<text name="menu_fgprof_04_TITLE" text="Profil 04 : Sol labouré" />
+	<text name="menu_fgprof_05_TITLE" text="Profil 05 : Lit de semences rappuyé" />
+	<text name="menu_fgprof_06_TITLE" text="Profil 06 : Billons" />
+	<text name="menu_fgprof_07_TITLE" text="Profil 07 : Sol semé" />
+	<text name="menu_fgprof_08_TITLE" text="Profil 08 : Semis direct" />
+	<text name="menu_fgprof_09_TITLE" text="Profil 09 : Sol planté" />
+	<text name="menu_fgprof_10_TITLE" text="Profil 10 : Billons semés" />
+	<text name="menu_fgprof_11_TITLE" text="Profil 11 : Passages du rouleau" />
+	<text name="menu_fgprof_12_TITLE" text="Profil 12 : Culture prête à récolter" />
+	<text name="menu_fgprof_13_TITLE" text="Profil 13 : Culture prête à récolter (variante)" />
+	<text name="menu_fgprof_14_TITLE" text="Profil 14 : Herbe" />
+	<text name="menu_fgprof_15_TITLE" text="Profil 15 : Herbe fauchée" />
+
+	<text name="setting_fgp_mud" text="Boue" />
+	<text name="tooltip_fgp_mud" text="Boue/viscosité de base du profil (0..1)." />
+
+	<text name="setting_fgp_wetMul" text="Influence de l'humidité" />
+	<text name="tooltip_fgp_wetMul" text="Multiplicateur de l’influence de l’humidité." />
+
+	<text name="setting_fgp_sinkMul" text="Enfoncement des roues" />
+	<text name="tooltip_fgp_sinkMul" text="Multiplicateur d’enfoncement des roues." />
+
+	<text name="setting_fgp_brakeMul" text="Efficacité du freinage" />
+	<text name="tooltip_fgp_brakeMul" text="Multiplicateur d’efficacité du freinage." />
+
+	<text name="setting_fgp_motorMul" text="Motricité du moteur" />
+	<text name="tooltip_fgp_motorMul" text="Multiplicateur de traction/puissance moteur." />
+
+	<text name="setting_fgp_radiusMinFactor" text="Rayon minimal des roues" />
+	<text name="tooltip_fgp_radiusMinFactor" text="Rayon minimum de roue en fraction du rayon de base (0..1)." />
+
+	<text name="setting_fgp_dirtMul" text="Accumulation de saleté" />
+	<text name="tooltip_fgp_dirtMul" text="Multiplicateur d’accumulation de saleté/boue." />
+
+	<text name="setting_fgp_slip" text="Adhérence" />
+	<text name="tooltip_fgp_slip" text="Coefficient de patinage (plus bas = moins d’adhérence)." />
+
+	<text name="setting_fgp_fxExtra" text="Effets supplémentaires" />
+	<text name="tooltip_fgp_fxExtra" text="Activer les effets supplémentaires (particules/FX visuels)." />
+
+	<text name="setting_fgp_permaStuck" text="Enlisement permanent" />
+	<text name="tooltip_fgp_permaStuck" text="Autoriser un enlisement permanent pour ce profil." />
+
+	    <!-- HUD: icon preset -->
+    <text name="menu_MudHUD_TITLE" text="HUD : Icônes d'humidité" />
+
+    <text name="setting_hud_iconPreset" text="Préréglage des icônes HUD" />
+    <text name="tooltip_hud_iconPreset" text="Choisir le jeu d’icônes (humidité/pluie) pour le mini-HUD" />
+
+    <text name="mudsys_iconPreset_standard" text="Standard" />
+    <text name="mudsys_iconPreset_rmg" text="Icônes RMG" />
+    <text name="mudsys_iconPreset_custom" text="Icônes personnalisées" />
+    <text name="mudsys_extraParticlePreset_standard" text="Standard" />
+    <text name="mudsys_extraParticlePreset_dark" text="Standard sombre" />
+    <text name="mudsys_extraParticlePreset_small" text="Petites particules" />
+    <text name="mudsys_extraParticlePreset_medium" text="Particules moyennes" />
+    <text name="mudsys_extraParticlePreset_mediumHeavy" text="Particules moyennes lourdes" />
+
+    <!-- HUD position -->
+    <text name="setting_hud_offsetXPx" text="Décalage HUD X (px)" />
+    <text name="tooltip_hud_offsetXPx" text="+ gauche, - droite (en pixels)" />
+
+    <text name="setting_hud_offsetYPx" text="Décalage HUD Y (px)" />
+    <text name="tooltip_hud_offsetYPx" text="+ haut, - bas (en pixels)" />
+
+    <text name="setting_hud_moveStep" text="Pas de déplacement du HUD" />
+    <text name="tooltip_hud_moveStep" text="Pas de réglage du décalage X/Y (en pixels)" />
+
+    <text name="setting_hud_resetPos" text="Réinitialiser la position du HUD" />
+    <text name="tooltip_hud_resetPos" text="Réinitialiser le décalage du HUD aux valeurs par défaut" />
+
+    <!-- HUD position preset -->
+    <text name="setting_hud_posPreset" text="Préréglage de position du HUD" />
+    <text name="tooltip_hud_posPreset" text="Appliquer des coordonnées de position HUD prédéfinies" />
+
+    <text name="mudsys_hudPosPreset_standard" text="Standard" />
+    <text name="mudsys_hudPosPreset_bottomLeft" text="Coin inférieur gauche" />
+    <text name="mudsys_hudPosPreset_topLeft" text="Coin supérieur gauche" />
+    <text name="mudsys_hudPosPreset_bottomRight" text="Coin inférieur droit" />
+
+	<!-- HUD: precipitation timer -->
+	<text name="setting_hud_showNextPrecipTimer" text="Afficher le temps avant les précipitations" />
+	<text name="tooltip_hud_showNextPrecipTimer" text="Si activé : Affiche le temps avant la prochaine pluie/neige à côté des précipitations." />
+	<text name="setting_hud_showCurrentPrecipRemainingTimer" text="Afficher le temps restant des précipitations" />
+	<text name="tooltip_hud_showCurrentPrecipRemainingTimer" text="Si activé : Pendant les précipitations, affiche combien de temps il reste avant le changement de météo." />
+
+	<!-- HUD: time units -->
+
+	<text name="mudhud_unit_h" text="h" />
+	<text name="mudhud_unit_m" text="min." />
+	
+	<!-- HUD: precipitation names -->
+	<text name="mudhud_precip_rain" text="Pluie" />
+	<text name="mudhud_precip_snow" text="Neige" />
+	<text name="mudhud_precip_hail" text="Grêle" />
+	<text name="mudhud_precip_thunder" text="Orage" />
+	
+	<text name="setting_fg_showFieldGroundProfiles" text="Afficher les paramètres supplémentaires des profils de sol" />
+	<text name="tooltip_fg_showFieldGroundProfiles" text="Active ou masque les paramètres supplémentaires des profils de sol. Les modifications prendront effet après le prochain redémarrage du jeu." />
+
+	<text name="setting_fg_permaStuckEnable" text="Champs : enlisement permanent" />
+	<text name="tooltip_fg_permaStuckEnable" text="Si activé : les véhicules peuvent rester définitivement embourbés dans la boue des champs." />
+
+    <text name="setting_fg_dirtColorUseSprayLayers" text="Couleur adaptative de la saleté selon les couches d'épandage" />
+    <text name="tooltip_fg_dirtColorUseSprayLayers" text="Si activé, la couleur de la saleté des champs s'adapte à la chaux, à l'engrais, au fumier et au lisier. Si désactivé, la saleté garde toujours une couleur de boue normale." />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE" text="Activer ou désactiver le curseur du HUD" />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE_OFF" text="Masquer le curseur du HUD" />
+    <!-- Added Mud System Physics keys -->
+    <text name="settingspage_title" text="Mud System Physics" />
+    <text name="menu_FieldLocalWetness_TITLE" text="Humidité locale des champs" />
+    <text name="setting_flw_enabled" text="Humidité locale des zones basses" />
+    <text name="tooltip_flw_enabled" text="Si cette option est activée, la boue des champs utilise des cellules d'humidité propres au terrain. Les zones basses augmentent le risque d'enlisement et de blocage des véhicules." />
+    <text name="setting_flw_effectStrength" text="Intensité de l'humidité locale" />
+    <text name="tooltip_flw_effectStrength" text="Détermine dans quelle mesure l'humidité locale des champs remplace l'humidité générale du sol pour simuler la boue." />
+    <text name="setting_flw_cellSize" text="Taille des cellules d'humidité" />
+    <text name="tooltip_flw_cellSize" text="Taille des portions de champ, en mètres, utilisées pour calculer l'humidité locale. Une petite taille donne plus de détails ; une grande taille lisse les résultats et réduit les calculs." />
+    <text name="setting_flw_lowlandStrength" text="Accumulation d'eau en zone basse" />
+    <text name="tooltip_flw_lowlandStrength" text="Détermine à quel point les zones basses retiennent l'eau après les précipitations." />
+    <text name="setting_flw_permaChanceMinWetness" text="Seuil d'enlisement des zones basses" />
+    <text name="tooltip_flw_permaChanceMinWetness" text="Humidité locale minimale à partir de laquelle les zones basses augmentent le risque d'enlisement permanent." />
+    <text name="setting_flw_permaChanceStrength" text="Risque d'enlisement en zone basse" />
+    <text name="tooltip_flw_permaChanceStrength" text="Multiplicateur supplémentaire du risque d'enlisement permanent dans les zones basses et humides." />
+    <text name="setting_fieldHud_enabled" text="HUD de risque du champ" />
+    <text name="tooltip_fieldHud_enabled" text="Affiche un panneau HUD déplaçable indiquant l'humidité du champ, le facteur de zone basse et le risque d'enlisement." />
+    <text name="setting_fieldHud_offsetXPx" text="HUD champ : décalage X (px)" />
+    <text name="tooltip_fieldHud_offsetXPx" text="+ vers la gauche, - vers la droite. Le panneau peut aussi être déplacé à la souris lorsque le mode curseur du HUD est actif." />
+    <text name="setting_fieldHud_offsetYPx" text="HUD champ : décalage Y (px)" />
+    <text name="tooltip_fieldHud_offsetYPx" text="+ vers le haut, - vers le bas. Le panneau peut aussi être déplacé à la souris lorsque le mode curseur du HUD est actif." />
+    <text name="setting_fieldHud_resetPos" text="Réinitialiser la position du HUD champ" />
+    <text name="tooltip_fieldHud_resetPos" text="Rétablit la position par défaut du HUD de risque d'enlisement." />
+    <text name="setting_hud_dragMode" text="Déplacer le HUD à la souris" />
+    <text name="tooltip_hud_dragMode" text="Active le déplacement temporaire du HUD à la souris. Fermez le menu, puis faites glisser le panneau avec la souris." />
+<text name="menu_SoilDryingTuner_TITLE" text="Humidité et assèchement du sol" />
+    <text name="setting_sdt_enabled" text="Utiliser les réglages d'humidité et d'assèchement du sol" />
+    <text name="tooltip_sdt_enabled" text="Si cette option est désactivée, le jeu utilise ses réglages d'origine pour l'humidification et l'assèchement du sol." />
+    <text name="setting_sdt_showAdvancedSettings" text="Afficher les réglages avancés de séchage" />
+    <text name="tooltip_sdt_showAdvancedSettings" text="Affiche ou masque les paramètres détaillés d’humidité et de séchage du sol. Seule la disposition de votre menu de réglages est modifiée." />
+    <text name="setting_sdt_dryDurationMul" text="Durée d'assèchement après la pluie" />
+    <text name="tooltip_sdt_dryDurationMul" text="Multiplicateur de la durée d'assèchement du sol. Plus la valeur est élevée, plus l'humidité disparaît lentement après la pluie." />
+    <text name="setting_sdt_wetDurationMul" text="Durée d'humidification par la pluie" />
+    <text name="tooltip_sdt_wetDurationMul" text="Multiplicateur de la durée nécessaire pour humidifier le sol. Plus la valeur est élevée, plus le sol s'humidifie lentement." />
+    <text name="setting_sdt_enableDynamic" text="Assèchement dynamique" />
+    <text name="tooltip_sdt_enableDynamic" text="Si cette option est activée, l'assèchement du sol dépend également de la température et de la couverture nuageuse." />
+    <text name="setting_sdt_coldTemp" text="Température basse (°C)" />
+    <text name="tooltip_sdt_coldTemp" text="En dessous de cette température, l'assèchement du sol commence à ralentir sensiblement." />
+    <text name="setting_sdt_warmTemp" text="Température élevée (°C)" />
+    <text name="tooltip_sdt_warmTemp" text="Au-dessus de cette température, le ralentissement supplémentaire de l'assèchement disparaît presque entièrement." />
+    <text name="setting_sdt_coldDryExtraMul" text="Ralentissement par temps froid" />
+    <text name="tooltip_sdt_coldDryExtraMul" text="Détermine dans quelle mesure le froid ralentit davantage l'assèchement." />
+    <text name="setting_sdt_cloudyFrom" text="Nuages : début de l'effet" />
+    <text name="tooltip_sdt_cloudyFrom" text="Niveau de couverture nuageuse à partir duquel l'assèchement commence à ralentir davantage." />
+    <text name="setting_sdt_cloudyTo" text="Nuages : effet maximal" />
+    <text name="tooltip_sdt_cloudyTo" text="Niveau de couverture nuageuse auquel le ralentissement maximal de l'assèchement est atteint." />
+    <text name="setting_sdt_cloudDryExtraMul" text="Ralentissement dû aux nuages" />
+    <text name="tooltip_sdt_cloudDryExtraMul" text="Intensité du ralentissement supplémentaire de l'assèchement dû à la couverture nuageuse." />
+    <text name="setting_sdt_maxTotalExtraMul" text="Ralentissement total maximal" />
+    <text name="tooltip_sdt_maxTotalExtraMul" text="Limite supérieure du ralentissement total de l'assèchement dû aux facteurs dynamiques." />
+    <text name="setting_sdt_dynamicWetnessThreshold" text="Seuil d'humidité dynamique" />
+    <text name="tooltip_sdt_dynamicWetnessThreshold" text="Humidité minimale à partir de laquelle les calculs d'assèchement dynamique sont activés." />
+
+    <text name="mudsys_mapOverviewWetness" text="HUMIDITÉ DU SOL" />
+    <text name="mudsys_mapWetnessDry" text="Sec (0–20%)" />
+    <text name="mudsys_mapWetnessSlight" text="Légèrement humide (20–40%)" />
+    <text name="mudsys_mapWetnessMedium" text="Humide (40–60%)" />
+    <text name="mudsys_mapWetnessWet" text="Mouillé (60–80%)" />
+    <text name="mudsys_mapWetnessSaturated" text="Saturé d’eau (80–100%)" />
+    <text name="mudsys_vmt_conflict_text" text="FS25_VisualMudTracks a été détecté. Les deux mods contrôlent les mêmes paramètres physiques du jeu : pression des pneus, adhérence, enfoncement des roues et enlisement. Leur utilisation conjointe n’est pas prise en charge et peut entraîner une double application de la physique, un comportement instable des véhicules et d’autres problèmes. Désactivez l’un des deux mods pour éviter ces problèmes." />
+    <text name="mudsys_vmt_conflict_ok" text="OK" />
+    
+    
+
+    <text name="setting_flw_radiusEffectStrength" text="Effet local sur le rayon des roues" />
+    <text name="tooltip_flw_radiusEffectStrength" text="Intensité supplémentaire de l'enfoncement des roues liée à l'humidité locale. Une valeur élevée accentue la réduction du rayon des roues dans les zones basses humides." />
+    <text name="setting_turf_enabled" text="Dégradation du gazon" />
+    <text name="tooltip_turf_enabled" text="Un patinage prolongé ou un virage serré arrache l’herbe hors des champs et expose un sol cultivé. Les traces sont sauvegardées ; désactiver empêche de nouveaux dégâts." />
+    <text name="setting_flw_waterFreezingEnabled" text="Gel de l’eau" />
+    <text name="tooltip_flw_waterFreezingEnabled" text="Par temps de gel, les flaques et les plans d’eau gèlent et l’eau des ornières disparaît. Désactivez cette option pour faire fondre la glace et garder l’eau liquide même par temps de gel." />
+    <text name="setting_flw_puddlesEnabled" text="Flaques dans les creux" />
+    <text name="tooltip_flw_puddlesEnabled" text="Flaques dans les creux fermés. Humidité locale active : ruissellement et infiltration complets. Sinon : capacité de 25% et séchage trois fois plus rapide. Désactiver masque les flaques et suspend le calcul." />
+    <text name="setting_flw_rutPuddlesEnabled" text="Eau dans les ornières sur boue peinte" />
+    <text name="setting_flw_fieldRutPuddlesEnabled" text="Eau dans les ornières des champs" />
+    <text name="setting_flw_fieldRutMode" text="Mode des ornières des champs" />
+    <text name="setting_flw_fieldRutRadius" text="Rayon autour des flaques (m)" />
+    <text name="mudsys_rutMode_near" text="Près des flaques" />
+    <text name="mudsys_rutMode_field" text="Sur tout le champ" />
+    <text name="tooltip_flw_rutPuddlesEnabled" text="Les ornières sur boue peinte fonctionnent indépendamment des flaques en terrain bas." />
+    <text name="tooltip_flw_fieldRutPuddlesEnabled" text="Active l’eau dans les ornières des champs." />
+    <text name="tooltip_flw_fieldRutMode" text="Choisit entre près des flaques et sur tout le champ." />
+    <text name="tooltip_flw_fieldRutRadius" text="Rayon par temps sec. La pluie étend la zone." />
+    <text name="setting_flw_wheelSprayEnabled" text="Éclaboussures des roues" />
+    <text name="tooltip_flw_wheelSprayEnabled" text="Affiche les éclaboussures dans les flaques et les ornières remplies d’eau. Les vagues et l’humidité des pneus restent inchangées. Réglage personnel." />
+    <text name="setting_flw_puddleDrawDistance" text="Distance d’affichage des flaques (m)" />
+    <text name="tooltip_flw_puddleDrawDistance" text="Distance de l’eau et de la glace : 80–400 m. Par défaut : 160 m. Les surfaces sont préchargées. Une distance supérieure augmente la charge GPU et mémoire. Réglage graphique personnel." />
+      <!-- Loaded water mod compatibility warnings -->
+    <text name="mudsys_water_conflict_text" text="%s détecté (chargé sous le nom : %s). Ce mod est incompatible avec Mud System Physics ; leur utilisation simultanée est déconseillée. Désactivez le mod détecté dans la liste des mods de cette sauvegarde, puis rechargez-la afin d’éviter les conflits liés à l’eau, à l’humidité et au comportement des véhicules. Si vous choisissez OK, cet avertissement réapparaîtra dans 4 minutes." />
+    <text name="mudsys_water_conflict_reminder" text="Rappel : le mod détecté est toujours actif." />
+      <text name="mudsys_rtw_conflict_text" text="%s détecté (chargé sous le nom : %s). Son utilisation avec Mud System Physics n’est ni prise en charge ni recommandée. Nous conseillons de désactiver et supprimer RealTireWear et d’utiliser Reifenverschleiss (Real Physics - Tire Wear) de duestereLegende. Rechargez la sauvegarde après modification de la liste des mods. Si vous choisissez OK, cet avertissement réapparaîtra dans 4 minutes." />
+    <text name="menu_MudSystemGrip_TITLE" text="Adhérence et patinage" />
+    <text name="setting_mp_warmRainGripLossScale" text="Pluie en saison chaude (%)" />
+    <text name="setting_mp_winterRainGripLossScale" text="Pluie en hiver (%)" />
+    <text name="setting_mp_snowGripLossScale" text="Couche de neige (%)" />
+    <text name="setting_mp_fallingSnowContactScale" text="Chute de neige (%)" />
+    <text name="setting_fg_crawlerMudGripMul" text="Adhérence des chenilles dans la boue" />
+    
+    <text name="tooltip_mp_warmRainGripLossScale" text="Part de la perte appliquée. 0% rétablit l’adhérence sur sol sec, 100% applique la perte totale." />
+    <text name="tooltip_mp_winterRainGripLossScale" text="Part de la perte appliquée. 0% rétablit l’adhérence sur sol sec, 100% applique la perte totale." />
+    <text name="tooltip_mp_snowGripLossScale" text="Part de la perte appliquée. 0% rétablit l’adhérence sur sol sec, 100% applique la perte totale." />
+    <text name="tooltip_mp_fallingSnowContactScale" text="Part de l’effet de la couche de neige pendant les chutes sur un sol découvert." />
+    <text name="tooltip_fg_crawlerMudGripMul" text="Multiplicateur d’adhérence des chenilles dans la boue des champs." />
+    
+    <text name="setting_mp_drySlipPercent" text="Sec" />
+    <text name="tooltip_mp_drySlipPercent" text="0% de patinage minimum, 50% standard, 100% maximum." />
+    <text name="setting_mp_rainSlipPercent" text="Pluie" />
+    <text name="tooltip_mp_rainSlipPercent" text="0% de patinage minimum, 50% standard, 100% maximum." />
+    <text name="setting_mp_snowSlipPercent" text="Neige" />
+    <text name="tooltip_mp_snowSlipPercent" text="0% de patinage minimum, 50% standard, 100% maximum." />
+    <text name="bmp_ttd_conflict_single" text="Tractor Terrain Dynamics est incompatible avec Mud System Physics. Les deux mods modifient l’enfoncement des roues et l’adhérence. Désactivez l’un des mods et rechargez la partie." />
+    <text name="bmp_ttd_conflict_both" text="Tractor Terrain Dynamics est incompatible avec Mud System Physics et Wheel Replacement. Les mods modifient le rayon des roues et l’adhérence. Désactivez Tractor Terrain Dynamics ou les deux autres mods, puis rechargez la partie." />
+    <text name="bmp_realmud_conflict_single" text="Real Mud est incompatible avec Mud System Physics. Les mods modifient le rayon des roues et l’adhérence. Désactivez l’un des mods et rechargez la partie." />
+    <text name="bmp_realmud_conflict_both" text="Real Mud est incompatible avec Mud System Physics et Wheel Replacement. Les mods modifient le rayon des roues et l’adhérence. Désactivez Real Mud ou les deux autres mods, puis rechargez la partie." />
+    <text name="mudsys_dialog_hide" text="Ne plus afficher" />
+    <text name="bmp_alive_terrain_bridge" text="La passerelle de compatibilité avec Alive Terrain est active. Mud System Physics gère l’enfoncement et l’adhérence des roues. Alive Terrain gère la déformation du sol, le remorquage et le dépannage." />
+    <text name="bmp_alive_terrain_conflict_single" text="Alive Terrain (Realistic Mud Deformation) est incompatible avec Mud System Physics. Les deux mods modifient l’enfoncement et l’adhérence des roues. Désactivez l’un des mods et rechargez la partie." />
+    <text name="bmp_alive_terrain_conflict_both" text="Alive Terrain (Realistic Mud Deformation) est incompatible avec Mud System Physics et peut perturber le réglage de la pression des pneus dans Wheel Replacement. Désactivez Alive Terrain et rechargez la partie." />
+    <text name="bmp_deep_mud_ruts_conflict_single" text="Deep Mud Ruts est incompatible avec Mud System Physics. Deep Mud Ruts modifie la déformation du terrain utilisée pour simuler la boue et les ornières remplies d’eau. Désactivez l’un des mods et rechargez la partie." />
+    <text name="bmp_deep_mud_ruts_conflict_both" text="Deep Mud Ruts est incompatible avec Mud System Physics et Wheel Replacement. Les mods peuvent influer sur la profondeur des ornières et leur remplissage en eau. Désactivez Deep Mud Ruts ou les deux autres mods, puis rechargez la partie." />
+  </texts>
+    
+</l10n>
+

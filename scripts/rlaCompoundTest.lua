@@ -115,7 +115,7 @@ function RLA:onLoadFinished()
     local collisionNode = createPlaneShapeFrom2DContour(
         TEST_COLLISION_NAME,
         contour,
-        true
+        false
     )
 
     if collisionNode == nil or collisionNode == 0 then

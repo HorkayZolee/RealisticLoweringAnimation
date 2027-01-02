@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="mudField.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.11"/>
+  </Asset>
+
+  <Files>
+    <File fileId="4" filename="$data/shaders/psColorShader.xml"/>
+    <File fileId="1" filename="mud_diffuse.dds"/>
+    <File fileId="2" filename="mud_normal.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="blank_mat" materialId="5" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="mud_mat" materialId="6" specularColor="0.489608 1 0" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <CustomParameter name="psColor" value="0.017 0.012 0.006 0"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="mudField.i3d.shapes">
+  </Shapes>
+
+
+  <Dynamics>
+    <ParticleSystem name="mudEmitter" dynamicId="1" type="sprite" rate="0.96" lifespan="600" maxCount="800" speed="0.0028" speedRandom="0.00025" tangentSpeed="0.08" normalSpeed="1" emitterShapeVelocityScale="0" damping="0.976" spriteScaleX="0.25" spriteScaleY="0.25" spriteScaleXGain="0.0001" spriteScaleYGain="0.0001" blendFactor="1" blendInFactor="0" blendOutFactor="0.924731" randomInitRotation="true" deltaRotateMax="0.00314159" textureAtlasSizeX="16" textureAtlasSizeY="4">
+      <Gravity force="0 -1.25 0"/>
+    </ParticleSystem>
+  </Dynamics>
+
+  <Scene>
+    <Dynamic name="mudEmitter" rotation="45 0 0" scale="0.35 0.5 0.5" dynamicId="1" emitterShapeNodeId="13" clipDistance="50" nodeId="12" castsShadows="false" receiveShadows="false" distanceBlending="false" materialIds="6">
+      <Shape name="emitShape" shapeId="2" nodeId="13" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="5"/>
+    </Dynamic>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="12">
+      <Attribute name="useWorldSpace" type="boolean" value="false"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

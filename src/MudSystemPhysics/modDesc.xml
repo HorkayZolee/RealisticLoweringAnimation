@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="105" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+	<author>BMP</author>
+	<!-- Contributors
+		- RMG (иконки hud от RMG)
+		- iguana32 (Итальянский перевод)
+		- perec23, ZENT (Венгерский перевод)
+		- sasha007 (Украинский перевод)
+		- Duch33 (Польский перевод)
+		- Mapo (Чешкский перевод)
+		- xXTennesieXx (Французкий перевод)
+		- AmaiShark (китайский Упрощенный)
+	-->
+	<version>1.4.7.1</version>
+	<title>
+		<en>Mud System Physics</en>
+		<ru>Mud System Physics</ru>
+	</title>
+
+	<l10n filenamePrefix="l10n/l10n" />
+
+	<actions>
+		<action name="MUDSYS_TOGGLE_MOUSE_MODE" />
+	</actions>
+  
+<description>
+  <ru>
+<![CDATA[
+Реалистичная система грязи и поведения почвы. Динамическая влажность, слои грунта и настраиваемая физика. Влияние на сцепление техники, пробуксовку и проходимость. Поддержка пользовательских настроек, HUD и многопользовательской синхронизации.
+]]>
+  </ru>
+
+  <en>
+<![CDATA[
+Realistic mud and soil behavior system. Dynamic moisture, ground layers, and configurable physics. Affects vehicle traction, slipping, and mobility. Includes custom settings, HUD support, and multiplayer synchronization.
+]]>
+  </en>
+
+  <de>
+<![CDATA[
+Realistisches Schlamm- und Bodensystem. Dynamische Feuchtigkeit, Bodenschichten und anpassbare Physik. Beeinflusst Traktion, Durchdrehen und Fahrverhalten von Fahrzeugen. Mit benutzerdefinierten Einstellungen, HUD-Unterstützung und Multiplayer-Synchronisation.
+]]>
+  </de>
+
+  <fr>
+<![CDATA[
+Système réaliste de boue et de sol. Humidité dynamique, couches de terrain et physique configurable. Influence l’adhérence, le patinage et la mobilité des véhicules. Inclut des paramètres personnalisés, un HUD et la synchronisation multijoueur.
+]]>
+  </fr>
+</description>
+
+
+	<iconFilename>icon.dds</iconFilename>
+	<multiplayer supported="true"/>
+	<extraSourceFiles>
+
+		<sourceFile filename="scripts/events/MudSystemSettingsSyncEvent.lua"/>
+		<sourceFile filename="scripts/events/MudExtraParticleEvent.lua"/>
+		<sourceFile filename="scripts/events/TurfDamageEvent.lua"/>
+		<sourceFile filename="scripts/events/LocalPuddleStateEvent.lua"/>
+		<sourceFile filename="scripts/ExtraParticlePresets.lua"/>
+		<sourceFile filename="scripts/WheelLoadSystem.lua"/>
+		<sourceFile filename="scripts/DrivePhysicsCoordinator.lua"/>
+		<sourceFile filename="scripts/MudWheelUpdate.lua"/>
+		<sourceFile filename="scripts/MudTerramechanicsModel.lua"/>
+		<sourceFile filename="scripts/WheelDirtAddon.lua"/>
+		<sourceFile filename="scripts/MudPhysics.lua"/>
+		<sourceFile filename="scripts/MudWetnessHUD.lua"/>
+		<sourceFile filename="scripts/FieldLocalWetnessLayer.lua"/>
+		<sourceFile filename="scripts/FieldLocalWetness.lua"/>
+		<sourceFile filename="scripts/LocalPuddleSystem.lua"/>
+		<sourceFile filename="scripts/LocalPuddleVisuals.lua"/>
+		<sourceFile filename="scripts/LocalPuddleRuts.lua"/>
+		<sourceFile filename="scripts/LocalPuddleIce.lua"/>
+		<sourceFile filename="scripts/MapWaterIce.lua"/>
+		<sourceFile filename="scripts/MapIceSupport.lua"/>
+		<sourceFile filename="scripts/FieldGroundMudPhysics.lua"/>
+		<sourceFile filename="scripts/TurfDamageSystem.lua"/>
+		<sourceFile filename="scripts/WheelMudShedding.lua"/>
+		<sourceFile filename="scripts/MudSystemSettings.lua"/>
+		<sourceFile filename="scripts/FieldWetnessMapFrame.lua"/>
+		<sourceFile filename="scripts/MudSystemDialogQueue.lua"/>
+		<sourceFile filename="scripts/AliveTerrainBridge.lua"/>
+		<sourceFile filename="scripts/TractorTerrainDynamicsConflictDialog.lua"/>
+		<sourceFile filename="scripts/VisualMudTracksConflictDialog.lua"/>
+		<sourceFile filename="scripts/WaterModsConflictDialog.lua"/>
+		
+		<sourceFile filename="scripts/SoilDryingTuner.lua"/>
+		<sourceFile filename="scripts/MudSystemVehicleLifecycle.lua"/>
+				
+		<!-- <sourceFile filename="scripts/othersDebug/MudPhysicsConsole.lua"/> -->
+		
+
+		
+	</extraSourceFiles>
+  
+	
+</modDesc>

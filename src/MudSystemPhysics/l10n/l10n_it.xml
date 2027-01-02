@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+  <texts>
+    <text name="menu_MudSystemPresets_TITLE" text="Preset" />
+    
+    <text name="menu_MudSystemGeneral_TITLE" text="Generale" />
+    <text name="setting_mudsys_difficultyPreset" text="Preset difficoltà fango" />
+    <text name="tooltip_mudsys_difficultyPreset" text="Modifica solo la difficoltà fisica del fango: affondamento, resistenza, aderenza e rischio di impantanamento. Mantiene le impostazioni visive e del menu." />
+    <text name="mudsys_preset_easy" text="Facile" />
+    <text name="mudsys_preset_balanced" text="Bilanciato" />
+    <text name="mudsys_preset_hard" text="Realistico" />
+    <text name="mudsys_settings_nopermission" text="Solo il server o il gestore della fattoria può cambiare le impostazioni di Mud System Physics." />
+    <text name="mudsys_option_off" text="Disattivato" />
+    <text name="mudsys_option_on" text="Attivo" />
+
+<text name="setting_mp_freezeAllLayersInWinterEnable" text="Congelamento invernale del fango (disattiva tutti i livelli)" />
+	<text name="tooltip_mp_freezeAllLayersInWinterEnable" text="Se abilitato e la temperatura è sotto la soglia — fango/strati bagnati/spruzzi non reagiscono all'umidità (come ghiaccio/neve)." />
+
+	<text name="setting_mp_freezeAllLayersTempC" text="Temperatura di congelamento (°C)" />
+	<text name="tooltip_mp_freezeAllLayersTempC" text="Sotto questa temperatura si attiva il congelamento invernale (predefinito -1°C)." />
+
+	<text name="setting_fg_freezeAllLayersInWinterEnable" text="Congelamento invernale del fango (campi)" />
+	<text name="tooltip_fg_freezeAllLayersInWinterEnable" text="Se abilitato e la temperatura è sotto la soglia — il fango nei campi e le sue particelle non reagiscono all'umidità (come ghiaccio/neve)." />
+
+	<text name="setting_fg_freezeAllLayersTempC" text="Soglia di congelamento (°C) (campi)" />
+	<text name="tooltip_fg_freezeAllLayersTempC" text="Sotto questa temperatura si attiva il congelamento invernale (predefinito -1°C)." />
+
+    <text name="menu_MudSystemPhysics_TITLE" text="Fango (Pennello)" />
+    <text name="menu_FieldGroundMudPhysics_TITLE" text="Fango nei Campi" />
+
+    <text name="setting_mp_enabled" text="Fango pennello terreno: abilitato" />
+    <text name="tooltip_mp_enabled" text="Abilita/disabilita completamente il fango creato col pennello terreno" />
+    <text name="setting_mp_showAdvancedSettings" text="Mostra impostazioni avanzate del fango" />
+    <text name="tooltip_mp_showAdvancedSettings" text="Mostra o nasconde i parametri dettagliati del fango del terreno. Modifica soltanto la disposizione del menu delle impostazioni." />
+
+    <text name="setting_mp_freezeMudByTempEnable" text="Congelamento fango per temperatura" />
+    <text name="tooltip_mp_freezeMudByTempEnable" text="Se abilitato, il comportamento del fango cambia a temperature sotto zero" />
+
+    <text name="setting_mp_extraWheelSinkEnable" text="Affondamento extra ruote" />
+    <text name="tooltip_mp_extraWheelSinkEnable" text="Riduzione aggiuntiva del raggio della ruota nel fango" />
+
+    <text name="setting_mp_permaStuckEnable" text="Blocco permanente" />
+    <text name="tooltip_mp_permaStuckEnable" text="Permette di rimanere completamente bloccati nel fango profondo" />
+
+    <text name="setting_mp_motorLoadEnable" text="Carico motore" />
+    <text name="tooltip_mp_motorLoadEnable" text="Aggiunge perdita di trazione/carico motore guidando nel fango" />
+
+    <text name="setting_mp_particlesEnable" text="Particelle (base)" />
+    <text name="tooltip_mp_particlesEnable" text="Abilita effetti base di fango/bagnato sulle ruote" />
+
+    <text name="setting_mp_extraParticlesEnable" text="Particelle (extra)" />
+    <text name="setting_mp_wheelMudSheddingEnable" text="Fango lanciato dalle ruote" />
+    <text name="tooltip_mp_wheelMudSheddingEnable" text="Le ruote in rotazione lanciano piccoli pezzi di fango finché la loro superficie lavabile è sporca." />
+    <text name="tooltip_mp_extraParticlesEnable" text="Abilita livello aggiuntivo di particelle" />
+    <text name="setting_mp_extraParticlesPreset" text="Preset particelle extra" />
+    <text name="tooltip_mp_extraParticlesPreset" text="Seleziona il preset di particelle di fango extra per il fango del terreno." />
+
+    <text name="setting_mp_dirtEnable" text="Sporcizia su veicolo" />
+    <text name="tooltip_mp_dirtEnable" text="Abilita l'accumulo di sporcizia sul veicolo" />
+	
+	<text name="setting_mp_useDIRTBrushes" text="Usa pennelli terreno DIRT" />
+	<text name="tooltip_mp_useDIRTBrushes" text="Se disattivato, i layer del terreno con nome DIRT vengono ignorati dal sistema MudPhysics (non saranno considerati fango)." />
+
+    <text name="setting_mp_wheelBrakeEnable" text="Frenata viscosa ruote" />
+    <text name="tooltip_mp_wheelBrakeEnable" text="Aggiunge resistenza/frenata alle ruote nel fango" />
+
+    <text name="setting_mp_winterSlipMul" text="Moltiplicatore slittamento invernale" />
+    <text name="tooltip_mp_winterSlipMul" text="0..1: moltiplicatore slittamento per fango ghiacciato/invernale" />
+
+    <text name="setting_mp_normalSlipMul" text="Moltiplicatore slittamento normale" />
+    <text name="tooltip_mp_normalSlipMul" text="0..1: moltiplicatore slittamento in condizioni normali" />
+
+    <text name="setting_mp_sinkInSpeed" text="Velocità affondamento" />
+    <text name="tooltip_mp_sinkInSpeed" text="0..10: quanto velocemente le ruote affondano nel fango" />
+
+    <text name="setting_mp_sinkOutSpeed" text="Velocità recupero" />
+    <text name="tooltip_mp_sinkOutSpeed" text="0..10: quanto velocemente le ruote recuperano dopo il fango" />
+    <text name="setting_mp_widthBonusEnable" text="Bonus larghezza ruota" />
+    <text name="tooltip_mp_widthBonusEnable" text="Se abilitato: le ruote più larghe si impantanano meno in MudPhysics." />
+    <text name="setting_mp_widthBonusRefWidth" text="Larghezza ruota di riferimento" />
+    <text name="tooltip_mp_widthBonusRefWidth" text="Larghezza ruota in metri da cui inizia il bonus larghezza." />
+    <text name="setting_mp_widthBonusStrength" text="Intensità bonus larghezza" />
+    <text name="tooltip_mp_widthBonusStrength" text="Quanto le ruote più larghe riducono l'impantanamento nel fango." />
+    <text name="setting_mp_widthBonusMax" text="Bonus larghezza max" />
+    <text name="tooltip_mp_widthBonusMax" text="Limite superiore del bonus dovuto alla larghezza della ruota (0..1)." />
+
+    <text name="setting_mp_radiusMinFactor" text="Raggio min. ruota" />
+    <text name="tooltip_mp_radiusMinFactor" text="0..1: fattore raggio minimo ruota (profondità affondamento)" />
+
+    <text name="setting_mp_emitMultWetMud" text="Particelle: Emissione" />
+    <text name="tooltip_mp_emitMultWetMud" text="0..50: moltiplicatore quantità particelle su fango bagnato. (Particelle Vanilla)" />
+
+    <text name="setting_mp_sizeMultWetMud" text="Particelle: Dimensione" />
+    <text name="tooltip_mp_sizeMultWetMud" text="0..50: moltiplicatore dimensione particelle su fango bagnato. (Particelle Vanilla)" />
+
+    <text name="setting_mp_speedMultWetMud" text="Particelle: Velocità" />
+    <text name="tooltip_mp_speedMultWetMud" text="0..50: moltiplicatore velocità particelle su fango bagnato. (Particelle Vanilla)" />
+
+    <text name="setting_mp_wheelBrakeBase" text="Frenata: base" />
+    <text name="tooltip_mp_wheelBrakeBase" text="0..15: resistenza base (viscosità)" />
+
+    <text name="setting_mp_wheelBrakeFromSink" text="Frenata: da affondamento" />
+    <text name="tooltip_mp_wheelBrakeFromSink" text="0..15: resistenza aggiuntiva dalla profondità di affondamento" />
+
+    <text name="setting_mp_wheelBrakeFromSlip" text="Frenata: da slittamento" />
+    <text name="tooltip_mp_wheelBrakeFromSlip" text="0..15: resistenza aggiuntiva dallo slittamento ruote" />
+
+    <text name="setting_fg_enabled" text="Abilitato" />
+    <text name="tooltip_fg_enabled" text="Abilita/disabilita completamente fisica del fango sui campi" />
+    <text name="setting_fg_showAdvancedSettings" text="Mostra impostazioni avanzate del fango nei campi" />
+    <text name="tooltip_fg_showAdvancedSettings" text="Mostra o nasconde i parametri dettagliati del fango nei campi. I profili del suolo sono controllati separatamente." />
+
+    <text name="setting_fg_motorLoadEnable" text="Carico motore" />
+    <text name="tooltip_fg_motorLoadEnable" text="Perdita di trazione/carico motore su terreni agricoli" />
+
+    <text name="setting_fg_wheelBrakeEnable" text="Frenata viscosa" />
+    <text name="tooltip_fg_wheelBrakeEnable" text="Resistenza ruote sui campi" />
+
+    <text name="setting_fg_extraParticlesEnable" text="Particelle extra" />
+    <text name="tooltip_fg_extraParticlesEnable" text="Particelle di fango aggiuntive sui campi" />
+    <text name="setting_fg_extraParticlesPreset" text="Preset particelle campi" />
+    <text name="tooltip_fg_extraParticlesPreset" text="Seleziona il preset di particelle di fango extra per i campi." />
+
+    <text name="setting_fg_dirtEnable" text="Sporcizia su veicolo" />
+    <text name="tooltip_fg_dirtEnable" text="Accumulo sporcizia veicolo lavorando sui campi" />
+
+    <text name="setting_fg_radiusMinFactor" text="Raggio min. ruota" />
+    <text name="tooltip_fg_radiusMinFactor" text="0..1: fattore raggio minimo ruota sui campi" />
+    <text name="setting_fg_widthBonusEnable" text="Bonus larghezza ruota" />
+    <text name="tooltip_fg_widthBonusEnable" text="Se abilitato: le ruote più larghe si impantanano meno nei campi." />
+    <text name="setting_fg_widthBonusRefWidth" text="Larghezza ruota di riferimento" />
+    <text name="tooltip_fg_widthBonusRefWidth" text="Larghezza ruota in metri da cui inizia il bonus larghezza nei campi." />
+    <text name="setting_fg_widthBonusStrength" text="Intensità bonus larghezza" />
+    <text name="tooltip_fg_widthBonusStrength" text="Quanto le ruote più larghe riducono l'impantanamento nei campi." />
+    <text name="setting_fg_widthBonusMax" text="Bonus larghezza max" />
+    <text name="tooltip_fg_widthBonusMax" text="Limite superiore del bonus dovuto alla larghezza della ruota nei campi (0..1)." />
+
+    <text name="setting_fg_wheelBrakeBase" text="Frenata: base" />
+    <text name="tooltip_fg_wheelBrakeBase" text="0..15: resistenza base sui campi" />
+
+    <text name="setting_fg_wheelBrakeFromSink" text="Frenata: da affondamento" />
+    <text name="tooltip_fg_wheelBrakeFromSink" text="0..15: resistenza aggiuntiva da profondità affondamento sui campi" />
+
+    <text name="setting_fg_wheelBrakeFromSlip" text="Frenata: da slittamento" />
+    <text name="tooltip_fg_wheelBrakeFromSlip" text="0..15: resistenza aggiuntiva da slittamento ruote sui campi" />
+
+    <text name="setting_mp_winterSlipEnable" text="Slittamento invernale (per temp.)" />
+    <text name="tooltip_mp_winterSlipEnable" text="Se abilitato: sotto la soglia di temperatura, applica moltiplicatore trazione invernale." />
+
+    <text name="setting_mp_winterSlipTempC" text="Soglia slittamento invernale (°C)" />
+    <text name="tooltip_mp_winterSlipTempC" text="Temperatura sotto la quale si attiva lo slittamento invernale." />
+
+    <text name="setting_mp_normalSlipEnable" text="Slittamento normale" />
+    <text name="tooltip_mp_normalSlipEnable" text="Se abilitato: applica moltiplicatore trazione in condizioni normali (no inverno/no pioggia)." />
+
+    <text name="setting_mp_rainSlipEnable" text="Slittamento pioggia" />
+    <text name="tooltip_mp_rainSlipEnable" text="Se abilitato: con umidità/pioggia sufficiente, applica moltiplicatore trazione." />
+
+    <text name="setting_mp_rainSlipWetnessMin" text="Slittamento pioggia: umidità min." />
+    <text name="tooltip_mp_rainSlipWetnessMin" text="A quale livello di umidità inizia l'effetto slittamento pioggia." />
+
+    <text name="setting_mp_rainSlipMul" text="Slittamento pioggia: moltiplicatore" />
+    <text name="tooltip_mp_rainSlipMul" text="Moltiplicatore trazione con pioggia/umidità moderata. Più basso = più scivoloso." />
+
+    <text name="setting_mp_rainSlipMaxMul" text="Slittamento pioggia: moltiplicatore max" />
+    <text name="tooltip_mp_rainSlipMaxMul" text="Moltiplicatore trazione minimo con pioggia forte (effetto massimo)." />
+
+    <text name="setting_mp_permaStuckChanceOnStruggle" text="Probabilità blocco permanente sotto sforzo (%)" />
+    <text name="tooltip_mp_permaStuckChanceOnStruggle" text="Probabilità al secondo di bloccarsi permanentemente quando le ruote slittano e si cerca di uscire. (Meglio non toccare, altrimenti potrebbe diventare troppo difficile)" />
+
+    <text name="setting_mp_mudVarStrength" text="Variazione fango: intensità" />
+    <text name="tooltip_mp_mudVarStrength" text="0 = fango uguale ovunque, 1 = chiazze molto diverse." />
+
+    <text name="setting_mp_mudVarCell" text="Variazione fango: dimensione chiazza (m)" />
+    <text name="tooltip_mp_mudVarCell" text="Dimensione chiazza in metri. Più alto = chiazze più grandi." />
+
+    <text name="setting_mp_mudBobAmp" text="Oscillazione profondità: ampiezza" />
+    <text name="tooltip_mp_mudBobAmp" text="Quanto fortemente il fango affonda e rilascia." />
+
+    <text name="setting_mp_extraParticleOnlyWetMud" text="Particelle extra: solo in fango bagnato" />
+    <text name="tooltip_mp_extraParticleOnlyWetMud" text="Se abilitato: il secondo livello di particelle è attivo solo se il fango è bagnato." />
+
+    <text name="setting_mp_extraParticleOffsetY" text="Particelle extra: offset Y" />
+    <text name="tooltip_mp_extraParticleOffsetY" text="Offset verticale del livello particelle extra (metri)." />
+
+    <text name="setting_mp_dirtMinEffMud" text="Accumulo sporco: efficacia fango min." />
+    <text name="tooltip_mp_dirtMinEffMud" text="Sotto questo valore il fango si attacca a malapena." />
+
+    <text name="setting_mp_dirtWetnessMin" text="Accumulo sporco: umidità min." />
+    <text name="tooltip_mp_dirtWetnessMin" text="Umidità minima per far attaccare il fango." />
+
+    <text name="setting_mp_dirtBodyPerSec" text="Sporco carrozzeria al secondo" />
+    <text name="tooltip_mp_dirtBodyPerSec" text="Velocità accumulo sporco carrozzeria al secondo con fango massimo." />
+
+    <text name="setting_fg_radiusSinkEnable" text="Campi: riduzione raggio ruota" />
+    <text name="tooltip_fg_radiusSinkEnable" text="Se abilitato: la ruota affonda visivamente/fisicamente nel fango (il raggio diminuisce)." />
+
+    <text name="setting_fg_radiusSinkInSpeed" text="Campi: velocità affondamento" />
+    <text name="tooltip_fg_radiusSinkInSpeed" text="Quanto velocemente la ruota riduce il raggio (affonda)." />
+
+    <text name="setting_fg_radiusSinkOutSpeed" text="Campi: velocità recupero" />
+    <text name="tooltip_fg_radiusSinkOutSpeed" text="Quanto velocemente la ruota recupera il raggio (esce)." />
+
+    <text name="setting_fg_eraseFoliageOnlyFields" text="Danni alle colture: solo sui campi" />
+    <text name="tooltip_fg_eraseFoliageOnlyFields" text="Se abilitato, le colture vengono danneggiate solo nelle aree che il gioco rileva come campi." />
+
+    <text name="setting_fg_slipMinMul" text="Campi: moltiplicatore trazione min." />
+    <text name="tooltip_fg_slipMinMul" text="Limite inferiore moltiplicatore trazione. Più basso = più slittamento." />
+
+    <text name="setting_fg_slipMaxMul" text="Campi: moltiplicatore trazione max." />
+    <text name="tooltip_fg_slipMaxMul" text="Limite superiore moltiplicatore trazione." />
+
+    <text name="setting_fg_dirtMinEffMud" text="Campi: accumulo sporco - fango min." />
+    <text name="tooltip_fg_dirtMinEffMud" text="Sotto questo valore l'accumulo di sporco avviene raramente." />
+
+    <text name="setting_fg_dirtWetnessMin" text="Campi: accumulo sporco - umidità min." />
+    <text name="tooltip_fg_dirtWetnessMin" text="Umidità minima affinché il fango si attacchi sui campi." />
+
+    <text name="setting_fg_dirtBodyPerSec" text="Campi: sporco carrozzeria al secondo" />
+    <text name="tooltip_fg_dirtBodyPerSec" text="Velocità accumulo sporco carrozzeria al secondo." />
+
+    <text name="setting_fg_eraseFruitEnable" text="Danni alle colture sotto le ruote" />
+    <text name="tooltip_fg_eraseFruitEnable" text="Danneggia le colture sotto le ruote nel fango tramite il sistema standard di danno alle colture, come gli animali infestanti." />
+
+    <text name="setting_mudsys_resetAll" text="Reimposta impostazioni Fisica Fango" />
+    <text name="tooltip_mudsys_resetAll" text="Reimposta tutti i parametri ai valori predefiniti dagli script (MudPhysics e FieldGroundMudPhysics)." />
+
+    <text name="mudsys_ui_resetAll" text="Reimposta impostazioni MudSystem" />
+    <text name="buttonText_mudsys_resetAll" text="Reimposta" />
+    <text name="mudsys_ui_resetTitle" text="Reimposta impostazioni" />
+    <text name="mudsys_ui_resetConfirm" text="Reimpostare MudSystem ai valori predefiniti?" />
+	
+	    <!-- HUD: icon preset -->
+    <text name="menu_MudHUD_TITLE" text="HUD: Icone di umidità" />
+
+    <text name="setting_hud_iconPreset" text="Preset icone HUD" />
+    <text name="tooltip_hud_iconPreset" text="Seleziona il set di icone (umidità/pioggia) per il mini-HUD" />
+
+    <text name="mudsys_iconPreset_standard" text="Standard" />
+    <text name="mudsys_iconPreset_rmg" text="Icone RMG" />
+    <text name="mudsys_iconPreset_custom" text="Icone personalizzate" />
+    <text name="mudsys_extraParticlePreset_standard" text="Standard" />
+    <text name="mudsys_extraParticlePreset_dark" text="Standard scuro" />
+    <text name="mudsys_extraParticlePreset_small" text="Particelle piccole" />
+    <text name="mudsys_extraParticlePreset_medium" text="Particelle medie" />
+    <text name="mudsys_extraParticlePreset_mediumHeavy" text="Particelle medie pesanti" />
+
+    <!-- HUD position -->
+    <text name="setting_hud_offsetXPx" text="Offset HUD X (px)" />
+    <text name="tooltip_hud_offsetXPx" text="+ sinistra, - destra (in pixel)" />
+
+    <text name="setting_hud_offsetYPx" text="Offset HUD Y (px)" />
+    <text name="tooltip_hud_offsetYPx" text="+ su, - giù (in pixel)" />
+
+    <text name="setting_hud_moveStep" text="Passo di spostamento HUD" />
+    <text name="tooltip_hud_moveStep" text="Passo di regolazione offset X/Y (in pixel)" />
+
+    <text name="setting_hud_resetPos" text="Reimposta posizione HUD" />
+    <text name="tooltip_hud_resetPos" text="Reimposta l’offset HUD ai valori predefiniti" />
+
+    <!-- HUD position preset -->
+    <text name="setting_hud_posPreset" text="Preset posizione HUD" />
+    <text name="tooltip_hud_posPreset" text="Applica coordinate di posizione HUD predefinite" />
+
+    <text name="mudsys_hudPosPreset_standard" text="Standard" />
+    <text name="mudsys_hudPosPreset_bottomLeft" text="Angolo in basso a sinistra" />
+    <text name="mudsys_hudPosPreset_topLeft" text="Angolo in alto a sinistra" />
+    <text name="mudsys_hudPosPreset_bottomRight" text="Angolo in basso a destra" />
+	
+	<!-- HUD: precipitation timer -->
+	<text name="setting_hud_showNextPrecipTimer" text="Mostra tempo alle precipitazioni" />
+	<text name="tooltip_hud_showNextPrecipTimer" text="Se attivo: Mostra il tempo fino alla prossima pioggia/neve accanto alle precipitazioni." />
+	<text name="setting_hud_showCurrentPrecipRemainingTimer" text="Mostra tempo residuo delle precipitazioni" />
+	<text name="tooltip_hud_showCurrentPrecipRemainingTimer" text="Se attivo: Durante le precipitazioni mostra quanto tempo resta prima del cambio di meteo." />
+
+	<!-- HUD: time units -->
+
+	<text name="mudhud_unit_h" text="h" />
+	<text name="mudhud_unit_m" text="m." />
+	
+	<!-- HUD: precipitation names -->
+	<text name="mudhud_precip_rain" text="Pioggia" />
+	<text name="mudhud_precip_snow" text="Neve" />
+	<text name="mudhud_precip_hail" text="Grandine" />
+	<text name="mudhud_precip_thunder" text="Temporale" />
+	
+	<text name="setting_fg_showFieldGroundProfiles" text="Mostra impostazioni aggiuntive dei profili del suolo" />
+	<text name="tooltip_fg_showFieldGroundProfiles" text="Abilita o nasconde le impostazioni aggiuntive dei profili del suolo. Le modifiche verranno applicate dopo il prossimo riavvio del gioco." />
+
+	<text name="setting_fg_permaStuckEnable" text="Campi: blocco permanente" />
+	<text name="tooltip_fg_permaStuckEnable" text="Se attivo: i veicoli possono rimanere bloccati in modo permanente nel fango dei campi." />
+
+    <text name="setting_fg_dirtColorUseSprayLayers" text="Colore adattivo dello sporco per strati di spargimento" />
+    <text name="tooltip_fg_dirtColorUseSprayLayers" text="Se attivo, il colore dello sporco nei campi si adatta a calce, fertilizzante, letame e liquame. Se disattivo, lo sporco resta sempre di normale colore fangoso." />
+  <text name="menu_FieldGroundProfiles_TITLE" text="Профили типов почвы" /><text name="menu_fgprof_01_TITLE" text="Профиль 01: StubbleTillage (стерня)" /><text name="menu_fgprof_02_TITLE" text="Профиль 02: Cultivated (культивировано)" /><text name="menu_fgprof_03_TITLE" text="Профиль 03: Seedbed (посевное ложе)" /><text name="menu_fgprof_04_TITLE" text="Профиль 04: Plowed (вспахано)" /><text name="menu_fgprof_05_TITLE" text="Профиль 05: RolledSeedbed (прикатывание)" /><text name="menu_fgprof_06_TITLE" text="Профиль 06: Ridge (гребни / грядки)" /><text name="menu_fgprof_07_TITLE" text="Профиль 07: Sown (посеяно)" /><text name="menu_fgprof_08_TITLE" text="Профиль 08: DirectSown (прямой посев)" /><text name="menu_fgprof_09_TITLE" text="Профиль 09: Planted (посажено)" /><text name="menu_fgprof_10_TITLE" text="Профиль 10: RidgeSown (посев по гребням)" /><text name="menu_fgprof_11_TITLE" text="Профиль 11: Rollerlines (следы прикатывателя / колеи)" /><text name="menu_fgprof_12_TITLE" text="Профиль 12: HarvestReady (готово к уборке)" /><text name="menu_fgprof_13_TITLE" text="Профиль 13: HarvestReadyO (готово к уборке алт. вар.)" /><text name="menu_fgprof_14_TITLE" text="Профиль 14: Grass (трава)" /><text name="menu_fgprof_15_TITLE" text="Профиль 15: GrassCut (скошенная трава)" /><text name="setting_fgp_mud" text="mud (базовая грязь / вязкость)" /><text name="tooltip_fgp_mud" text="Определяет базовую степень грязи и вязкости почвы для данного профиля (0..1)." /><text name="setting_fgp_wetMul" text="wetMul (влияние влажности)" /><text name="tooltip_fgp_wetMul" text="Насколько сильно влажность усиливает эффекты грязи и просадки." /><text name="setting_fgp_sinkMul" text="sinkMul (утопание колёс)" /><text name="tooltip_fgp_sinkMul" text="Множитель глубины просадки и утопания колёс в почве." /><text name="setting_fgp_brakeMul" text="brakeMul (торможение)" /><text name="tooltip_fgp_brakeMul" text="Насколько почва снижает или усиливает эффективность торможения." /><text name="setting_fgp_motorMul" text="motorMul (тяга двигателя)" /><text name="tooltip_fgp_motorMul" text="Множитель передаваемой тяги и мощности двигателя на колёса." /><text name="setting_fgp_radiusMinFactor" text="radiusMinFactor (минимальный радиус колеса)" /><text name="tooltip_fgp_radiusMinFactor" text="Минимально допустимый радиус колеса относительно базового значения (0..1)." /><text name="setting_fgp_dirtMul" text="dirtMul (загрязнение)" /><text name="tooltip_fgp_dirtMul" text="Интенсивность налипания грязи и загрязнения техники." /><text name="setting_fgp_slip" text="slip (проскальзывание)" /><text name="tooltip_fgp_slip" text="Коэффициент сцепления колёс с почвой (меньше — больше пробуксовка)." /><text name="setting_fgp_fxExtra" text="fxExtra (доп. эффекты)" /><text name="tooltip_fgp_fxExtra" text="Включает дополнительные визуальные эффекты грязи и частиц." /><text name="setting_fgp_permaStuck" text="permaStuck (постоянное застревание)" /><text name="tooltip_fgp_permaStuck" text="Позволяет технике застрять без автоматического восстановления." />
+    <!-- Added Mud System Physics keys -->
+    <text name="settingspage_title" text="Mud System Physics" />
+    <text name="menu_FieldLocalWetness_TITLE" text="Umidità locale dei campi" />
+    <text name="setting_flw_enabled" text="Umidità locale nelle zone basse" />
+    <text name="tooltip_flw_enabled" text="Se attiva, il fango del campo usa una griglia di umidità basata sul terreno. Nelle zone basse i veicoli affondano e si bloccano più spesso." />
+    <text name="setting_flw_effectStrength" text="Intensità dell’umidità locale" />
+    <text name="tooltip_flw_effectStrength" text="Determina quanto l’umidità locale sostituisce quella normale nel calcolo del fango in campo." />
+    <text name="setting_flw_cellSize" text="Dimensione delle celle di umidità" />
+    <text name="tooltip_flw_cellSize" text="Dimensione in metri delle celle del campo. Celle piccole offrono più dettaglio, quelle grandi richiedono meno risorse e danno variazioni più graduali." />
+    <text name="setting_flw_lowlandStrength" text="Ritenzione d’acqua nelle zone basse" />
+    <text name="tooltip_flw_lowlandStrength" text="Determina quanta acqua trattengono le zone basse dopo le precipitazioni." />
+    <text name="setting_flw_permaChanceMinWetness" text="Soglia di impantanamento nelle zone basse" />
+    <text name="tooltip_flw_permaChanceMinWetness" text="Umidità minima della cella oltre la quale aumenta il rischio di impantanamento." />
+    <text name="setting_flw_permaChanceStrength" text="Rischio di impantanamento nelle zone basse" />
+    <text name="tooltip_flw_permaChanceStrength" text="Moltiplicatore aggiuntivo del rischio di impantanamento nelle zone basse bagnate." />
+    <text name="setting_fieldHud_enabled" text="HUD rischio campo" />
+    <text name="tooltip_fieldHud_enabled" text="Mostra un riquadro spostabile con umidità del campo, fattore delle zone basse e rischio di impantanamento." />
+    <text name="setting_fieldHud_offsetXPx" text="HUD campo: offset X (px)" />
+    <text name="tooltip_fieldHud_offsetXPx" text="+ a sinistra, − a destra. Puoi anche trascinare il riquadro con il cursore dell’HUD attivo." />
+    <text name="setting_fieldHud_offsetYPx" text="HUD campo: offset Y (px)" />
+    <text name="tooltip_fieldHud_offsetYPx" text="+ in alto, − in basso. Puoi anche trascinare il riquadro con il cursore dell’HUD attivo." />
+    <text name="setting_fieldHud_resetPos" text="Reimposta posizione HUD campo" />
+    <text name="tooltip_fieldHud_resetPos" text="Ripristina la posizione predefinita dell’indicatore di rischio." />
+    <text name="setting_hud_dragMode" text="Trascina l’HUD con il mouse" />
+    <text name="tooltip_hud_dragMode" text="Attiva il trascinamento una sola volta. Chiudi il menu e trascina il riquadro con il mouse." />
+<text name="menu_SoilDryingTuner_TITLE" text="Umidità e asciugatura del terreno" />
+    <text name="setting_sdt_enabled" text="Usa impostazioni umidita e asciugatura del suolo" />
+    <text name="tooltip_sdt_enabled" text="Se disattivato, il gioco usa umidita e asciugatura standard del suolo senza regolazioni del mod." />
+    <text name="setting_sdt_showAdvancedSettings" text="Mostra impostazioni avanzate di asciugatura" />
+    <text name="tooltip_sdt_showAdvancedSettings" text="Mostra o nasconde i parametri dettagliati di umidità e asciugatura del suolo. Modifica soltanto la disposizione del menu delle impostazioni." />
+    <text name="setting_sdt_dryDurationMul" text="Tempo di asciugatura dopo la pioggia" />
+    <text name="tooltip_sdt_dryDurationMul" text="Moltiplicatore di base del tempo di asciugatura. Un valore alto mantiene l’umidità più a lungo dopo la pioggia." />
+    <text name="setting_sdt_wetDurationMul" text="Tempo di inumidimento con la pioggia" />
+    <text name="tooltip_sdt_wetDurationMul" text="Moltiplicatore del tempo necessario per bagnare il terreno. Un valore alto rallenta l’inumidimento." />
+    <text name="setting_sdt_enableDynamic" text="Asciugatura dinamica" />
+    <text name="tooltip_sdt_enableDynamic" text="Se attiva, temperatura e nuvolosità influiscono anche sull’asciugatura." />
+    <text name="setting_sdt_coldTemp" text="Soglia di freddo (°C)" />
+    <text name="tooltip_sdt_coldTemp" text="Sotto questa temperatura, l’asciugatura rallenta sensibilmente." />
+    <text name="setting_sdt_warmTemp" text="Soglia di caldo (°C)" />
+    <text name="tooltip_sdt_warmTemp" text="Sopra questa temperatura, il rallentamento aggiuntivo quasi scompare." />
+    <text name="setting_sdt_coldDryExtraMul" text="Rallentamento dell’asciugatura per il freddo" />
+    <text name="tooltip_sdt_coldDryExtraMul" text="Determina quanto il terreno asciuga più lentamente con il freddo." />
+    <text name="setting_sdt_cloudyFrom" text="Nuvolosità di inizio effetto" />
+    <text name="tooltip_sdt_cloudyFrom" text="Livello di nuvolosità da cui inizia il rallentamento aggiuntivo dell’asciugatura." />
+    <text name="setting_sdt_cloudyTo" text="Nuvolosità di effetto massimo" />
+    <text name="tooltip_sdt_cloudyTo" text="Livello di nuvolosità a cui si raggiunge il massimo rallentamento." />
+    <text name="setting_sdt_cloudDryExtraMul" text="Rallentamento dell’asciugatura per le nuvole" />
+    <text name="tooltip_sdt_cloudDryExtraMul" text="Determina quanto la nuvolosità rallenta ulteriormente l’asciugatura." />
+    <text name="setting_sdt_maxTotalExtraMul" text="Rallentamento totale massimo" />
+    <text name="tooltip_sdt_maxTotalExtraMul" text="Limite del rallentamento dovuto a tutti i fattori dinamici." />
+    <text name="setting_sdt_dynamicWetnessThreshold" text="Soglia di umidità per l’asciugatura dinamica" />
+    <text name="tooltip_sdt_dynamicWetnessThreshold" text="Umidità minima da cui si attiva il calcolo dell’asciugatura dinamica." />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE" text="Attiva cursore HUD" />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE_OFF" text="Disattiva cursore HUD" />
+
+    <text name="mudsys_mapOverviewWetness" text="UMIDITÀ DEL SUOLO" />
+    <text name="mudsys_mapWetnessDry" text="Secco (0–20%)" />
+    <text name="mudsys_mapWetnessSlight" text="Leggermente umido (20–40%)" />
+    <text name="mudsys_mapWetnessMedium" text="Umido (40–60%)" />
+    <text name="mudsys_mapWetnessWet" text="Bagnato (60–80%)" />
+    <text name="mudsys_mapWetnessSaturated" text="Saturo d’acqua (80–100%)" />
+    <text name="mudsys_vmt_conflict_text" text="È stato rilevato FS25_VisualMudTracks. Entrambi i mod controllano gli stessi parametri della fisica di gioco: pressione degli pneumatici, aderenza, affondamento delle ruote e impantanamento. L’uso simultaneo non è supportato e può causare una doppia applicazione della fisica, comportamento instabile dei veicoli e altri problemi. Disattiva uno dei mod per evitare problemi." />
+    <text name="mudsys_vmt_conflict_ok" text="OK" />
+    
+    
+    <text name="setting_turf_enabled" text="Danni al manto erboso" />
+    <text name="tooltip_turf_enabled" text="Lo slittamento prolungato o le curve strette strappano l’erba fuori dai campi ed espongono terreno coltivato. I segni vengono salvati; disattivare evita nuovi danni." />
+    <text name="setting_flw_waterFreezingEnabled" text="Congelamento dell’acqua" />
+    <text name="tooltip_flw_waterFreezingEnabled" text="Con il gelo, pozzanghere e specchi d’acqua si ghiacciano e l’acqua nei solchi scompare. Disattiva per sciogliere il ghiaccio e mantenere l’acqua liquida anche con il gelo." />
+    <text name="setting_flw_puddlesEnabled" text="Pozzanghere nelle conche" />
+    <text name="tooltip_flw_puddlesEnabled" text="Pozze nelle conche chiuse. Con umidità locale: deflusso e infiltrazione completi. Senza: capacità del 25% e asciugatura tripla. Disattivare nasconde le pozze e sospende il calcolo." />
+    <text name="setting_flw_rutPuddlesEnabled" text="Acqua nei solchi su fango dipinto" />
+    <text name="setting_flw_fieldRutPuddlesEnabled" text="Acqua nei solchi dei campi" />
+    <text name="setting_flw_fieldRutMode" text="Modalità acqua nei solchi" />
+    <text name="setting_flw_fieldRutRadius" text="Raggio intorno alle pozzanghere (m)" />
+    <text name="mudsys_rutMode_near" text="Vicino alle pozzanghere" />
+    <text name="mudsys_rutMode_field" text="Su tutto il campo" />
+    <text name="tooltip_flw_rutPuddlesEnabled" text="I solchi su fango dipinto funzionano anche senza pozzanghere nelle conche." />
+    <text name="tooltip_flw_fieldRutPuddlesEnabled" text="Attiva l’acqua nei solchi dei campi." />
+    <text name="tooltip_flw_fieldRutMode" text="Sceglie tra vicino alle pozzanghere e su tutto il campo." />
+    <text name="tooltip_flw_fieldRutRadius" text="Raggio con tempo asciutto. La pioggia amplia la zona." />
+    <text name="setting_flw_wheelSprayEnabled" text="Spruzzi delle ruote" />
+    <text name="tooltip_flw_wheelSprayEnabled" text="Mostra gli spruzzi nelle pozzanghere e nei solchi pieni d’acqua. Le onde e il bagnato sugli pneumatici restano invariati. Impostazione personale." />
+    <text name="setting_flw_puddleDrawDistance" text="Distanza di visualizzazione delle pozze (m)" />
+    <text name="tooltip_flw_puddleDrawDistance" text="Distanza di acqua e ghiaccio: 80–400 m. Predefinita: 160 m. Le superfici vengono precaricate. Distanze maggiori aumentano il carico di GPU e memoria. Impostazione grafica personale." />
+      <!-- Loaded water mod compatibility warnings -->
+    <text name="mudsys_water_conflict_text" text="%s rilevato (caricato come: %s). Questa mod non è compatibile con Mud System Physics; l’uso simultaneo è sconsigliato. Disattiva la mod rilevata nell’elenco delle mod di questo salvataggio e ricaricalo per evitare conflitti relativi ad acqua, umidità e comportamento dei veicoli. Se selezioni OK, l’avviso riapparirà tra 4 minuti." />
+    <text name="mudsys_water_conflict_reminder" text="Promemoria: la mod rilevata è ancora attiva." />
+      <text name="mudsys_rtw_conflict_text" text="%s rilevato (caricato come: %s). L’uso con Mud System Physics non è supportato né consigliato. Consigliamo di disattivare e rimuovere RealTireWear e usare Reifenverschleiss (Real Physics - Tire Wear) di duestereLegende. Ricarica il salvataggio dopo aver modificato la lista delle mod. Se selezioni OK, l’avviso riapparirà tra 4 minuti." />
+    <text name="menu_MudSystemGrip_TITLE" text="Aderenza e slittamento" />
+    <text name="setting_mp_warmRainGripLossScale" text="Pioggia nella stagione calda (%)" />
+    <text name="setting_mp_winterRainGripLossScale" text="Pioggia in inverno (%)" />
+    <text name="setting_mp_snowGripLossScale" text="Neve al suolo (%)" />
+    <text name="setting_mp_fallingSnowContactScale" text="Nevicata (%)" />
+    <text name="setting_fg_crawlerMudGripMul" text="Aderenza dei cingoli nel fango" />
+    
+    <text name="tooltip_mp_warmRainGripLossScale" text="Quota della perdita di aderenza. 0% ripristina l’aderenza sull’asciutto, 100% applica la perdita completa." />
+    <text name="tooltip_mp_winterRainGripLossScale" text="Quota della perdita di aderenza. 0% ripristina l’aderenza sull’asciutto, 100% applica la perdita completa." />
+    <text name="tooltip_mp_snowGripLossScale" text="Quota della perdita di aderenza. 0% ripristina l’aderenza sull’asciutto, 100% applica la perdita completa." />
+    <text name="tooltip_mp_fallingSnowContactScale" text="Quota dell’effetto della neve al suolo durante la nevicata su terreno scoperto." />
+    <text name="tooltip_fg_crawlerMudGripMul" text="Moltiplicatore di aderenza dei cingoli nel fango del campo." />
+    
+    <text name="setting_mp_drySlipPercent" text="Asciutto" />
+    <text name="tooltip_mp_drySlipPercent" text="0% slittamento minimo, 50% standard, 100% massimo." />
+    <text name="setting_mp_rainSlipPercent" text="Pioggia" />
+    <text name="tooltip_mp_rainSlipPercent" text="0% slittamento minimo, 50% standard, 100% massimo." />
+    <text name="setting_mp_snowSlipPercent" text="Neve" />
+    <text name="tooltip_mp_snowSlipPercent" text="0% slittamento minimo, 50% standard, 100% massimo." />
+    <!-- English fallback for entries awaiting translation. -->
+    <text name="setting_flw_radiusEffectStrength" text="Effetto locale sul raggio della ruota" />
+    <text name="tooltip_flw_radiusEffectStrength" text="Affondamento aggiuntivo dovuto all’umidità locale. Valori alti riducono maggiormente il raggio della ruota nelle zone basse bagnate." />
+
+    <text name="bmp_ttd_conflict_single" text="Tractor Terrain Dynamics non è compatibile con Mud System Physics. Entrambe le mod modificano l’affondamento delle ruote e l’aderenza. Disattiva una delle mod e ricarica il salvataggio." />
+    <text name="bmp_ttd_conflict_both" text="Tractor Terrain Dynamics non è compatibile con Mud System Physics e Wheel Replacement. Le mod modificano il raggio delle ruote e l’aderenza. Disattiva Tractor Terrain Dynamics o entrambe le altre mod, poi ricarica il salvataggio." />
+    <text name="bmp_realmud_conflict_single" text="Real Mud non è compatibile con Mud System Physics. Le mod modificano il raggio delle ruote e l’aderenza. Disattiva una delle mod e ricarica il salvataggio." />
+    <text name="bmp_realmud_conflict_both" text="Real Mud non è compatibile con Mud System Physics e Wheel Replacement. Le mod modificano il raggio delle ruote e l’aderenza. Disattiva Real Mud o entrambe le altre mod, poi ricarica il salvataggio." />
+    <text name="mudsys_dialog_hide" text="Non mostrare più" />
+    <text name="bmp_alive_terrain_bridge" text="Il collegamento con Alive Terrain è attivo. Mud System Physics gestisce l’affondamento e l’aderenza delle ruote. Alive Terrain gestisce la deformazione del terreno, il traino e il recupero dei veicoli." />
+    <text name="bmp_alive_terrain_conflict_single" text="Alive Terrain (Realistic Mud Deformation) è incompatibile con Mud System Physics. Entrambe le mod modificano l’affondamento e l’aderenza delle ruote. Disattiva una delle mod e ricarica il salvataggio." />
+    <text name="bmp_alive_terrain_conflict_both" text="Alive Terrain (Realistic Mud Deformation) è incompatibile con Mud System Physics e può interferire con la regolazione della pressione degli pneumatici in Wheel Replacement. Disattiva Alive Terrain e ricarica il salvataggio." />
+    <text name="bmp_deep_mud_ruts_conflict_single" text="Deep Mud Ruts non è compatibile con Mud System Physics. Deep Mud Ruts modifica la deformazione del terreno usata per simulare il fango e i solchi pieni d’acqua. Disattiva una delle mod e ricarica il salvataggio." />
+    <text name="bmp_deep_mud_ruts_conflict_both" text="Deep Mud Ruts non è compatibile con Mud System Physics e Wheel Replacement. Le mod possono influire sulla profondità dei solchi e sul loro riempimento d’acqua. Disattiva Deep Mud Ruts o entrambe le altre mod, poi ricarica il salvataggio." />
+  </texts>
+    
+</l10n>
+

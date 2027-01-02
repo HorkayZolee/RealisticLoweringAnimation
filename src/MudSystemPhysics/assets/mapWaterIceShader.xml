@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomShader version="5">
+    <Parameters>
+        <Parameter name="iceTilesPerMeter" target="iceTilesPerMeter" type="float" group="base"
+                   defaultValue="0.25" minValue="0.01" maxValue="4" description="Ice texture repeats per world meter"/>
+    </Parameters>
+    <UvUsages>
+        <UvUsage textureName="baseMap" uvType="worldspace"/>
+        <UvUsage textureName="normalMap" uvType="worldspace"/>
+    </UvUsages>
+    <LodLevel startDistance="0">
+        <CodeInjections>
+            <CodeInjection position="OBJECT_PARAMETERS"><![CDATA[
+    float iceTilesPerMeter;
+            ]]></CodeInjection>
+            <CodeInjection position="VS_END"><![CDATA[
+    float2 mapXZ = worldPosition.xz + float2(invViewMatrix[0][3], invViewMatrix[2][3]);
+    Out.defaultTexCoords = mapXZ * object.iceTilesPerMeter;
+            ]]></CodeInjection>
+        </CodeInjections>
+    </LodLevel>
+</CustomShader>

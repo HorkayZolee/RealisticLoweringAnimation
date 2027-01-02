@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="puddleIce.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="textures/puddleIce_diffuse.dds"/>
+    <File fileId="2" filename="textures/puddleIce_normal.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="mudSystemPuddleIce" materialId="5" specularColor="0.701961 1 0">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="puddleIce.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="materialCarrier" shapeId="1" nodeId="8" castsShadows="false" receiveShadows="false" materialIds="5"/>
+  </Scene>
+
+</i3D>

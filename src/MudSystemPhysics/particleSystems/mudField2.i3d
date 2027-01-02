@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="mudField2.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.11"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/effects/cultivator/particle/soil8x8_diffuse.dds"/>
+    <File fileId="2" filename="$data/effects/cultivator/particle/soil8x8_normal.dds"/>
+    <File fileId="4" filename="$data/shaders/psSubUVShader.xml"/>
+    <File fileId="3" filename="$data/shared/default_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert1" materialId="5" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="soil8x8_mat" materialId="6" customShaderId="4" customShaderVariation="subUV">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <CustomParameter name="playScale" value="30 60 1 0"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="mudField2.i3d.shapes">
+  </Shapes>
+
+
+  <Dynamics>
+    <ParticleSystem name="soilEmitter" dynamicId="1" type="sprite" rate="0.0125" lifespan="1000" maxCount="300" speed="0.0024" speedRandom="0" tangentSpeed="0" normalSpeed="1" spriteScaleX="1.2" spriteScaleY="0.8" blendFactor="1" blendInFactor="0" blendOutFactor="1" depthSort="true" randomInitRotation="true" deltaRotateMin="-0.000349066" deltaRotateMax="0.000349066" textureAtlasSizeX="8" textureAtlasSizeY="8">
+      <Gravity force="0 -0.55 0"/>
+    </ParticleSystem>
+  </Dynamics>
+
+  <Scene>
+    <Dynamic name="soilChunksEmitter" rotation="-45 -0 0" dynamicId="1" emitterShapeNodeId="13" clipDistance="100" nodeId="12" castsShadows="true" receiveShadows="true" distanceBlending="false" materialIds="6">
+      <Shape name="emitShape" rotation="90 -0 0" shapeId="2" nodeId="13" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="5"/>
+    </Dynamic>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="12">
+      <Attribute name="onCreate" type="scriptCallback" value="MaterialUtil.onCreateParticleSystem"/>
+      <Attribute name="particleType" type="string" value="SOIL_CHUNKS"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

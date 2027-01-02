@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+  <texts>
+    <!-- Common -->
+    <text name="mudsys_option_off" text="关闭" />
+    <text name="mudsys_option_on" text="开启" />
+
+    <text name="mudsys_settings_nopermission" text="只有服务器主机或农场管理员可以更改 Mud System Physics 的设置。" />
+	
+	<text name="setting_mp_freezeAllLayersInWinterEnable" text="冬季冻结泥浆（禁用所有图层）" />
+	<text name="tooltip_mp_freezeAllLayersInWinterEnable" text="启用后，当温度低于设定阈值时，泥浆、湿润图层和飞溅效果将不再响应湿度变化（类似冰雪）。" />
+
+	<text name="setting_mp_freezeAllLayersTempC" text="冻结温度（°C）" />
+	<text name="tooltip_mp_freezeAllLayersTempC" text="温度低于此值时将启用冬季冻结（默认值：-1°C）。" />
+
+	<text name="setting_fg_freezeAllLayersInWinterEnable" text="冬季冻结泥浆（田地）" />
+	<text name="tooltip_fg_freezeAllLayersInWinterEnable" text="启用后，当温度低于设定阈值时，田地泥浆及其粒子效果将不再响应湿度变化（类似冰雪）。" />
+
+	<text name="setting_fg_freezeAllLayersTempC" text="冻结阈值（°C）（田地）" />
+	<text name="tooltip_fg_freezeAllLayersTempC" text="温度低于此值时将启用冬季冻结（默认值：-1°C）。" />
+    <text name="menu_MudSystemPresets_TITLE" text="预设方案" />
+    
+    <text name="menu_MudSystemGeneral_TITLE" text="常规" />
+    <text name="setting_mudsys_difficultyPreset" text="泥浆难度预设" />
+    <text name="tooltip_mudsys_difficultyPreset" text="仅更改泥浆物理难度，包括下陷、阻力、抓地力和陷车风险。视觉效果及菜单偏好设置保持不变。" />
+    <text name="mudsys_preset_easy" text="简单" />
+    <text name="mudsys_preset_balanced" text="平衡" />
+    <text name="mudsys_preset_hard" text="拟真" />
+    <!-- Section titles in Settings menu -->
+    <text name="menu_MudSystemPhysics_TITLE" text="地形泥浆" />
+    <text name="menu_FieldGroundMudPhysics_TITLE" text="田地泥浆" />
+
+    <text name="menu_FieldLocalWetness_TITLE" text="田地局部湿度" />
+
+    <!-- MudPhysics: switches -->
+    <text name="setting_mp_enabled" text="启用地形笔刷泥浆" />
+    <text name="tooltip_mp_enabled" text="完全启用或禁用地形笔刷泥浆效果。" />
+    <text name="setting_mp_showAdvancedSettings" text="显示地形泥浆高级设置" />
+    <text name="tooltip_mp_showAdvancedSettings" text="显示或隐藏地形泥浆的详细参数。此选项仅改变设置菜单的布局。" />
+
+    <text name="setting_mp_freezeMudByTempEnable" text="根据温度冻结泥浆" />
+    <text name="tooltip_mp_freezeMudByTempEnable" text="启用后，气温低于冰点时泥浆的物理表现会发生变化。" />
+
+    <text name="setting_mp_extraWheelSinkEnable" text="额外车轮下陷" />
+    <text name="tooltip_mp_extraWheelSinkEnable" text="进一步缩小车轮在泥浆中的有效半径。" />
+
+    <text name="setting_mp_permaStuckEnable" text="永久陷车" />
+    <text name="tooltip_mp_permaStuckEnable" text="允许车辆在深泥中进入完全陷车状态。" />
+
+    <text name="setting_mp_motorLoadEnable" text="发动机负载" />
+    <text name="tooltip_mp_motorLoadEnable" text="车辆驶过泥浆时增加牵引力损失和发动机负载。" />
+
+    <text name="setting_mp_particlesEnable" text="粒子效果（基础）" />
+    <text name="tooltip_mp_particlesEnable" text="启用基础泥浆和车轮湿润效果。" />
+
+    <text name="setting_mp_extraParticlesEnable" text="粒子效果（额外）" />
+    <text name="setting_mp_wheelMudSheddingEnable" text="车轮甩泥" />
+    <text name="tooltip_mp_wheelMudSheddingEnable" text="当车轮可清洗的泥污网格处于脏污状态时，旋转的车轮会甩出小块泥浆。车轮的污垢累积和清洗仍由游戏本身控制。" />
+    <text name="tooltip_mp_extraParticlesEnable" text="启用额外的粒子层。" />
+    <text name="setting_mp_extraParticlesPreset" text="额外粒子预设" />
+    <text name="tooltip_mp_extraParticlesPreset" text="选择应用于地形笔刷泥浆的额外粒子效果预设。" />
+
+    <text name="setting_mp_dirtEnable" text="车辆积污" />
+    <text name="tooltip_mp_dirtEnable" text="启用车辆污垢累积效果。" />
+	
+	<text name="setting_mp_useDIRTBrushes" text="使用 DIRT 地形笔刷" />
+	<text name="tooltip_mp_useDIRTBrushes" text="禁用后，MudPhysics 系统将忽略名称为 DIRT 的地形图层，不会将其视为泥浆。" />
+
+    <text name="setting_mp_wheelBrakeEnable" text="车轮黏滞阻力" />
+    <text name="tooltip_mp_wheelBrakeEnable" text="增加车轮在泥浆中受到的阻力和制动效果。" />
+
+    <!-- MudPhysics: sliders -->
+    <text name="setting_mp_winterSlipMul" text="冬季抓地力倍率" />
+    <text name="tooltip_mp_winterSlipMul" text="范围 0..2：冬季和积雪条件下的抓地力倍率。低于 1 时更容易打滑，高于 1 时抓地力更强。" />
+
+    <text name="setting_mp_normalSlipMul" text="常规打滑倍率" />
+    <text name="tooltip_mp_normalSlipMul" text="范围 0..1：常规条件下的打滑倍率。" />
+
+    <text name="setting_mp_sinkInSpeed" text="下陷速度" />
+    <text name="tooltip_mp_sinkInSpeed" text="范围 0..10：车轮陷入泥浆的速度。" />
+
+    <text name="setting_mp_sinkOutSpeed" text="恢复速度" />
+    <text name="tooltip_mp_sinkOutSpeed" text="范围 0..10：车轮从泥浆中恢复的速度。" />
+    <text name="setting_mp_widthBonusEnable" text="轮胎宽度加成" />
+    <text name="tooltip_mp_widthBonusEnable" text="启用后，较宽的轮胎在 MudPhysics 中不易陷入泥浆。" />
+    <text name="setting_mp_widthBonusRefWidth" text="参考轮胎宽度" />
+    <text name="tooltip_mp_widthBonusRefWidth" text="开始获得轮胎宽度加成所需的轮胎宽度（米）。" />
+    <text name="setting_mp_widthBonusStrength" text="宽度加成强度" />
+    <text name="tooltip_mp_widthBonusStrength" text="较宽的轮胎能够在多大程度上减少陷车程度。" />
+    <text name="setting_mp_widthBonusMax" text="最大宽度加成" />
+    <text name="tooltip_mp_widthBonusMax" text="轮胎宽度加成的上限（0..1）。" />
+
+    <text name="setting_mp_radiusMinFactor" text="车轮最小半径" />
+    <text name="tooltip_mp_radiusMinFactor" text="范围 0..1：车轮半径的最小倍率（决定下陷深度）。" />
+
+    <text name="setting_mp_emitMultWetMud" text="粒子：发射量" />
+    <text name="tooltip_mp_emitMultWetMud" text="范围 0..50：湿泥中粒子数量的倍率（游戏原版粒子）。" />
+
+    <text name="setting_mp_sizeMultWetMud" text="粒子：大小" />
+    <text name="tooltip_mp_sizeMultWetMud" text="范围 0..50：湿泥中粒子大小的倍率（游戏原版粒子）。" />
+
+    <text name="setting_mp_speedMultWetMud" text="粒子：速度" />
+    <text name="tooltip_mp_speedMultWetMud" text="范围 0..50：湿泥中粒子速度的倍率（游戏原版粒子）。" />
+
+    <text name="setting_mp_wheelBrakeBase" text="制动阻力：基础值" />
+    <text name="tooltip_mp_wheelBrakeBase" text="范围 0..15：基础阻力（黏滞性）。" />
+
+    <text name="setting_mp_wheelBrakeFromSink" text="制动阻力：车轮下陷" />
+    <text name="tooltip_mp_wheelBrakeFromSink" text="范围 0..15：由车轮下陷深度产生的额外阻力。" />
+
+    <text name="setting_mp_wheelBrakeFromSlip" text="制动阻力：车轮打滑" />
+    <text name="tooltip_mp_wheelBrakeFromSlip" text="范围 0..15：由车轮打滑产生的额外阻力。" />
+
+    <!-- FieldGroundMudPhysics: switches -->
+    <text name="setting_fg_enabled" text="启用" />
+    <text name="tooltip_fg_enabled" text="完全启用或禁用田地上的泥浆物理效果。" />
+    <text name="setting_fg_showAdvancedSettings" text="显示田地泥浆高级设置" />
+    <text name="tooltip_fg_showAdvancedSettings" text="显示或隐藏田地泥浆的详细参数。土壤配置文件设置由单独选项控制。" />
+
+    <text name="setting_fg_motorLoadEnable" text="发动机负载" />
+    <text name="tooltip_fg_motorLoadEnable" text="在不同田地地面类型上产生牵引力损失和发动机负载。" />
+
+    <text name="setting_fg_wheelBrakeEnable" text="黏滞制动阻力" />
+    <text name="tooltip_fg_wheelBrakeEnable" text="增加车轮在田地上的行驶阻力。" />
+
+    <text name="setting_fg_extraParticlesEnable" text="额外粒子效果" />
+    <text name="tooltip_fg_extraParticlesEnable" text="在田地上显示额外的泥浆粒子。" />
+    <text name="setting_fg_extraParticlesPreset" text="田地额外粒子预设" />
+    <text name="tooltip_fg_extraParticlesPreset" text="选择应用于田地的额外泥浆粒子效果预设。" />
+
+    <text name="setting_fg_dirtEnable" text="车辆积污" />
+    <text name="tooltip_fg_dirtEnable" text="车辆在田间作业时累积污垢。" />
+    <text name="setting_flw_enabled" text="低洼区域局部湿度" />
+    <text name="tooltip_flw_enabled" text="启用后，田地泥浆将使用基于地形划分的独立湿度单元。低洼区域会使车辆更容易陷入泥中或被困住。" />
+    <text name="setting_flw_effectStrength" text="局部湿度影响强度" />
+    <text name="tooltip_flw_effectStrength" text="设置田地泥浆受到局部湿度影响的程度，即局部湿度取代常规土壤湿度的程度。" />
+    <text name="setting_flw_cellSize" text="湿度单元尺寸" />
+    <text name="tooltip_flw_cellSize" text="局部湿度所使用的田地区块尺寸（米）。数值越小，细节越丰富；数值越大，效果越平滑且性能开销越低。" />
+    <text name="setting_flw_lowlandStrength" text="低洼区域增强" />
+    <text name="tooltip_flw_lowlandStrength" text="设置低洼区域在降水后蓄水的程度。" />
+    <text name="setting_flw_radiusEffectStrength" text="局部湿度下陷影响" />
+    <text name="tooltip_flw_radiusEffectStrength" text="局部湿度对车轮下陷的额外影响强度。数值越高，潮湿的低洼区域对车轮半径的缩减越明显。" />
+    <text name="setting_flw_permaChanceMinWetness" text="低洼区域陷车湿度阈值" />
+    <text name="tooltip_flw_permaChanceMinWetness" text="低洼区域开始增加永久陷车概率所需的局部湿度最低值。" />
+    <text name="setting_flw_permaChanceStrength" text="低洼区域陷车概率" />
+    <text name="tooltip_flw_permaChanceStrength" text="潮湿低洼区域中永久陷车概率的额外倍率。" />
+
+    <text name="setting_fieldHud_enabled" text="田地风险 HUD" />
+    <text name="tooltip_fieldHud_enabled" text="显示一个独立且可拖动的 HUD 区块，提供田地湿度、低洼程度和陷车风险信息。" />
+    <text name="setting_fieldHud_offsetXPx" text="田地 HUD 水平偏移（像素）" />
+    <text name="tooltip_fieldHud_offsetXPx" text="正值向左，负值向右。启用 HUD 鼠标模式后，也可以直接用鼠标拖动。" />
+    <text name="setting_fieldHud_offsetYPx" text="田地 HUD 垂直偏移（像素）" />
+    <text name="tooltip_fieldHud_offsetYPx" text="正值向上，负值向下。启用 HUD 鼠标模式后，也可以直接用鼠标拖动。" />
+    <text name="setting_fieldHud_resetPos" text="重置田地 HUD 位置" />
+    <text name="tooltip_fieldHud_resetPos" text="将田地风险 HUD 恢复到默认位置。" />
+
+    <!-- FieldGroundMudPhysics: sliders -->
+    <text name="setting_fg_radiusMinFactor" text="车轮最小半径" />
+    <text name="tooltip_fg_radiusMinFactor" text="范围 0..1：田地上车轮半径的最小倍率。" />
+    <text name="setting_fg_widthBonusEnable" text="轮胎宽度加成" />
+    <text name="tooltip_fg_widthBonusEnable" text="启用后，较宽的轮胎在田地上不易陷入泥中。" />
+    <text name="setting_fg_widthBonusRefWidth" text="参考轮胎宽度" />
+    <text name="tooltip_fg_widthBonusRefWidth" text="在田地上开始获得宽度加成所需的轮胎宽度（米）。" />
+    <text name="setting_fg_widthBonusStrength" text="宽度加成强度" />
+    <text name="tooltip_fg_widthBonusStrength" text="设置较宽轮胎减少田地陷车程度的效果强度。" />
+    <text name="setting_fg_widthBonusMax" text="最大宽度加成" />
+    <text name="tooltip_fg_widthBonusMax" text="田地轮胎宽度加成的上限（0..1）。" />
+
+    <text name="setting_fg_wheelBrakeBase" text="制动阻力：基础值" />
+    <text name="tooltip_fg_wheelBrakeBase" text="范围 0..15：田地上的基础阻力。" />
+
+    <text name="setting_fg_wheelBrakeFromSink" text="制动阻力：车轮下陷" />
+    <text name="tooltip_fg_wheelBrakeFromSink" text="范围 0..15：由田地上车轮下陷深度产生的额外阻力。" />
+
+    <text name="setting_fg_wheelBrakeFromSlip" text="制动阻力：车轮打滑" />
+    <text name="tooltip_fg_wheelBrakeFromSlip" text="范围 0..15：由田地上车轮打滑产生的额外阻力。" />
+  
+    <!-- MudPhysics: slip modes -->
+    <text name="setting_mp_winterSlipEnable" text="冬季抓地力（温度/积雪）" />
+    <text name="tooltip_mp_winterSlipEnable" text="启用后，当温度低于阈值或车轮行驶在雪地上时，将应用冬季抓地力倍率。" />
+
+    <text name="setting_mp_winterSlipTempC" text="冬季打滑温度阈值（°C）" />
+    <text name="tooltip_mp_winterSlipTempC" text="低于此温度时启用冬季打滑效果。" />
+
+    <text name="setting_mp_normalSlipEnable" text="常规打滑" />
+    <text name="tooltip_mp_normalSlipEnable" text="启用后，在常规条件下（非冬季且未下雨时）应用抓地力倍率。" />
+
+    <text name="setting_mp_rainSlipEnable" text="雨天打滑" />
+    <text name="tooltip_mp_rainSlipEnable" text="启用后，当湿度或降雨达到一定程度时应用抓地力倍率。" />
+
+    <text name="setting_mp_rainSlipWetnessMin" text="雨天打滑：最低湿度" />
+    <text name="tooltip_mp_rainSlipWetnessMin" text="达到此湿度时开始产生雨天打滑效果。" />
+
+    <text name="setting_mp_rainSlipMul" text="雨天打滑：倍率" />
+    <text name="tooltip_mp_rainSlipMul" text="中等降雨或湿度条件下的抓地力倍率。数值越低，越容易打滑。" />
+
+    <text name="setting_mp_rainSlipMaxMul" text="雨天打滑：最大效果倍率" />
+    <text name="tooltip_mp_rainSlipMaxMul" text="强降雨时的最低抓地力倍率（即最大打滑效果）。" />
+
+    <!-- MudPhysics: perma stuck -->
+    <text name="setting_mp_permaStuckChanceOnStruggle" text="挣扎脱困时永久陷车概率（%）" />
+    <text name="tooltip_mp_permaStuckChanceOnStruggle" text="车轮打滑且玩家尝试脱困时，每秒发生永久陷车的概率。（建议不要调整，否则难度可能过高。）" />
+
+    <!-- MudPhysics: mud variation -->
+    <text name="setting_mp_mudVarStrength" text="泥浆变化：强度" />
+    <text name="tooltip_mp_mudVarStrength" text="0 = 所有区域的泥浆相同；1 = 不同区域的泥浆差异很大。" />
+
+    <text name="setting_mp_mudVarCell" text="泥浆变化：斑块尺寸（米）" />
+    <text name="tooltip_mp_mudVarCell" text="泥浆斑块的尺寸。数值越大，斑块越大。" />
+
+    <text name="setting_mp_mudBobAmp" text="下陷起伏：幅度" />
+    <text name="tooltip_mp_mudBobAmp" text="泥浆下陷和回弹的幅度。" />
+
+    <!-- MudPhysics: extra particles -->
+    <text name="setting_mp_extraParticleOnlyWetMud" text="额外粒子：仅在湿泥中启用" />
+    <text name="tooltip_mp_extraParticleOnlyWetMud" text="启用后，只有泥浆被判定为潮湿时，第二层粒子效果才会启动。" />
+
+    <text name="setting_mp_extraParticleOffsetY" text="额外粒子：Y 轴偏移" />
+    <text name="tooltip_mp_extraParticleOffsetY" text="额外粒子层的垂直偏移量（米）。" />
+
+    <!-- MudPhysics: dirt -->
+    <text name="setting_mp_dirtMinEffMud" text="污垢累积：泥浆最低有效值" />
+    <text name="tooltip_mp_dirtMinEffMud" text="低于此值时，泥浆几乎不会附着在车辆上。" />
+
+    <text name="setting_mp_dirtWetnessMin" text="污垢累积：最低湿度" />
+    <text name="tooltip_mp_dirtWetnessMin" text="泥浆附着所需的最低湿度。" />
+
+    <text name="setting_mp_dirtBodyPerSec" text="车身每秒积污量" />
+    <text name="tooltip_mp_dirtBodyPerSec" text="泥浆达到最大效果时，车身每秒累积污垢的速度。" />
+
+    <!-- FieldGroundMudPhysics: radius sink -->
+    <text name="setting_fg_radiusSinkEnable" text="田地：车轮半径缩减" />
+    <text name="tooltip_fg_radiusSinkEnable" text="启用后，车轮会在泥浆中发生视觉和物理下陷（半径缩小）。" />
+
+    <text name="setting_fg_radiusSinkInSpeed" text="田地：下陷速度" />
+    <text name="tooltip_fg_radiusSinkInSpeed" text="车轮半径缩小、陷入地面的速度。" />
+
+    <text name="setting_fg_radiusSinkOutSpeed" text="田地：恢复速度" />
+    <text name="tooltip_fg_radiusSinkOutSpeed" text="车轮半径恢复、从下陷状态脱离的速度。" />
+	
+	<text name="setting_fg_eraseFoliageOnlyFields" text="作物清除：仅限田地" />
+	<text name="tooltip_fg_eraseFoliageOnlyFields" text="启用后，只有游戏识别为田地的区域内的作物才会受到损坏。" />
+	
+    <!-- FieldGroundMudPhysics: slip -->
+    <text name="setting_fg_slipMinMul" text="田地：抓地力最小倍率" />
+    <text name="tooltip_fg_slipMinMul" text="抓地力倍率的下限。数值越低，越容易打滑。" />
+
+    <text name="setting_fg_slipMaxMul" text="田地：抓地力最大倍率" />
+    <text name="tooltip_fg_slipMaxMul" text="抓地力倍率的上限。" />
+
+    <!-- FieldGroundMudPhysics: dirt -->
+    <text name="setting_fg_dirtMinEffMud" text="田地：积污所需的最低泥浆值" />
+    <text name="tooltip_fg_dirtMinEffMud" text="低于此值时，几乎不会累积污垢。" />
+
+    <text name="setting_fg_dirtWetnessMin" text="田地：积污所需的最低湿度" />
+    <text name="tooltip_fg_dirtWetnessMin" text="泥浆附着在田地车辆上的最低湿度。" />
+
+    <text name="setting_fg_dirtBodyPerSec" text="田地：车身每秒积污量" />
+    <text name="tooltip_fg_dirtBodyPerSec" text="车身每秒累积污垢的速度。" />
+
+	<text name="setting_fg_eraseFruitEnable" text="车轮下方作物损坏" />
+	<text name="tooltip_fg_eraseFruitEnable" text="车辆在泥地上行驶时，通过游戏标准的作物破坏系统损坏车轮下方的作物，效果类似动物造成的作物损害。" />
+
+    <!-- Reset -->
+    <text name="setting_mudsys_resetAll" text="重置 Mud System Physics 设置" />
+    <text name="tooltip_mudsys_resetAll" text="将 MudPhysics 和 FieldGroundMudPhysics 脚本中的所有参数恢复为默认值。" />
+	
+	<text name="mudsys_ui_resetAll" text="重置 MudSystem 设置" />
+	<text name="buttonText_mudsys_resetAll" text="重置" />
+	<text name="mudsys_ui_resetTitle" text="重置设置" />
+	<text name="mudsys_ui_resetConfirm" text="确定要将 MudSystem 设置恢复为默认值吗？" />
+	
+	<!-- ===== FieldGround Profiles ===== -->
+	<text name="menu_FieldGroundProfiles_TITLE" text="地面配置文件调整" />
+
+	<text name="menu_fgprof_01_TITLE" text="配置文件 01：留茬耕作" />
+	<text name="menu_fgprof_02_TITLE" text="配置文件 02：已耕作" />
+	<text name="menu_fgprof_03_TITLE" text="配置文件 03：整地后的苗床" />
+	<text name="menu_fgprof_04_TITLE" text="配置文件 04：已犁地" />
+	<text name="menu_fgprof_05_TITLE" text="配置文件 05：镇压后的苗床" />
+	<text name="menu_fgprof_06_TITLE" text="配置文件 06：垄作" />
+	<text name="menu_fgprof_07_TITLE" text="配置文件 07：已播种" />
+	<text name="menu_fgprof_08_TITLE" text="配置文件 08：免耕播种" />
+	<text name="menu_fgprof_09_TITLE" text="配置文件 09：已种植" />
+	<text name="menu_fgprof_10_TITLE" text="配置文件 10：垄上播种" />
+	<text name="menu_fgprof_11_TITLE" text="配置文件 11：镇压辊痕" />
+	<text name="menu_fgprof_12_TITLE" text="配置文件 12：待收获" />
+	<text name="menu_fgprof_13_TITLE" text="配置文件 13：待收获（O）" />
+	<text name="menu_fgprof_14_TITLE" text="配置文件 14：草地" />
+	<text name="menu_fgprof_15_TITLE" text="配置文件 15：已割草" />
+
+	<text name="setting_fgp_mud" text="泥浆" />
+	<text name="tooltip_fgp_mud" text="该配置文件的基础泥浆/黏滞程度（0..1）。" />
+
+	<text name="setting_fgp_wetMul" text="湿度倍率" />
+	<text name="tooltip_fgp_wetMul" text="湿度影响倍率。" />
+
+	<text name="setting_fgp_sinkMul" text="下陷倍率" />
+	<text name="tooltip_fgp_sinkMul" text="车轮下陷/凹陷倍率。" />
+
+	<text name="setting_fgp_brakeMul" text="制动倍率" />
+	<text name="tooltip_fgp_brakeMul" text="制动效果倍率。" />
+
+	<text name="setting_fgp_motorMul" text="发动机倍率" />
+	<text name="tooltip_fgp_motorMul" text="发动机牵引力/动力倍率。" />
+
+	<text name="setting_fgp_radiusMinFactor" text="最小半径倍率" />
+	<text name="tooltip_fgp_radiusMinFactor" text="车轮最小半径相对于基础半径的比例（0..1）。" />
+
+	<text name="setting_fgp_dirtMul" text="积污倍率" />
+	<text name="tooltip_fgp_dirtMul" text="污垢/泥浆累积倍率。" />
+
+	<text name="setting_fgp_slip" text="打滑系数" />
+	<text name="tooltip_fgp_slip" text="打滑系数（数值越低，抓地力越弱）。" />
+
+	<text name="setting_fgp_fxExtra" text="额外特效" />
+	<text name="tooltip_fgp_fxExtra" text="启用额外效果（粒子/视觉特效）。" />
+
+	<text name="setting_fgp_permaStuck" text="永久陷车" />
+	<text name="tooltip_fgp_permaStuck" text="允许此配置文件触发永久陷车效果。" />
+
+	    <!-- HUD: icon preset -->
+    <text name="menu_MudHUD_TITLE" text="HUD：湿度图标" />
+
+    <text name="setting_hud_iconPreset" text="HUD 图标预设" />
+    <text name="tooltip_hud_iconPreset" text="选择湿度/降雨迷你 HUD 使用的图标组（潮湿/降雨）。" />
+
+    <text name="mudsys_iconPreset_standard" text="标准" />
+    <text name="mudsys_iconPreset_rmg" text="RMG 图标" />
+    <text name="mudsys_iconPreset_custom" text="自定义图标" />
+    <text name="mudsys_extraParticlePreset_standard" text="标准" />
+    <text name="mudsys_extraParticlePreset_dark" text="深色标准" />
+    <text name="mudsys_extraParticlePreset_small" text="小型粒子" />
+    <text name="mudsys_extraParticlePreset_medium" text="中型粒子" />
+    <text name="mudsys_extraParticlePreset_mediumHeavy" text="中大型粒子" />
+
+    <!-- HUD position -->
+    <text name="setting_hud_offsetXPx" text="HUD 水平偏移（像素）" />
+    <text name="tooltip_hud_offsetXPx" text="正值向左，负值向右（像素）。" />
+
+    <text name="setting_hud_offsetYPx" text="HUD 垂直偏移（像素）" />
+    <text name="tooltip_hud_offsetYPx" text="正值向上，负值向下（像素）。" />
+
+    <text name="setting_hud_moveStep" text="HUD 移动步长" />
+    <text name="tooltip_hud_moveStep" text="调整 X/Y 偏移量时每次移动的像素数。" />
+
+    <text name="setting_hud_resetPos" text="重置 HUD 位置" />
+    <text name="tooltip_hud_resetPos" text="将 HUD 偏移量恢复为默认值。" />
+
+    <!-- HUD position preset -->
+    <text name="setting_hud_posPreset" text="HUD 位置预设" />
+    <text name="tooltip_hud_posPreset" text="应用预设的 HUD 位置坐标。" />
+
+    <text name="mudsys_hudPosPreset_standard" text="标准" />
+    <text name="mudsys_hudPosPreset_bottomLeft" text="左下角" />
+    <text name="mudsys_hudPosPreset_topLeft" text="左上角" />
+    <text name="mudsys_hudPosPreset_bottomRight" text="右下角" />
+
+	<!-- HUD: precipitation timer -->
+	<text name="setting_hud_showNextPrecipTimer" text="显示距离下次降水的时间" />
+	<text name="tooltip_hud_showNextPrecipTimer" text="启用后，在降水信息旁显示距离下一次下雨或下雪的剩余时间。" />
+	<text name="setting_hud_showCurrentPrecipRemainingTimer" text="显示当前降水剩余时间" />
+	<text name="tooltip_hud_showCurrentPrecipRemainingTimer" text="启用后，在降水过程中显示当前降水还会持续多久，以及天气何时变化。" />
+
+	<!-- HUD: time units -->
+	<text name="mudhud_unit_h" text="小时" />
+	<text name="mudhud_unit_m" text="分钟" />
+
+	<!-- HUD: precipitation names -->
+	<text name="mudhud_precip_rain" text="雨" />
+	<text name="mudhud_precip_snow" text="雪" />
+	<text name="mudhud_precip_hail" text="冰雹" />
+	<text name="mudhud_precip_thunder" text="雷暴" />
+	
+	<text name="setting_fg_showFieldGroundProfiles" text="显示额外的土壤配置文件设置" />
+	<text name="tooltip_fg_showFieldGroundProfiles" text="显示或隐藏额外的土壤配置文件设置。更改将在下次重新启动游戏后生效。" />
+	
+	<text name="setting_fg_permaStuckEnable" text="田地：永久陷车" />
+	<text name="tooltip_fg_permaStuckEnable" text="启用后，车辆可能会永久陷在泥泞的田地中。" />
+
+    <text name="setting_fg_dirtColorUseSprayLayers" text="根据喷洒图层调整污垢颜色" />
+    <text name="tooltip_fg_dirtColorUseSprayLayers" text="启用后，田地污垢颜色会根据石灰、化肥、固体粪肥和液态粪肥图层进行调整。禁用后，污垢始终保持普通泥浆颜色。" />
+	
+    <text name="menu_SoilDryingTuner_TITLE" text="土壤湿度与干燥" />
+    <text name="setting_sdt_enabled" text="使用土壤湿度与干燥设置" />
+    <text name="tooltip_sdt_enabled" text="禁用后，游戏将使用原版土壤湿润和干燥机制，不应用此模组的调整。" />
+    <text name="setting_sdt_showAdvancedSettings" text="显示高级干燥设置" />
+    <text name="tooltip_sdt_showAdvancedSettings" text="显示或隐藏土壤湿度和干燥的详细参数。此选项仅改变设置菜单的布局。" />
+    <text name="setting_sdt_dryDurationMul" text="降雨后的干燥速度" />
+    <text name="tooltip_sdt_dryDurationMul" text="地面干燥所需时间的基础倍率。数值越高，雨后水分消散得越慢。" />
+    <text name="setting_sdt_wetDurationMul" text="降雨后的湿润速度" />
+    <text name="tooltip_sdt_wetDurationMul" text="地面被雨水浸湿速度的倍率。数值越高，地面变湿的速度越慢。" />
+    <text name="setting_sdt_enableDynamic" text="动态干燥" />
+    <text name="tooltip_sdt_enableDynamic" text="启用后，干燥速度还会受到温度和云量影响。" />
+    <text name="setting_sdt_coldTemp" text="低温（°C）" />
+    <text name="tooltip_sdt_coldTemp" text="低于此温度时，干燥过程开始明显减慢。" />
+    <text name="setting_sdt_warmTemp" text="高温（°C）" />
+    <text name="tooltip_sdt_warmTemp" text="高于此温度时，额外的干燥减速效果几乎完全消失。" />
+    <text name="setting_sdt_coldDryExtraMul" text="低温干燥减速" />
+    <text name="tooltip_sdt_coldDryExtraMul" text="设置寒冷天气对干燥速度的额外减缓程度。" />
+    <text name="setting_sdt_cloudyFrom" text="云量：开始产生影响" />
+    <text name="tooltip_sdt_cloudyFrom" text="开始产生额外干燥减速效果的云量等级。" />
+    <text name="setting_sdt_cloudyTo" text="云量：达到最大影响" />
+    <text name="tooltip_sdt_cloudyTo" text="达到最大干燥减速效果所需的云量等级。" />
+    <text name="setting_sdt_cloudDryExtraMul" text="云量导致的干燥减速" />
+    <text name="tooltip_sdt_cloudDryExtraMul" text="设置云量对干燥速度的额外减缓程度。" />
+    <text name="setting_sdt_maxTotalExtraMul" text="最大总减速倍率" />
+    <text name="tooltip_sdt_maxTotalExtraMul" text="所有动态因素造成的干燥减速总倍率上限。" />
+    <text name="setting_sdt_dynamicWetnessThreshold" text="动态湿度阈值" />
+    <text name="tooltip_sdt_dynamicWetnessThreshold" text="启用动态干燥计算所需的最低湿度。" />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE" text="切换 HUD 鼠标模式" />
+    <text name="input_MUDSYS_TOGGLE_MOUSE_MODE_OFF" text="隐藏 HUD 鼠标光标" />
+    <!-- Added Mud System Physics keys -->
+    <text name="settingspage_title" text="Mud System Physics" />
+    <text name="setting_hud_dragMode" text="使用鼠标拖动 HUD" />
+    <text name="tooltip_hud_dragMode" text="启用一次性 HUD 拖动模式。关闭菜单后即可用鼠标拖动 HUD 区块。" />
+
+    <text name="mudsys_mapOverviewWetness" text="土壤湿度" />
+    <text name="mudsys_mapWetnessDry" text="干燥（0–20%）" />
+    <text name="mudsys_mapWetnessSlight" text="微湿（20–40%）" />
+    <text name="mudsys_mapWetnessMedium" text="湿润（40–60%）" />
+    <text name="mudsys_mapWetnessWet" text="潮湿（60–80%）" />
+    <text name="mudsys_mapWetnessSaturated" text="水分饱和（80–100%）" />
+    <text name="mudsys_vmt_conflict_text" text="检测到 FS25_VisualMudTracks。两个模组会控制相同的游戏物理参数：胎压、抓地力、车轮下陷和陷车状态。不支持同时运行这两个模组，否则可能导致物理效果重复、车辆行为不稳定及其他问题。请禁用其中一个模组以避免问题。" />
+    <text name="mudsys_vmt_conflict_ok" text="确定" />
+    
+    
+    <text name="setting_turf_enabled" text="草皮损坏" />
+    <text name="tooltip_turf_enabled" text="持续空转或急转弯会撕裂田地以外的草皮，并露出耕作过的土壤。造成的变化会保留在存档中；禁用此选项可阻止产生新的损坏。" />
+    <text name="setting_flw_waterFreezingEnabled" text="水体结冰" />
+    <text name="tooltip_flw_waterFreezingEnabled" text="允许霜冻使水坑和地图水体结冰，并遮盖车辙中的积水。关闭后，现有冰层会融化，且即使在冰点以下的天气中也会保留液态水。" />
+    <text name="setting_flw_puddlesEnabled" text="低洼区域积水" />
+    <text name="tooltip_flw_puddlesEnabled" text="在封闭的低洼处生成水坑。启用局部湿度后，会完整模拟地表径流和水分渗透；否则使用简化水坑，蓄水量最高为正常容量的 25%，干燥速度快 3 倍。禁用后将隐藏水坑并暂停模拟。" />
+    <text name="setting_flw_rutPuddlesEnabled" text="涂绘泥地车辙积水" />
+    <text name="setting_flw_fieldRutPuddlesEnabled" text="田地车辙积水" />
+    <text name="setting_flw_fieldRutMode" text="田地车辙积水模式" />
+    <text name="setting_flw_fieldRutRadius" text="水坑周围半径（米）" />
+    <text name="mudsys_rutMode_near" text="水坑附近" />
+    <text name="mudsys_rutMode_field" text="降雨时遍布田地" />
+    <text name="tooltip_flw_rutPuddlesEnabled" text="涂绘泥地的车辙积水功能独立于低洼区域水坑。" />
+    <text name="tooltip_flw_fieldRutPuddlesEnabled" text="水坑附近模式使用低洼区域生成的水坑。遍布田地模式即使在禁用低洼区域水坑后也能生效。" />
+    <text name="tooltip_flw_fieldRutMode" text="水坑附近的车辙即使在干燥天气也可能积水；遍布田地模式仅在降雨时使车辙积水。" />
+    <text name="tooltip_flw_fieldRutRadius" text="干燥天气下的影响半径。降雨时范围会扩大。仅在水坑附近模式下使用。" />
+    <text name="setting_flw_wheelSprayEnabled" text="车轮溅水效果" />
+    <text name="tooltip_flw_wheelSprayEnabled" text="车辆驶过水坑和积水车辙时显示溅水效果。不会影响水面波浪和轮胎湿润效果。此项为个人设置。" />
+    <text name="setting_flw_puddleDrawDistance" text="水坑显示距离（米）" />
+    <text name="tooltip_flw_puddleDrawDistance" text="水和冰的显示距离：80–400 米，默认值为 160 米。地表会在视野前方提前加载；距离越远，GPU 和内存占用越高。此项为个人画面设置。" />
+      <!-- Loaded water mod compatibility warnings -->
+    <text name="mudsys_water_conflict_text" text="检测到 %s（加载名称：%s）。此模组与 Mud System Physics 不兼容，不建议同时使用。请在当前存档的模组列表中禁用检测到的模组，然后重新载入存档，以避免水体、湿度和车辆行为冲突。点击“确定”后，将在 4 分钟后再次显示此警告。" />
+    <text name="mudsys_water_conflict_reminder" text="提醒：检测到的模组仍处于启用状态。" />
+      <text name="mudsys_rtw_conflict_text" text="检测到 %s（加载名称：%s）。不支持将其与 Mud System Physics 同时使用，也不建议这样做。建议禁用并移除 RealTireWear，改用 duestereLegende 制作的 Reifenverschleiss（Real Physics - Tire Wear）。更改模组列表后请重新载入存档。点击“确定”后，将在 4 分钟后再次显示此警告。" />
+    <text name="menu_MudSystemGrip_TITLE" text="牵引力与打滑" />
+    <text name="setting_mp_warmRainGripLossScale" text="暖季降雨（%）" />
+    <text name="setting_mp_winterRainGripLossScale" text="冬季降雨（%）" />
+    <text name="setting_mp_snowGripLossScale" text="积雪（%）" />
+    <text name="setting_mp_fallingSnowContactScale" text="降雪接触效果（%）" />
+    <text name="setting_fg_crawlerMudGripMul" text="履带在泥地中的抓地力" />
+    
+    <text name="tooltip_mp_warmRainGripLossScale" text="实际应用的抓地力损失比例。0% 恢复干燥路面的抓地力，100% 则应用全部抓地力损失。" />
+    <text name="tooltip_mp_winterRainGripLossScale" text="实际应用的抓地力损失比例。0% 恢复干燥路面的抓地力，100% 则应用全部抓地力损失。" />
+    <text name="tooltip_mp_snowGripLossScale" text="实际应用的抓地力损失比例。0% 恢复干燥路面的抓地力，100% 则应用全部抓地力损失。" />
+    <text name="tooltip_mp_fallingSnowContactScale" text="在没有积雪覆盖的地面上下雪时，实际应用的积雪接触影响比例。" />
+    <text name="tooltip_fg_crawlerMudGripMul" text="履带在田地泥浆中的抓地力倍率。" />
+    
+    <text name="setting_mp_drySlipPercent" text="干燥路面" />
+    <text name="tooltip_mp_drySlipPercent" text="0% 为最低打滑程度，50% 为标准值，100% 为最高打滑程度。" />
+    <text name="setting_mp_rainSlipPercent" text="降雨" />
+    <text name="tooltip_mp_rainSlipPercent" text="0% 为最低打滑程度，50% 为标准值，100% 为最高打滑程度。" />
+    <text name="setting_mp_snowSlipPercent" text="积雪" />
+    <text name="tooltip_mp_snowSlipPercent" text="0% 为最低打滑程度，50% 为标准值，100% 为最高打滑程度。" />
+  
+    <text name="bmp_ttd_conflict_single" text="Tractor Terrain Dynamics 与 Mud System Physics 不兼容。两个模组都会改变车轮下陷和抓地力。请禁用其中一个模组并重新载入存档。" />
+    <text name="bmp_ttd_conflict_both" text="Tractor Terrain Dynamics 与 Mud System Physics 和 Wheel Replacement 不兼容。这些模组在车轮半径和抓地力方面存在功能重叠。请禁用 Tractor Terrain Dynamics，或同时禁用另外两个模组，然后重新载入存档。" />
+    <text name="bmp_realmud_conflict_single" text="Real Mud 与 Mud System Physics 不兼容。两个模组会修改相同的车轮半径和抓地力数值。请禁用其中一个模组并重新载入存档。" />
+    <text name="bmp_realmud_conflict_both" text="Real Mud 与 Mud System Physics 和 Wheel Replacement 不兼容。两个模组会修改相同的车轮半径和抓地力数值。请禁用 Real Mud，或同时禁用另外两个模组，然后重新载入存档。" />
+    <text name="mudsys_dialog_hide" text="不再显示" />
+    <text name="bmp_alive_terrain_bridge" text="Alive Terrain 兼容桥接功能已启用。Mud System Physics 负责控制车轮下陷和抓地力；Alive Terrain 负责地形变形、拖曳和脱困。" />
+    <text name="bmp_alive_terrain_conflict_single" text="Alive Terrain（Realistic Mud Deformation）与 Mud System Physics 存在冲突。两个模组都会改变车轮下陷和抓地力。请禁用其中一个模组并重新载入存档。" />
+    <text name="bmp_alive_terrain_conflict_both" text="Alive Terrain（Realistic Mud Deformation）与 Mud System Physics 存在冲突，并且可能影响 Wheel Replacement 中的胎压功能。请禁用 Alive Terrain 并重新载入存档。" />
+    <text name="bmp_deep_mud_ruts_conflict_single" text="Deep Mud Ruts 与 Mud System Physics 不兼容。Deep Mud Ruts 会改变泥浆和车辙积水模拟所使用的地形变形效果。请禁用其中一个模组并重新载入存档。" />
+    <text name="bmp_deep_mud_ruts_conflict_both" text="Deep Mud Ruts 与 Mud System Physics 和 Wheel Replacement 不兼容。这些模组可能会影响车辙深度以及车辙中的积水效果。请禁用 Deep Mud Ruts，或同时禁用另外两个模组，然后重新载入存档。" />
+  </texts>
+</l10n>
+

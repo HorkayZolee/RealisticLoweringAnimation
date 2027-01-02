@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+  <texts>
+    <!-- Common -->
+    <text name="mudsys_option_off" text="Vypnuto" />
+	<text name="mudsys_option_on" text="Zapnuto" />
+
+	<text name="mudsys_settings_nopermission" text="Nastavení fyziky systému bláta může měnit pouze správce serveru nebo farmy." />
+
+<text name="setting_mp_freezeAllLayersInWinterEnable" text="Zimní zamrzání bláta (vypnout všechny vrstvy)" />
+	<text name="tooltip_mp_freezeAllLayersInWinterEnable" text="Je-li zapnuto a teplota klesne pod prahovou hodnotu — bláto, mokré vrstvy a cákance nereagují na vlhkost (chovají se jako led/sníh)." />
+
+	<text name="setting_mp_freezeAllLayersTempC" text="Teplota zamrzání (°C)" />
+	<text name="tooltip_mp_freezeAllLayersTempC" text="Pod touto teplotou se aktivuje zimní zamrzání (výchozí -1 °C)." />
+
+	<text name="setting_fg_freezeAllLayersInWinterEnable" text="Zimní zamrzání bláta (pole)" />
+	<text name="tooltip_fg_freezeAllLayersInWinterEnable" text="Je-li zapnuto a teplota klesne pod prahovou hodnotu — bláto na poli a jeho částice nereagují na vlhkost (chovají se jako led/sníh)." />
+
+	<text name="setting_fg_freezeAllLayersTempC" text="Prahová teplota zamrzání (°C) (pole)" />
+	<text name="tooltip_fg_freezeAllLayersTempC" text="Pod touto teplotou se aktivuje zimní zamrzání polí (výchozí -1 °C)." />
+	<text name="menu_MudSystemPresets_TITLE" text="Předvolby" />
+	
+    <text name="menu_MudSystemGeneral_TITLE" text="Obecné" />
+    <text name="setting_mudsys_difficultyPreset" text="Předvolba obtížnosti bláta" />
+	<text name="tooltip_mudsys_difficultyPreset" text="Mění pouze obtížnost fyziky bláta: boření, odpor, přilnavost a riziko uvíznutí. Vizuální nastavení a nabídka zůstávají zachovány." />
+	<text name="mudsys_preset_easy" text="Lehká" />
+	<text name="mudsys_preset_balanced" text="Vyvážená" />
+	<text name="mudsys_preset_hard" text="Realistická" />
+    <!-- Section titles in Settings menu -->
+    <text name="menu_MudSystemPhysics_TITLE" text="Bláto terénu (mimo polí)" />
+	<text name="menu_FieldGroundMudPhysics_TITLE" text="Bláto na polích" />
+
+    <!-- MudPhysics: switches -->
+    <text name="setting_mp_enabled" text="Bláto terénu: Zapnuto" />
+	<text name="tooltip_mp_enabled" text="Kompletně zapne nebo vypne systém bláta na texturách terénu (mimo polí)" />
+    <text name="setting_mp_showAdvancedSettings" text="Zobrazit pokročilé nastavení bláta" />
+    <text name="tooltip_mp_showAdvancedSettings" text="Zobrazí nebo skryje podrobné parametry bláta terénu. Mění pouze vzhled vašeho menu nastavení." />
+
+	<text name="setting_mp_freezeMudByTempEnable" text="Zamrzání bláta podle teploty" />
+	<text name="tooltip_mp_freezeMudByTempEnable" text="Je-li zapnuto, chování bláta se při teplotách pod nulou změní" />
+
+	<text name="setting_mp_extraWheelSinkEnable" text="Dodatečné boření kol" />
+	<text name="tooltip_mp_extraWheelSinkEnable" text="Dodatečné snížení poloměru kol v blátě (větší zaboření)" />
+
+	<text name="setting_mp_permaStuckEnable" text="Trvalé uvíznutí" />
+	<text name="tooltip_mp_permaStuckEnable" text="Umožňuje režim úplného uvíznutí v hlubokém blátě" />
+
+	<text name="setting_mp_motorLoadEnable" text="Zatížení motoru" />
+	<text name="tooltip_mp_motorLoadEnable" text="Přidává ztrátu trakce a zvyšuje zatížení motoru při jízdě v blátě" />
+
+	<text name="setting_mp_particlesEnable" text="Částice (základní)" />
+	<text name="tooltip_mp_particlesEnable" text="Zapne základní efekty bláta a mokra od kol" />
+
+	<text name="setting_mp_extraParticlesEnable" text="Částice (dodatečné)" />
+    <text name="setting_mp_wheelMudSheddingEnable" text="Bláto odlétající od kol" />
+    <text name="tooltip_mp_wheelMudSheddingEnable" text="Rotující kola odhazují malé kousky bláta, dokud je jejich omyvatelná vrstva bláta znečištěná." />
+	<text name="tooltip_mp_extraParticlesEnable" text="Zapne dodatečnou vrstvu částic bláta" />
+	<text name="setting_mp_extraParticlesPreset" text="Předvolba dodatečných částic" />
+	<text name="tooltip_mp_extraParticlesPreset" text="Vybírá, která předvolba dodatečných částic bláta se použije na texturách terénu." />
+
+	<text name="setting_mp_dirtEnable" text="Zašpinění vozidla" />
+	<text name="tooltip_mp_dirtEnable" text="Zapne hromadění nečistot a bláta na vozidle" />
+
+	<text name="setting_mp_useDIRTBrushes" text="Používat textury DIRT" />
+	<text name="tooltip_mp_useDIRTBrushes" text="Je-li vypnuto, vrstvy terénu s názvem DIRT budou systémem fyziky bláta ignorovány (nebude se s nimi zacházet jako s blátem)." />
+
+	<text name="setting_mp_wheelBrakeEnable" text="Viskózní brzdění kol" />
+	<text name="tooltip_mp_wheelBrakeEnable" text="Přidává kolům v blátě odpor a brzdný účinek" />
+
+    <!-- MudPhysics: sliders -->
+    <text name="setting_mp_winterSlipMul" text="Násobitel zimní trakce" />
+	<text name="tooltip_mp_winterSlipMul" text="0..2: Násobitel trakce pro zimu a sníh. Méně než 1 = více to klouže, více než 1 = větší přilnavost." />
+
+	<text name="setting_mp_normalSlipMul" text="Násobitel běžného prokluzu" />
+	<text name="tooltip_mp_normalSlipMul" text="0..1: Násobitel prokluzu za běžných podmínek" />
+
+	<text name="setting_mp_sinkInSpeed" text="Rychlost boření" />
+	<text name="tooltip_mp_sinkInSpeed" text="0..10: Jak rychle se kola boří do bláta" />
+
+	<text name="setting_mp_sinkOutSpeed" text="Rychlost vyproštění" />
+	<text name="tooltip_mp_sinkOutSpeed" text="0..10: Jak rychle se kola po vyjetí z bláta vrátí do normálu" />
+	<text name="setting_mp_widthBonusEnable" text="Bonus za šířku kol" />
+	<text name="tooltip_mp_widthBonusEnable" text="Je-li zapnuto: Širší kola se v systému fyziky bláta boří méně." />
+	<text name="setting_mp_widthBonusRefWidth" text="Referenční šířka kola" />
+	<text name="tooltip_mp_widthBonusRefWidth" text="Šířka kola v metrech, od které se začíná bonus za šířku počítat." />
+	<text name="setting_mp_widthBonusStrength" text="Síla bonusu za šířku" />
+	<text name="tooltip_mp_widthBonusStrength" text="Jak silně širší kola snižují míru boření." />
+	<text name="setting_mp_widthBonusMax" text="Maximální bonus za šířku" />
+	<text name="tooltip_mp_widthBonusMax" text="Horní limit pro bonus za šířku kol (0..1)." />
+
+	<text name="setting_mp_radiusMinFactor" text="Minimální poloměr kola" />
+	<text name="tooltip_mp_radiusMinFactor" text="0..1: Faktor minimálního poloměru kola (představuje limit hloubky zaboření)" />
+
+	<text name="setting_mp_emitMultWetMud" text="Částice: Množství" />
+	<text name="tooltip_mp_emitMultWetMud" text="0..50: Násobitel množství částic na mokrém blátě. (Základní částice ze hry)" />
+
+	<text name="setting_mp_sizeMultWetMud" text="Částice: Velikost" />
+	<text name="tooltip_mp_sizeMultWetMud" text="0..50: Násobitel velikosti částic na mokrém blátě. (Základní částice ze hry)" />
+
+	<text name="setting_mp_speedMultWetMud" text="Částice: Rychlost" />
+	<text name="tooltip_mp_speedMultWetMud" text="0..50: Násobitel rychlosti odletujících částic na mokrém blátě. (Základní částice ze hry)" />
+
+	<text name="setting_mp_wheelBrakeBase" text="Brzdění: Základní" />
+	<text name="tooltip_mp_wheelBrakeBase" text="0..15: Základní odpor bláta (viskozita)" />
+
+	<text name="setting_mp_wheelBrakeFromSink" text="Brzdění: Podle zaboření" />
+	<text name="tooltip_mp_wheelBrakeFromSink" text="0..15: Dodatečný odpor na základě hloubky zaboření kola" />
+
+	<text name="setting_mp_wheelBrakeFromSlip" text="Brzdění: Podle prokluzu" />
+	<text name="tooltip_mp_wheelBrakeFromSlip" text="0..15: Dodatečný odpor na základě prokluzu kola" />
+
+    <!-- FieldGroundMudPhysics: switches -->
+    <text name="setting_fg_enabled" text="Zapnuto" />
+	<text name="tooltip_fg_enabled" text="Kompletně zapne nebo vypne fyziku bláta na polích" />
+    <text name="setting_fg_showAdvancedSettings" text="Zobrazit pokročilé nastavení bláta na polích" />
+    <text name="tooltip_fg_showAdvancedSettings" text="Zobrazí nebo skryje podrobné parametry bláta na polích. Profily půdy se ovládají samostatně." />
+
+	<text name="setting_fg_motorLoadEnable" text="Zatížení motoru" />
+	<text name="tooltip_fg_motorLoadEnable" text="Ztráta trakce a zvýšení zatížení motoru na typech polního podkladu" />
+
+	<text name="setting_fg_wheelBrakeEnable" text="Viskózní brzdění" />
+	<text name="tooltip_fg_wheelBrakeEnable" text="Odpor kol na polích" />
+
+	<text name="setting_fg_extraParticlesEnable" text="Dodatečné částice" />
+	<text name="tooltip_fg_extraParticlesEnable" text="Dodatečné částice bláta na polích" />
+	<text name="setting_fg_extraParticlesPreset" text="Předvolba dodatečných částic na poli" />
+	<text name="tooltip_fg_extraParticlesPreset" text="Vybírá, která předvolba dodatečných částic bláta se použije na polích." />
+
+	<text name="setting_fg_dirtEnable" text="Zašpinění vozidla" />
+	<text name="tooltip_fg_dirtEnable" text="Hromadění nečistot a bláta na vozidle při práci na polích" />
+
+    <!-- FieldGroundMudPhysics: sliders -->
+    <text name="setting_fg_radiusMinFactor" text="Minimální poloměr kola" />
+	<text name="tooltip_fg_radiusMinFactor" text="0..1: Faktor minimálního poloměru kola na polích (představuje limit hloubky zaboření)" />
+	<text name="setting_fg_widthBonusEnable" text="Bonus za šířku kol" />
+	<text name="tooltip_fg_widthBonusEnable" text="Je-li zapnuto: Širší kola se na polích boří méně." />
+	<text name="setting_fg_widthBonusRefWidth" text="Referenční šířka kola" />
+	<text name="tooltip_fg_widthBonusRefWidth" text="Šířka kola v metrech, od které se začíná bonus za šířku počítat na polích." />
+	<text name="setting_fg_widthBonusStrength" text="Síla bonusu za šířku" />
+	<text name="tooltip_fg_widthBonusStrength" text="Jak silně širší kola snižují míru boření na polích." />
+	<text name="setting_fg_widthBonusMax" text="Maximální bonus za šířku" />
+	<text name="tooltip_fg_widthBonusMax" text="Horní limit pro bonus za šířku kol na polích (0..1)." />
+
+	<text name="setting_fg_wheelBrakeBase" text="Brzdění: Základní" />
+	<text name="tooltip_fg_wheelBrakeBase" text="0..15: Základní odpor na polích" />
+
+	<text name="setting_fg_wheelBrakeFromSink" text="Brzdění: Podle zaboření" />
+	<text name="tooltip_fg_wheelBrakeFromSink" text="0..15: Dodatečný odpor na základě hloubky zaboření kola na polích" />
+
+	<text name="setting_fg_wheelBrakeFromSlip" text="Brzdění: Podle prokluzu" />
+	<text name="tooltip_fg_wheelBrakeFromSlip" text="0..15: Dodatečný odpor na základě prokluzu kola na polích" />
+  
+    <!-- MudPhysics: slip modes -->
+    <text name="setting_mp_winterSlipEnable" text="Zimní trakce (teplota/sníh)" />
+	<text name="tooltip_mp_winterSlipEnable" text="Je-li zapnuto: Pokud je teplota pod prahovou hodnotou nebo jsou kola na sněhu, uplatní se násobitel zimní trakce." />
+
+	<text name="setting_mp_winterSlipTempC" text="Prahová teplota pro zimní prokluz (°C)" />
+	<text name="tooltip_mp_winterSlipTempC" text="Teplota, pod kterou se aktivuje zimní prokluzování." />
+
+	<text name="setting_mp_normalSlipEnable" text="Běžný prokluz" />
+	<text name="tooltip_mp_normalSlipEnable" text="Je-li zapnuto: Násobitel trakce se uplatňuje za běžných podmínek (když nezonene/je mimo zimu)." />
+
+	<text name="setting_mp_rainSlipEnable" text="Prokluz za deště" />
+	<text name="tooltip_mp_rainSlipEnable" text="Je-li zapnuto: Při dostatečné vlhkosti nebo dešti se uplatní násobitel trakce." />
+
+	<text name="setting_mp_rainSlipWetnessMin" text="Prokluz za deště: Minimální vlhkost" />
+	<text name="tooltip_mp_rainSlipWetnessMin" text="Úroveň vlhkosti, od které začíná působit efekt prokluzu za deště." />
+
+	<text name="setting_mp_rainSlipMul" text="Prokluz za deště: Násobitel" />
+	<text name="tooltip_mp_rainSlipMul" text="Násobitel trakce během mírného deště nebo střední vlhkosti. Nižší hodnota = více to klouže." />
+
+	<text name="setting_mp_rainSlipMaxMul" text="Prokluz za deště: Maximální násobitel" />
+	<text name="tooltip_mp_rainSlipMaxMul" text="Minimální násobitel trakce během silného deště (maximální účinek klouzání)." />
+
+    <!-- MudPhysics: perma stuck -->
+    <text name="setting_mp_permaStuckChanceOnStruggle" text="Šance na trvalé uvíznutí při prokluzu (%)" />
+	<text name="tooltip_mp_permaStuckChanceOnStruggle" text="Šance za sekundu na úplné a trvalé uvíznutí, pokud kola prokluzují a hráč se pokouší vyjet. (Raději neměnit, jinak může být hra příliš obtížná.)" />
+
+    <!-- MudPhysics: mud variation -->
+    <text name="setting_mp_mudVarStrength" text="Variace bláta: Síla" />
+	<text name="tooltip_mp_mudVarStrength" text="0 = všude stejné bláto, 1 = velmi odlišná ložiska bláta." />
+
+	<text name="setting_mp_mudVarCell" text="Variace bláta: Velikost ložiska (m)" />
+	<text name="tooltip_mp_mudVarCell" text="Velikost ložiska v metrech. Vyšší hodnota = větší souvislé plochy bláta." />
+
+	<text name="setting_mp_mudBobAmp" text="Oscilace hloubky: Amplituda" />
+	<text name="tooltip_mp_mudBobAmp" text="Jak silně klesá a stoupá hloubka zaboření (houpání v blátě)." />
+
+    <!-- MudPhysics: extra particles -->
+    <text name="setting_mp_extraParticleOnlyWetMud" text="Dodatečné částice: Pouze na mokrém blátě" />
+	<text name="tooltip_mp_extraParticleOnlyWetMud" text="Je-li zapnuto: Druhá vrstva částic je aktivní pouze tehdy, když je bláto považováno za mokré." />
+
+	<text name="setting_mp_extraParticleOffsetY" text="Dodatečné částice: Osa Y (výška)" />
+	<text name="tooltip_mp_extraParticleOffsetY" text="Vertikální posun (výška) vrstvy dodatečných částic (v metrech)." />
+
+    <!-- MudPhysics: dirt -->
+    <text name="setting_mp_dirtMinEffMud" text="Hromadění nečistot: Minimální účinnost bláta" />
+	<text name="tooltip_mp_dirtMinEffMud" text="Pod touto hodnotou se bláto na vozidlo téměř nelepí." />
+
+	<text name="setting_mp_dirtWetnessMin" text="Hromadění nečistot: Minimální vlhkost" />
+	<text name="tooltip_mp_dirtWetnessMin" text="Minimální vlhkost potřebná k tomu, aby bláto začalo ulpívat." />
+
+	<text name="setting_mp_dirtBodyPerSec" text="Zašpinění karoserie za sekundu" />
+	<text name="tooltip_mp_dirtBodyPerSec" text="Rychlost usazování nečistot na karoserii za sekundu při maximálním blátě." />
+
+    <!-- FieldGroundMudPhysics: radius sink -->
+    <text name="setting_fg_radiusSinkEnable" text="Pole: Zmenšování poloměru kol" />
+	<text name="tooltip_fg_radiusSinkEnable" text="Je-li zapnuto: Kolo se vizuálně i fyzicky boří do bláta (zmenšuje se jeho poloměr)." />
+
+	<text name="setting_fg_radiusSinkInSpeed" text="Pole: Rychlost boření" />
+	<text name="tooltip_fg_radiusSinkInSpeed" text="Jak rychle se poloměr kola zmenšuje (jak rychle se zaboří)." />
+
+	<text name="setting_fg_radiusSinkOutSpeed" text="Pole: Rychlost vyproštění" />
+	<text name="tooltip_fg_radiusSinkOutSpeed" text="Jak rychle se poloměr kola vrací do normálu (jak rychle se vyprostí)." />
+    
+	<text name="setting_fg_eraseFoliageOnlyFields" text="Poškození plodin: pouze na polích" />
+	<text name="tooltip_fg_eraseFoliageOnlyFields" text="Je-li zapnuto, plodiny se poškozují pouze v oblastech, které hra rozpozná jako pole." />
+	
+    <!-- FieldGroundMudPhysics: slip -->
+    <text name="setting_fg_slipMinMul" text="Pole: Minimální násobitel trakce" />
+	<text name="tooltip_fg_slipMinMul" text="Spodní limit násobitele trakce. Nižší hodnota = větší prokluz." />
+
+	<text name="setting_fg_slipMaxMul" text="Pole: Maximální násobitel trakce" />
+	<text name="tooltip_fg_slipMaxMul" text="Horní limit násobitele trakce." />
+
+    <!-- FieldGroundMudPhysics: dirt -->
+    <text name="setting_fg_dirtMinEffMud" text="Pole: Hromadění nečistot – minimální bláto" />
+	<text name="tooltip_fg_dirtMinEffMud" text="Pod touto hodnotou k usazování nečistot téměř nedochází." />
+
+	<text name="setting_fg_dirtWetnessMin" text="Pole: Hromadění nečistot – minimální vlhkost" />
+	<text name="tooltip_fg_dirtWetnessMin" text="Minimální vlhkost potřebná k tomu, aby bláto na polích začalo ulpívat." />
+
+	<text name="setting_fg_dirtBodyPerSec" text="Pole: Zašpinění karoserie za sekundu" />
+	<text name="tooltip_fg_dirtBodyPerSec" text="Rychlost usazování nečistot na karoserii za sekundu." />
+
+	<text name="setting_fg_eraseFruitEnable" text="Poškození plodin pod koly" />
+	<text name="tooltip_fg_eraseFruitEnable" text="Poškozuje plodiny pod koly v blátě pomocí standardního systému poškození plodin, stejně jako škodná zvířata." />
+
+    <!-- Reset -->
+    <text name="setting_mudsys_resetAll" text="Obnovit nastavení fyziky bláta" />
+	<text name="tooltip_mudsys_resetAll" text="Obnoví všechny parametry na výchozí hodnoty ze skriptů (MudPhysics i FieldGroundMudPhysics)." />
+    
+	<text name="mudsys_ui_resetAll" text="Obnovit nastavení MudSystem" />
+	<text name="buttonText_mudsys_resetAll" text="Obnovit" />
+	<text name="mudsys_ui_resetTitle" text="Obnovit nastavení" />
+	<text name="mudsys_ui_resetConfirm" text="Obnovit nastavení systému MudSystem na výchozí hodnoty?" />
+	
+	<!-- ===== FieldGround Profiles ===== -->
+	<text name="menu_FieldGroundProfiles_TITLE" text="Ladění profilů podkladu" />
+
+	<text name="menu_fgprof_01_TITLE" text="Profil 01: Strniště / Podmítka" />
+	<text name="menu_fgprof_02_TITLE" text="Profil 02: Kultivováno" />
+	<text name="menu_fgprof_03_TITLE" text="Profil 03: Příprava seje" />
+	<text name="menu_fgprof_04_TITLE" text="Profil 04: Orba" />
+	<text name="menu_fgprof_05_TITLE" text="Profil 05: Válené seťové lůžko" />
+	<text name="menu_fgprof_06_TITLE" text="Profil 06: Hrobky / Hrůbky" />
+	<text name="menu_fgprof_07_TITLE" text="Profil 07: Zaseto" />
+	<text name="menu_fgprof_08_TITLE" text="Profil 08: Přímé setí" />
+	<text name="menu_fgprof_09_TITLE" text="Profil 09: Zasazeno" />
+	<text name="menu_fgprof_10_TITLE" text="Profil 10: Zaseto v hrobkách" />
+	<text name="menu_fgprof_11_TITLE" text="Profil 11: Uváleno" />
+	<text name="menu_fgprof_12_TITLE" text="Profil 12: Připraveno ke sklizni" />
+	<text name="menu_fgprof_13_TITLE" text="Profil 13: Připraveno ke sklizni (vysoká tráva)" />
+	<text name="menu_fgprof_14_TITLE" text="Profil 14: Tráva" />
+	<text name="menu_fgprof_15_TITLE" text="Profil 15: Posekaná tráva" />
+
+	<text name="setting_fgp_mud" text="bláto (základní)" />
+	<text name="tooltip_fgp_mud" text="Základní blátivost/viskozita profilu (0..1)." />
+
+	<text name="setting_fgp_wetMul" text="násobitel vlhkosti" />
+	<text name="tooltip_fgp_wetMul" text="Násobitel vlivu vlhkosti a mokra." />
+
+	<text name="setting_fgp_sinkMul" text="násobitel boření" />
+	<text name="tooltip_fgp_sinkMul" text="Násobitel zaboření / propadání kol do podkladu." />
+
+	<text name="setting_fgp_brakeMul" text="násobitel brzdění" />
+	<text name="tooltip_fgp_brakeMul" text="Násobitel účinku brzdění a odporu podkladu." />
+
+	<text name="setting_fgp_motorMul" text="násobitel motoru" />
+	<text name="tooltip_fgp_motorMul" text="Násobitel trakce a výkonu motoru." />
+
+	<text name="setting_fgp_radiusMinFactor" text="minimální poloměr kola" />
+	<text name="tooltip_fgp_radiusMinFactor" text="Minimální poloměr kola vyjádřený jako zlomek základního poloměru (0..1)." />
+
+	<text name="setting_fgp_dirtMul" text="násobitel zašpinění" />
+	<text name="tooltip_fgp_dirtMul" text="Násobitel hromadění nečistot a bláta." />
+
+	<text name="setting_fgp_slip" text="koeficient prokluzu" />
+	<text name="tooltip_fgp_slip" text="Koeficient prokluzu (nižší hodnota = menší přilnavost)." />
+
+	<text name="setting_fgp_fxExtra" text="dodatečné efekty" />
+	<text name="tooltip_fgp_fxExtra" text="Zapne dodatečné efekty (částice / vizuální FX) pro tento profil." />
+
+	<text name="setting_fgp_permaStuck" text="trvalé uvíznutí" />
+	<text name="tooltip_fgp_permaStuck" text="Umožňuje chování vedoucí k úplnému a trvalému uvíznutí na tomto profilu." />
+
+	    <!-- HUD: icon preset -->
+    <text name="menu_MudHUD_TITLE" text="HUD: Ikony vlhkosti" />
+
+	<text name="setting_hud_iconPreset" text="Předvolba ikon HUD" />
+	<text name="tooltip_hud_iconPreset" text="Vybere sadu ikon (vlhko/déšť) pro mini-HUD ukazatel vlhkosti a deště." />
+
+	<text name="mudsys_iconPreset_standard" text="Standardní" />
+	<text name="mudsys_iconPreset_rmg" text="Ikony RMG" />
+	<text name="mudsys_iconPreset_custom" text="Vlastní ikony" />
+	<text name="mudsys_extraParticlePreset_standard" text="Standardní" />
+	<text name="mudsys_extraParticlePreset_dark" text="Tmavé standardní" />
+	<text name="mudsys_extraParticlePreset_small" text="Malé částice" />
+	<text name="mudsys_extraParticlePreset_medium" text="Střední částice" />
+	<text name="mudsys_extraParticlePreset_mediumHeavy" text="Středně těžké částice" />
+
+    <!-- HUD position -->
+    <text name="setting_hud_offsetXPx" text="Posun HUD na ose X (px)" />
+	<text name="tooltip_hud_offsetXPx" text="+ vlevo, - vpravo (v pixelech)" />
+
+	<text name="setting_hud_offsetYPx" text="Posun HUD na ose Y (px)" />
+	<text name="tooltip_hud_offsetYPx" text="+ nahoru, - dolů (v pixelech)" />
+
+	<text name="setting_hud_moveStep" text="Krok posunu HUD" />
+	<text name="tooltip_hud_moveStep" text="Velikost kroku při úpravě posunu na ose X/Y (v pixelech)" />
+
+	<text name="setting_hud_resetPos" text="Obnovit pozici HUD" />
+	<text name="tooltip_hud_resetPos" text="Obnoví posun HUD na výchozí hodnoty" />
+
+    <!-- HUD position preset -->
+    <text name="setting_hud_posPreset" text="Předvolba pozice HUD" />
+	<text name="tooltip_hud_posPreset" text="Použije předdefinované souřadnice pro umístění HUD." />
+
+	<text name="mudsys_hudPosPreset_standard" text="Standardní" />
+	<text name="mudsys_hudPosPreset_bottomLeft" text="Levý dolní roh" />
+	<text name="mudsys_hudPosPreset_topLeft" text="Levý horní roh" />
+	<text name="mudsys_hudPosPreset_bottomRight" text="Pravý dolní roh" />
+
+	<!-- HUD: precipitation timer -->
+	<text name="setting_hud_showNextPrecipTimer" text="Zobrazit čas do začátku srážek" />
+	<text name="tooltip_hud_showNextPrecipTimer" text="Je-li zapnuto: Vedle ukazatele srážek se zobrazí čas zbývající do dalšího deště nebo sněžení." />
+
+	<text name="setting_hud_showCurrentPrecipRemainingTimer" text="Zobrazit zbývající čas srážek" />
+	<text name="tooltip_hud_showCurrentPrecipRemainingTimer" text="Je-li zapnuto: Během aktivních srážek ukazuje, jak dlouho budou ještě trvat, než se změní počasí." />
+
+	<!-- HUD: time units -->
+	<text name="mudhud_unit_h" text="h" />
+	<text name="mudhud_unit_m" text="m" />
+
+	<!-- HUD: precipitation names -->
+	<text name="mudhud_precip_rain" text="Déšť" />
+	<text name="mudhud_precip_snow" text="Sníh" />
+	<text name="mudhud_precip_hail" text="Kroupy" />
+	<text name="mudhud_precip_thunder" text="Bouřka" />
+    
+	<text name="setting_fg_showFieldGroundProfiles" text="Zobrazit dodatečná nastavení profilů půdy" />
+	<text name="tooltip_fg_showFieldGroundProfiles" text="Povolí nebo skryje dodatečná nastavení profilů půdy. Změny se projeví až po restartu hry." />
+    
+	<text name="setting_fg_permaStuckEnable" text="Pole: Trvalé uvíznutí" />
+	<text name="tooltip_fg_permaStuckEnable" text="Je-li zapnuto: Vozidla mohou na blátivém podkladu polí trvale uvíznout." />
+
+	<text name="setting_fg_dirtColorUseSprayLayers" text="Adaptivní barva nečistot podle vrstev postřiku" />
+	<text name="tooltip_fg_dirtColorUseSprayLayers" text="Je-li zapnuto, barva nečistot z pole se přizpůsobuje vrstvám vápna, hnojiva, hnoje a močůvky. Je-li vypnuto, nečistoty mají vždy běžnou barvu bláta." />
+    
+	<text name="menu_SoilDryingTuner_TITLE" text="Vlhkost a vysychání půdy" />
+    <text name="setting_sdt_enabled" text="Pouzivat nastaveni vlhkosti a vysychani pudy" />
+    <text name="tooltip_sdt_enabled" text="Pokud je vypnuto, hra pouziva standardni vlhnuti a vysychani pudy bez uprav modu." />
+    <text name="setting_sdt_showAdvancedSettings" text="Zobrazit pokročilé nastavení vysychání" />
+    <text name="tooltip_sdt_showAdvancedSettings" text="Zobrazí nebo skryje podrobné parametry vlhkosti a vysychání půdy. Mění pouze vzhled vašeho menu nastavení." />
+	<text name="setting_sdt_dryDurationMul" text="Rychlost vysychání po dešti" />
+	<text name="tooltip_sdt_dryDurationMul" text="Základní násobitel doby vysychání země. Vyšší hodnota znamená, že vlhkost po dešti mizí pomaleji." />
+	<text name="setting_sdt_wetDurationMul" text="Rychlost promáčení z deště" />
+	<text name="tooltip_sdt_wetDurationMul" text="Násobitel rychlosti, jakou země vlhne. Vyšší hodnota znamená, že půda vlhne pomaleji." />
+	<text name="setting_sdt_enableDynamic" text="Dynamické vysychání" />
+	<text name="tooltip_sdt_enableDynamic" text="Je-li zapnuto, rychlost vysychání je dodatečně ovlivňována teplotou a oblačností." />
+	<text name="setting_sdt_coldTemp" text="Nízká teplota (°C)" />
+	<text name="tooltip_sdt_coldTemp" text="Pod touto teplotou se proces vysychání začíná znatelně zpomalovat." />
+	<text name="setting_sdt_warmTemp" text="Vysoká teplota (°C)" />
+	<text name="tooltip_sdt_warmTemp" text="Nad touto teplotou dodatečné zpomalení vysychání téměř zcela mizí." />
+	<text name="setting_sdt_coldDryExtraMul" text="Zpomalení vysychání chladem" />
+	<text name="tooltip_sdt_coldDryExtraMul" text="O kolik více se má vysychání zpomalit za chladného počasí." />
+	<text name="setting_sdt_cloudyFrom" text="Oblačnost: Počátek vlivu" />
+	<text name="tooltip_sdt_cloudyFrom" text="Úroveň oblačnosti, při které začíná dodatečné zpomalování vysychání." />
+	<text name="setting_sdt_cloudyTo" text="Oblačnost: Maximum vlivu" />
+	<text name="tooltip_sdt_cloudyTo" text="Úroveň oblačnosti, při které se dosáhne maximálního zpomalení vysychání." />
+	<text name="setting_sdt_cloudDryExtraMul" text="Zpomalení vysychání oblačností" />
+	<text name="tooltip_sdt_cloudDryExtraMul" text="Jak silně oblačnost přispívá k dodatečnému zpomalení vysychání." />
+	<text name="setting_sdt_maxTotalExtraMul" text="Maximální celkové zpomalení" />
+	<text name="tooltip_sdt_maxTotalExtraMul" text="Horní limit pro celkové zpomalení vysychání ze všech dynamických faktorů." />
+	<text name="setting_sdt_dynamicWetnessThreshold" text="Práh dynamické vlhkosti" />
+	<text name="tooltip_sdt_dynamicWetnessThreshold" text="Minimální vlhkost, při které se aktivují dynamické výpočty vysychání." />
+	<text name="input_MUDSYS_TOGGLE_MOUSE_MODE" text="Přepnout režim myši pro HUD" />
+	<text name="input_MUDSYS_TOGGLE_MOUSE_MODE_OFF" text="Skrýt kurzor myši pro HUD" />
+    <!-- Added Mud System Physics keys -->
+    <text name="settingspage_title" text="Mud System Physics" />
+    <text name="menu_FieldLocalWetness_TITLE" text="Místní vlhkost polí" />
+    <text name="setting_flw_enabled" text="Lokální vlhkost v nížinách" />
+    <text name="tooltip_flw_enabled" text="Je-li zapnuto: Bláto na polích využívá samostatné buňky vlhkosti podle terénu. Níže položená místa způsobují častější zapadnutí a uvíznutí vozidel." />
+    <text name="setting_flw_effectStrength" text="Intenzita lokální vlhkosti" />
+    <text name="tooltip_flw_effectStrength" text="Jak silně lokální vlhkost polí nahrazuje běžnou vlhkost půdy pro bláto na polích." />
+    <text name="setting_flw_cellSize" text="Velikost buňky vlhkosti" />
+    <text name="tooltip_flw_cellSize" text="Velikost části pole v metrech pro lokální vlhkost. Menší = detailnější, větší = plynulejší a méně náročné." />
+    <text name="setting_flw_lowlandStrength" text="Navýšení vlhkosti v nížinách" />
+    <text name="tooltip_flw_lowlandStrength" text="Jak silně níže položená místa zadržují vodu po srážkách." />
+    <text name="setting_flw_permaChanceMinWetness" text="Práh pro uvíznutí v nížinách" />
+    <text name="tooltip_flw_permaChanceMinWetness" text="Minimální lokální vlhkost buňky, než nížiny začnou zvyšovat šanci na trvalé uvíznutí." />
+    <text name="setting_flw_permaChanceStrength" text="Šance na uvíznutí v nížinách" />
+    <text name="tooltip_flw_permaChanceStrength" text="Násobitel dodatečné šance na trvalé uvíznutí v mokrých, níže položených místech." />
+    <text name="setting_fieldHud_enabled" text="HUD rizika na poli" />
+    <text name="tooltip_fieldHud_enabled" text="Zobrazí samostatný přetáhnutelný panel (HUD) s vlhkostí pole, faktorem nížiny a rizikem uvíznutí." />
+    <text name="setting_fieldHud_offsetXPx" text="HUD pole: posun X (px)" />
+    <text name="tooltip_fieldHud_offsetXPx" text="+ vlevo, - vpravo. Lze také přetáhnout myší, když je aktivní režim kurzoru HUD." />
+    <text name="setting_fieldHud_offsetYPx" text="HUD pole: posun Y (px)" />
+    <text name="tooltip_fieldHud_offsetYPx" text="+ nahoru, - dolů. Lze také přetáhnout myší, když je aktivní režim kurzoru HUD." />
+    <text name="setting_fieldHud_resetPos" text="Obnovit pozici HUD pole" />
+    <text name="tooltip_fieldHud_resetPos" text="Obnoví panel (HUD) rizika pole do jeho výchozí polohy." />
+    <text name="setting_hud_dragMode" text="Přetahování HUD myší" />
+    <text name="tooltip_hud_dragMode" text="Aktivuje jednorázový režim přetahování HUD. Zavřete menu a přetáhněte panel myší." />
+
+    <text name="mudsys_mapOverviewWetness" text="VLHKOST PŮDY" />
+    <text name="mudsys_mapWetnessDry" text="Sucho (0–20%)" />
+    <text name="mudsys_mapWetnessSlight" text="Mírně vlhko (20–40%)" />
+    <text name="mudsys_mapWetnessMedium" text="Vlhko (40–60%)" />
+    <text name="mudsys_mapWetnessWet" text="Mokro (60–80%)" />
+    <text name="mudsys_mapWetnessSaturated" text="Přemokření (80–100%)" />
+    <text name="mudsys_vmt_conflict_text" text="Byl zjištěn FS25_VisualMudTracks. Oba mody ovládají stejné parametry herní fyziky: tlak v pneumatikách, přilnavost, zaboření kol a uvíznutí. Společné používání není podporováno a může způsobit zdvojenou fyziku, nestabilní chování vozidel a další problémy. Chcete-li se problémům vyhnout, jeden z modů vypněte." />
+    <text name="mudsys_vmt_conflict_ok" text="OK" />
+    
+    
+    <text name="setting_turf_enabled" text="Poškození drnu" />
+    <text name="tooltip_turf_enabled" text="Dlouhé protáčení kol nebo ostré zatáčky trhají trávu mimo pole a odhalují kultivovanou půdu. Stopy se ukládají; vypnutí zabrání novému poškození." />
+    <text name="setting_flw_waterFreezingEnabled" text="Zamrzání vody" />
+    <text name="tooltip_flw_waterFreezingEnabled" text="Za mrazu kaluže a vodní plochy zamrzají a voda v kolejích mizí. Vypnutím odstraníte led a voda zůstane tekutá i za mrazu." />
+    <text name="setting_flw_puddlesEnabled" text="Kaluže v prohlubních" />
+    <text name="tooltip_flw_puddlesEnabled" text="Kaluže v uzavřených prohlubních. S místní vlhkostí: plný odtok a vsakování. Bez ní: 25% kapacity a třikrát rychlejší vysychání. Vypnutí skryje kaluže a pozastaví výpočet." />
+    <text name="setting_flw_rutPuddlesEnabled" text="Voda v kolejích na malovaném blátě" />
+    <text name="setting_flw_fieldRutPuddlesEnabled" text="Voda v kolejích na polích" />
+    <text name="setting_flw_fieldRutMode" text="Režim vody v kolejích" />
+    <text name="setting_flw_fieldRutRadius" text="Poloměr kolem kaluží (m)" />
+    <text name="mudsys_rutMode_near" text="U kaluží" />
+    <text name="mudsys_rutMode_field" text="Na celém poli" />
+    <text name="tooltip_flw_rutPuddlesEnabled" text="Koleje na malovaném blátě fungují nezávisle na kalužích v prohlubních." />
+    <text name="tooltip_flw_fieldRutPuddlesEnabled" text="Zapíná vodu v kolejích na polích." />
+    <text name="tooltip_flw_fieldRutMode" text="Volí vodu u kaluží nebo na celém poli." />
+    <text name="tooltip_flw_fieldRutRadius" text="Poloměr za sucha. Déšť oblast rozšiřuje." />
+    <text name="setting_flw_wheelSprayEnabled" text="Voda stříkající od kol" />
+    <text name="tooltip_flw_wheelSprayEnabled" text="Zobrazí stříkající vodu při průjezdu kalužemi a zatopenými kolejemi. Vlny a mokré pneumatiky zůstanou beze změny. Osobní nastavení." />
+    <text name="setting_flw_puddleDrawDistance" text="Dohlednost kaluží (m)" />
+    <text name="tooltip_flw_puddleDrawDistance" text="Dohlednost vody a ledu: 80–400 m. Výchozí: 160 m. Povrchy se načítají s předstihem. Vyšší hodnoty zvyšují zatížení GPU a paměti. Osobní nastavení grafiky." />
+      <!-- Loaded water mod compatibility warnings -->
+    <text name="mudsys_water_conflict_text" text="Zjištěn %s (načten jako: %s). Tento mod není kompatibilní s Mud System Physics; společné používání se nedoporučuje. Vypněte zjištěný mod v seznamu modů této uložené hry a hru znovu načtěte, abyste předešli konfliktům vody, vlhkosti a chování vozidel. Po stisknutí tlačítka OK se upozornění znovu zobrazí za 4 minuty." />
+    <text name="mudsys_water_conflict_reminder" text="Připomenutí: zjištěný mod je stále aktivní." />
+      <text name="mudsys_rtw_conflict_text" text="Zjištěn %s (načten jako: %s). Používání s Mud System Physics není podporováno ani doporučeno. Doporučujeme vypnout a odstranit RealTireWear a používat Reifenverschleiss (Real Physics - Tire Wear) od duestereLegende. Po změně seznamu modů znovu načtěte uloženou hru. Po stisknutí tlačítka OK se upozornění znovu zobrazí za 4 minuty." />
+    <text name="menu_MudSystemGrip_TITLE" text="Přilnavost a prokluz" />
+    <text name="setting_mp_warmRainGripLossScale" text="Déšť v teplém období (%)" />
+    <text name="setting_mp_winterRainGripLossScale" text="Déšť v zimě (%)" />
+    <text name="setting_mp_snowGripLossScale" text="Sněhová pokrývka (%)" />
+    <text name="setting_mp_fallingSnowContactScale" text="Sněžení (%)" />
+    <text name="setting_fg_crawlerMudGripMul" text="Přilnavost pásů v blátě" />
+    
+    <text name="tooltip_mp_warmRainGripLossScale" text="Podíl ztráty přilnavosti. 0% obnoví přilnavost za sucha, 100% použije plnou ztrátu." />
+    <text name="tooltip_mp_winterRainGripLossScale" text="Podíl ztráty přilnavosti. 0% obnoví přilnavost za sucha, 100% použije plnou ztrátu." />
+    <text name="tooltip_mp_snowGripLossScale" text="Podíl ztráty přilnavosti. 0% obnoví přilnavost za sucha, 100% použije plnou ztrátu." />
+    <text name="tooltip_mp_fallingSnowContactScale" text="Podíl účinku sněhové pokrývky při sněžení na nezakrytou půdu." />
+    <text name="tooltip_fg_crawlerMudGripMul" text="Násobitel přilnavosti pásů v polním blátě." />
+    
+    <text name="setting_mp_drySlipPercent" text="Sucho" />
+    <text name="tooltip_mp_drySlipPercent" text="0% minimální prokluz, 50% standardní, 100% maximální." />
+    <text name="setting_mp_rainSlipPercent" text="Déšť" />
+    <text name="tooltip_mp_rainSlipPercent" text="0% minimální prokluz, 50% standardní, 100% maximální." />
+    <text name="setting_mp_snowSlipPercent" text="Sníh" />
+    <text name="tooltip_mp_snowSlipPercent" text="0% minimální prokluz, 50% standardní, 100% maximální." />
+    <!-- English fallback for entries awaiting translation. -->
+    <text name="setting_flw_radiusEffectStrength" text="Místní vliv na poloměr kola" />
+    <text name="tooltip_flw_radiusEffectStrength" text="Dodatečné zaboření kol vlivem místní vlhkosti. Vyšší hodnoty více zmenšují poloměr kol v mokrých sníženinách." />
+
+    <text name="bmp_ttd_conflict_single" text="Mod Tractor Terrain Dynamics není kompatibilní s modem Mud System Physics. Oba mody mění zaboření kol a přilnavost. Vypněte jeden z modů a znovu načtěte uloženou hru." />
+    <text name="bmp_ttd_conflict_both" text="Mod Tractor Terrain Dynamics není kompatibilní s modem Mud System Physics a Wheel Replacement. Mody mění poloměr kol a přilnavost. Vypněte mod Tractor Terrain Dynamics nebo oba ostatní mody a znovu načtěte uloženou hru." />
+    <text name="bmp_realmud_conflict_single" text="Mod Real Mud není kompatibilní s modem Mud System Physics. Mody mění poloměr kol a přilnavost. Vypněte jeden z modů a znovu načtěte uloženou hru." />
+    <text name="bmp_realmud_conflict_both" text="Mod Real Mud není kompatibilní s modem Mud System Physics a Wheel Replacement. Mody mění poloměr kol a přilnavost. Vypněte mod Real Mud nebo oba ostatní mody a znovu načtěte uloženou hru." />
+    <text name="mudsys_dialog_hide" text="Znovu nezobrazovat" />
+    <text name="bmp_alive_terrain_bridge" text="Propojení s Alive Terrain je aktivní. Mud System Physics řídí boření kol a přilnavost. Alive Terrain zajišťuje deformaci terénu, odtah a vyprošťování vozidel." />
+    <text name="bmp_alive_terrain_conflict_single" text="Alive Terrain (Realistic Mud Deformation) není kompatibilní s modem Mud System Physics. Oba mody mění boření kol a přilnavost. Vypněte jeden z modů a znovu načtěte uloženou hru." />
+    <text name="bmp_alive_terrain_conflict_both" text="Alive Terrain (Realistic Mud Deformation) není kompatibilní s modem Mud System Physics a může narušit regulaci tlaku v pneumatikách v modu Wheel Replacement. Vypněte Alive Terrain a znovu načtěte uloženou hru." />
+    <text name="bmp_deep_mud_ruts_conflict_single" text="Mod Deep Mud Ruts není kompatibilní s modem Mud System Physics. Deep Mud Ruts mění deformaci terénu, kterou využívá simulace bláta a vyjetých kolejí s vodou. Vypněte jeden z modů a znovu načtěte uloženou hru." />
+    <text name="bmp_deep_mud_ruts_conflict_both" text="Mod Deep Mud Ruts není kompatibilní s modem Mud System Physics a Wheel Replacement. Mody mohou ovlivnit hloubku kolejí i to, jak se plní vodou. Vypněte mod Deep Mud Ruts nebo oba ostatní mody a znovu načtěte uloženou hru." />
+  </texts>
+    
+</l10n>
+
