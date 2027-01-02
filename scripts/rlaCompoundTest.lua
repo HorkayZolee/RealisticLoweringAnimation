@@ -64,7 +64,11 @@ function RLA.registerEventListeners(vehicleType)
     SpecializationUtil.registerEventListener(vehicleType, "onDelete", RLA)
 end
 
-function RLA:onLoadFinished(savegame)
+function RLA:onLoadFinished()
+    print("RLA ENUM NONE: " .. tostring(RigidBodyType.NONE))
+    print("RLA ENUM STATIC: " .. tostring(RigidBodyType.STATIC))
+    print("RLA ENUM DYNAMIC: " .. tostring(RigidBodyType.DYNAMIC))
+    print("RLA ENUM KINEMATIC: " .. tostring(RigidBodyType.KINEMATIC))
     if not self.isServer then
         return
     end
