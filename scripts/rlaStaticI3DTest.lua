@@ -132,11 +132,11 @@ function RLA:onUpdate(dt)
         gz - centerZ
     )
 
-    setCollisionFilter(
-        node,
-        CollisionFlag.STATIC_OBJECT,
-        CollisionPreset.STATIC_OBJECT.mask
-    )
+    -- setCollisionFilter(
+    --     node,
+    --     CollisionFlag.STATIC_OBJECT,
+    --     CollisionPreset.STATIC_OBJECT.mask
+    -- )
 
     setVisibility(node, true)
     setIsNonRenderable(node, false)
